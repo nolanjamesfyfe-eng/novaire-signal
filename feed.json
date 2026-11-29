@@ -2,73 +2,70 @@
   "ok": true,
   "status": "partial",
   "diagnostics": {
-    "attemptedAt": "2026-11-28T23:00:51.671158+00:00",
+    "attemptedAt": "2026-11-29T00:50:30.474767+00:00",
     "provider": "FxTwitter public (free)",
     "identity": null,
     "accountsRequested": 16,
-    "accountsSucceeded": 13,
+    "accountsSucceeded": 15,
     "sources": {
       "zerohedge": {
         "ok": true,
-        "posts": 16,
-        "checkedAt": "2026-11-28T23:00:55.108136+00:00",
+        "posts": 17,
+        "checkedAt": "2026-11-29T00:50:32.358460+00:00",
         "error": null
       },
       "KobeissiLetter": {
         "ok": true,
         "posts": 19,
-        "checkedAt": "2026-11-28T23:00:56.502423+00:00",
+        "checkedAt": "2026-11-29T00:50:36.201630+00:00",
         "error": null
       },
       "BambroughKevin": {
         "ok": true,
         "posts": 13,
-        "checkedAt": "2026-11-28T23:00:58.993148+00:00",
+        "checkedAt": "2026-11-29T00:50:37.806583+00:00",
         "error": null
       },
       "hkuppy": {
-        "ok": false,
-        "posts": 0,
-        "checkedAt": "2026-11-28T23:01:03.034987+00:00",
-        "error": {
-          "code": "HTTPError",
-          "detail": "Free provider unavailable"
-        }
+        "ok": true,
+        "posts": 9,
+        "checkedAt": "2026-11-29T00:50:39.053547+00:00",
+        "error": null
       },
       "quakes99": {
         "ok": true,
-        "posts": 8,
-        "checkedAt": "2026-11-28T23:01:04.671254+00:00",
+        "posts": 10,
+        "checkedAt": "2026-11-29T00:50:40.381635+00:00",
         "error": null
       },
       "WatcherGuru": {
         "ok": true,
-        "posts": 14,
-        "checkedAt": "2026-11-28T23:01:06.166488+00:00",
+        "posts": 13,
+        "checkedAt": "2026-11-29T00:50:44.386998+00:00",
         "error": null
       },
       "nntaleb": {
         "ok": true,
         "posts": 11,
-        "checkedAt": "2026-11-28T23:01:09.183282+00:00",
+        "checkedAt": "2026-11-29T00:50:46.322968+00:00",
         "error": null
       },
       "tferriss": {
         "ok": true,
         "posts": 7,
-        "checkedAt": "2026-11-28T23:01:11.302301+00:00",
+        "checkedAt": "2026-11-29T00:50:47.873857+00:00",
         "error": null
       },
       "JohnPolomny": {
         "ok": true,
         "posts": 2,
-        "checkedAt": "2026-11-28T23:01:14.013045+00:00",
+        "checkedAt": "2026-11-29T00:50:49.579434+00:00",
         "error": null
       },
       "SantiagoAuFund": {
         "ok": false,
         "posts": 0,
-        "checkedAt": "2026-11-28T23:01:18.155448+00:00",
+        "checkedAt": "2026-11-29T00:50:53.605557+00:00",
         "error": {
           "code": "HTTPError",
           "detail": "Free provider unavailable"
@@ -76,60 +73,53 @@
       },
       "BarbarianCap": {
         "ok": true,
-        "posts": 18,
-        "checkedAt": "2026-11-28T23:01:20.103145+00:00",
+        "posts": 17,
+        "checkedAt": "2026-11-29T00:50:55.013139+00:00",
         "error": null
       },
       "JoshYoung": {
         "ok": true,
-        "posts": 10,
-        "checkedAt": "2026-11-28T23:01:23.934810+00:00",
+        "posts": 11,
+        "checkedAt": "2026-11-29T00:50:58.332131+00:00",
         "error": null
       },
       "wmiddelkoop": {
-        "ok": false,
-        "posts": 0,
-        "checkedAt": "2026-11-28T23:01:28.032942+00:00",
-        "error": {
-          "code": "HTTPError",
-          "detail": "Free provider unavailable"
-        }
+        "ok": true,
+        "posts": 12,
+        "checkedAt": "2026-11-29T00:51:01.623227+00:00",
+        "error": null
       },
       "White_Rabbit_OG": {
         "ok": true,
         "posts": 13,
-        "checkedAt": "2026-11-28T23:01:30.307563+00:00",
+        "checkedAt": "2026-11-29T00:51:05.025230+00:00",
         "error": null
       },
       "colonelhomsi": {
         "ok": true,
         "posts": 13,
-        "checkedAt": "2026-11-28T23:01:33.149236+00:00",
+        "checkedAt": "2026-11-29T00:51:06.527679+00:00",
         "error": null
       },
       "HydroGraphInc": {
         "ok": true,
         "posts": 19,
-        "checkedAt": "2026-11-28T23:01:34.982218+00:00",
+        "checkedAt": "2026-11-29T00:51:08.944719+00:00",
         "error": null
       }
     },
     "errors": [
-      "hkuppy",
-      "SantiagoAuFund",
-      "wmiddelkoop"
+      "SantiagoAuFund"
     ],
     "status": "partial"
   },
-  "count": 10,
-  "accountsWithPosts": 10,
-  "fetchedAt": "2026-11-28T23:01:38.201605+00:00",
+  "count": 12,
+  "accountsWithPosts": 12,
+  "fetchedAt": "2026-11-29T00:51:12.107252+00:00",
   "windowHours": 24,
   "curation": "top12_engagement_no_economist",
   "errors": [
-    "hkuppy",
-    "SantiagoAuFund",
-    "wmiddelkoop"
+    "SantiagoAuFund"
   ],
   "posts": [
     {
@@ -139,14 +129,14 @@
       "handle": "WatcherGuru",
       "createdAt": "2026-11-28T05:48:35+00:00",
       "createdAtMs": 1795844915000,
-      "likes": 9016,
-      "retweets": 1179,
+      "likes": 9218,
+      "retweets": 1205,
       "url": "https://x.com/WatcherGuru/status/2126553822302794050",
       "avatar": null,
       "slot": "engagement",
       "slot_order": 1,
-      "engagementScore": 10195,
-      "views": 828093
+      "engagementScore": 10423,
+      "views": 849828
     },
     {
       "id": "2126651808328396947",
@@ -155,14 +145,14 @@
       "handle": "KobeissiLetter",
       "createdAt": "2026-11-28T12:17:57+00:00",
       "createdAtMs": 1795868277000,
-      "likes": 5964,
-      "retweets": 674,
+      "likes": 6119,
+      "retweets": 694,
       "url": "https://x.com/KobeissiLetter/status/2126651808328396947",
       "avatar": null,
       "slot": "engagement",
       "slot_order": 2,
-      "engagementScore": 6638,
-      "views": 1011876,
+      "engagementScore": 6813,
+      "views": 1053202,
       "media_url": "https://pbs.twimg.com/media/HYNijEVW8AAB_fY.jpg?name=orig",
       "media_alt": "Attached post media"
     },
@@ -173,14 +163,14 @@
       "handle": "nntaleb",
       "createdAt": "2026-11-28T18:04:05+00:00",
       "createdAtMs": 1795889045000,
-      "likes": 4606,
-      "retweets": 342,
+      "likes": 5208,
+      "retweets": 377,
       "url": "https://x.com/nntaleb/status/2126738917743575059",
       "avatar": null,
       "slot": "engagement",
       "slot_order": 3,
-      "engagementScore": 4948,
-      "views": 314246
+      "engagementScore": 5585,
+      "views": 368896
     },
     {
       "id": "2126748068112437472",
@@ -189,32 +179,16 @@
       "handle": "zerohedge",
       "createdAt": "2026-11-28T18:40:27+00:00",
       "createdAtMs": 1795891227000,
-      "likes": 918,
-      "retweets": 211,
+      "likes": 1045,
+      "retweets": 244,
       "url": "https://x.com/zerohedge/status/2126748068112437472",
       "avatar": null,
       "slot": "engagement",
       "slot_order": 4,
-      "engagementScore": 1129,
-      "views": 73185,
+      "engagementScore": 1289,
+      "views": 78739,
       "media_url": "https://pbs.twimg.com/media/HYO6OFZasAAej7Q.jpg",
       "media_alt": "Attached post media"
-    },
-    {
-      "id": "2126506261097398372",
-      "text": "Uranium stocks will probably rally 50-60% off recent lows… thank you very much.   I got to figure 35-40% will be lay up by mid Jan   \n\n(Not advice. Just my thoughts)",
-      "author": "BambroughKevin",
-      "handle": "BambroughKevin",
-      "createdAt": "2026-11-28T02:39:35+00:00",
-      "createdAtMs": 1795833575000,
-      "likes": 290,
-      "retweets": 18,
-      "url": "https://x.com/BambroughKevin/status/2126506261097398372",
-      "avatar": null,
-      "slot": "engagement",
-      "slot_order": 5,
-      "engagementScore": 308,
-      "views": 18190
     },
     {
       "id": "2126737323840720904",
@@ -223,32 +197,46 @@
       "handle": "tferriss",
       "createdAt": "2026-11-28T17:57:45+00:00",
       "createdAtMs": 1795888665000,
-      "likes": 260,
-      "retweets": 22,
+      "likes": 304,
+      "retweets": 24,
       "url": "https://x.com/tferriss/status/2126737323840720904",
       "avatar": null,
       "slot": "engagement",
-      "slot_order": 6,
-      "engagementScore": 282,
-      "views": 26418
+      "slot_order": 5,
+      "engagementScore": 328,
+      "views": 32490
     },
     {
-      "id": "2126474251041742880",
-      "text": "Russian UAVs struck railway tank cars in Kamianske, in Dnipropetrovsk region..",
-      "author": "colonelhomsi",
-      "handle": "colonelhomsi",
-      "createdAt": "2026-11-28T00:32:24+00:00",
-      "createdAtMs": 1795825944000,
-      "likes": 138,
-      "retweets": 15,
-      "url": "https://x.com/colonelhomsi/status/2126474251041742880",
+      "id": "2126506261097398372",
+      "text": "Uranium stocks will probably rally 50-60% off recent lows… thank you very much.   I got to figure 35-40% will be lay up by mid Jan   \n\n(Not advice. Just my thoughts)",
+      "author": "BambroughKevin",
+      "handle": "BambroughKevin",
+      "createdAt": "2026-11-28T02:39:35+00:00",
+      "createdAtMs": 1795833575000,
+      "likes": 295,
+      "retweets": 18,
+      "url": "https://x.com/BambroughKevin/status/2126506261097398372",
+      "avatar": null,
+      "slot": "engagement",
+      "slot_order": 6,
+      "engagementScore": 313,
+      "views": 18713
+    },
+    {
+      "id": "2126578031166644492",
+      "text": "‘This week, all four precious metals gold, silver, platinum and palladium have seen price backwardation with their cash or spot price above futures prices. \nThis indicator along with increasingly positive lease rates for all of these metals signals growing market shortage’\n\n https://jensendavid.substack.com/p/turning-all-four-precious-metals?r=mo1r&utm_medium=ios",
+      "author": "wmiddelkoop",
+      "handle": "wmiddelkoop",
+      "createdAt": "2026-11-28T07:24:47+00:00",
+      "createdAtMs": 1795850687000,
+      "likes": 215,
+      "retweets": 28,
+      "url": "https://x.com/wmiddelkoop/status/2126578031166644492",
       "avatar": null,
       "slot": "engagement",
       "slot_order": 7,
-      "engagementScore": 153,
-      "views": 3188,
-      "media_url": "https://pbs.twimg.com/media/HYLBDHuXUAAC3aa.png?name=orig",
-      "media_alt": "Attached post media"
+      "engagementScore": 243,
+      "views": 14410
     },
     {
       "id": "2126721867180544105",
@@ -257,15 +245,33 @@
       "handle": "quakes99",
       "createdAt": "2026-11-28T16:56:20+00:00",
       "createdAtMs": 1795884980000,
-      "likes": 121,
-      "retweets": 15,
+      "likes": 135,
+      "retweets": 16,
       "url": "https://x.com/quakes99/status/2126721867180544105",
       "avatar": null,
       "slot": "engagement",
       "slot_order": 8,
-      "engagementScore": 136,
-      "views": 4198,
+      "engagementScore": 151,
+      "views": 5970,
       "media_url": "https://pbs.twimg.com/media/HYOf_PPakAAtwCC.png?name=orig",
+      "media_alt": "Attached post media"
+    },
+    {
+      "id": "2126752559721226506",
+      "text": "Looks like Bessent is taking his year-end tax-loss…🤭🤭",
+      "author": "hkuppy",
+      "handle": "hkuppy",
+      "createdAt": "2026-11-28T18:58:18+00:00",
+      "createdAtMs": 1795892298000,
+      "likes": 120,
+      "retweets": 7,
+      "url": "https://x.com/hkuppy/status/2126752559721226506",
+      "avatar": null,
+      "slot": "engagement",
+      "slot_order": 9,
+      "engagementScore": 127,
+      "views": 14673,
+      "media_url": "https://pbs.twimg.com/media/HYNijEVW8AAB_fY?format=jpg&name=small",
       "media_alt": "Attached post media"
     },
     {
@@ -275,33 +281,51 @@
       "handle": "JoshYoung",
       "createdAt": "2026-11-28T14:09:11+00:00",
       "createdAtMs": 1795874951000,
-      "likes": 94,
+      "likes": 105,
       "retweets": 3,
       "url": "https://x.com/JoshYoung/status/2126679802312851577",
       "avatar": null,
       "slot": "engagement",
-      "slot_order": 9,
-      "engagementScore": 97,
-      "views": 8130,
+      "slot_order": 10,
+      "engagementScore": 108,
+      "views": 8553,
       "media_url": "https://pbs.twimg.com/media/HYNdFYVXIAAhXoB?format=jpg&name=small",
       "media_alt": "Attached post media"
     },
     {
-      "id": "2126685077535109525",
-      "text": "This uncertainty can be seen in the IVs for the just-listed $ANT options. \nDec ATM is ~90% (vs NVDA 70%, MSFT 36%, GOOG 39%, AVGO 45%, SPCX 62%; SKHY 83%; MU, SNDK are higher at 90s and 118%)",
-      "author": "BarbarianCap",
-      "handle": "BarbarianCap",
-      "createdAt": "2026-11-28T14:30:09+00:00",
-      "createdAtMs": 1795876209000,
-      "likes": 7,
-      "retweets": 0,
-      "url": "https://x.com/BarbarianCap/status/2126685077535109525",
+      "id": "2126725766276845762",
+      "text": "Europe is recording record natural gas withdrawals from underground storage facilities for the fourth consecutive day!",
+      "author": "colonelhomsi",
+      "handle": "colonelhomsi",
+      "createdAt": "2026-11-28T17:11:49+00:00",
+      "createdAtMs": 1795885909000,
+      "likes": 10,
+      "retweets": 2,
+      "url": "https://x.com/colonelhomsi/status/2126725766276845762",
       "avatar": null,
       "slot": "engagement",
-      "slot_order": 10,
-      "engagementScore": 7,
-      "views": 2451,
-      "media_url": "https://pbs.twimg.com/media/HYIvpk6XIAABlG_?format=jpg&name=small",
+      "slot_order": 11,
+      "engagementScore": 12,
+      "views": 1226,
+      "media_url": "https://pbs.twimg.com/media/HYOly9dWYAAJHVF.jpg?name=orig",
+      "media_alt": "Attached post media"
+    },
+    {
+      "id": "2126787033058463851",
+      "text": "never knew why this guy was famous",
+      "author": "BarbarianCap",
+      "handle": "BarbarianCap",
+      "createdAt": "2026-11-28T21:15:17+00:00",
+      "createdAtMs": 1795900517000,
+      "likes": 9,
+      "retweets": 0,
+      "url": "https://x.com/BarbarianCap/status/2126787033058463851",
+      "avatar": null,
+      "slot": "engagement",
+      "slot_order": 12,
+      "engagementScore": 9,
+      "views": 1979,
+      "media_url": "https://pbs.twimg.com/media/HYPN6LdW0AAm94d?format=jpg&name=small",
       "media_alt": "Attached post media"
     }
   ]
