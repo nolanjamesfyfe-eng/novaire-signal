@@ -4662,6 +4662,10 @@ def render_html(weather, bangkok_news, zh_news, portfolio_data, catalysts,
     .footer-powered{{font-size:.62rem;color:var(--dim);margin-top:14px;letter-spacing:.05em}}
     .footer-powered a{{color:var(--gold);text-decoration:none;opacity:.82;transition:opacity .15s}}
     .footer-powered a:hover,.footer-powered a:focus-visible{{opacity:1;text-decoration:underline;text-underline-offset:3px}}
+    .footer-wizphil{{margin-top:8px;font-family:var(--serif);font-size:.72rem;font-style:italic;letter-spacing:.12em}}
+    .footer-wizphil a{{color:var(--gold);text-decoration:none;opacity:.78;transition:opacity .15s}}
+    .footer-wizphil a:hover,.footer-wizphil a:focus-visible{{opacity:1;text-decoration:underline;text-underline-offset:3px}}
+    .footer-wizphil span{{font-style:normal;font-size:.68rem}}
     .eco-links{{display:flex;justify-content:center;gap:20px;margin-top:12px;flex-wrap:wrap}}
     .eco-link{{font-size:.7rem;color:var(--gold);text-decoration:none;opacity:.7;transition:opacity .15s;letter-spacing:.06em}}
     .eco-link:hover{{opacity:1}}
@@ -5157,6 +5161,7 @@ def render_html(weather, bangkok_news, zh_news, portfolio_data, catalysts,
       <a href="https://evolution-fund.vercel.app" class="eco-link">Evolution Fund</a>
     </div>
     <div class="footer-powered">Powered by <a href="https://novairecito.com" aria-label="Open Novairecito OS">Novairecito OS</a></div>
+    <div class="footer-wizphil"><a href="https://share.wizard001.com/the-wisdom-of-peirce-cd5a8041d065c9cbfd9c4bd4e9f51137c5e1/" target="_blank" rel="noopener" aria-label="Open Wizard Philosophy"><span aria-hidden="true">📖</span> Wizard Philosophy</a></div>
     <div class="footer-sub">Live data · Updated every 2 hours · 24/7</div>
   </div>
 
