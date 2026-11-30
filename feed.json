@@ -2,58 +2,64 @@
   "ok": true,
   "status": "partial",
   "diagnostics": {
-    "attemptedAt": "2026-11-30T21:15:33.346152+00:00",
+    "attemptedAt": "2026-11-30T23:00:37.452861+00:00",
     "provider": "FxTwitter public (free)",
     "identity": null,
     "accountsRequested": 16,
-    "accountsSucceeded": 15,
+    "accountsSucceeded": 13,
     "sources": {
       "zerohedge": {
         "ok": true,
-        "posts": 14,
-        "checkedAt": "2026-11-30T21:15:35.179009+00:00",
+        "posts": 18,
+        "checkedAt": "2026-11-30T23:00:39.277037+00:00",
         "error": null
       },
       "KobeissiLetter": {
-        "ok": true,
-        "posts": 20,
-        "checkedAt": "2026-11-30T21:15:38.008934+00:00",
-        "error": null
+        "ok": false,
+        "posts": 0,
+        "checkedAt": "2026-11-30T23:00:43.756843+00:00",
+        "error": {
+          "code": "HTTPError",
+          "detail": "Free provider unavailable"
+        }
       },
       "BambroughKevin": {
-        "ok": true,
-        "posts": 14,
-        "checkedAt": "2026-11-30T21:15:42.911697+00:00",
-        "error": null
+        "ok": false,
+        "posts": 0,
+        "checkedAt": "2026-11-30T23:00:48.230245+00:00",
+        "error": {
+          "code": "HTTPError",
+          "detail": "Free provider unavailable"
+        }
       },
       "hkuppy": {
         "ok": true,
         "posts": 9,
-        "checkedAt": "2026-11-30T21:15:44.595788+00:00",
+        "checkedAt": "2026-11-30T23:00:50.149014+00:00",
         "error": null
       },
       "quakes99": {
         "ok": true,
-        "posts": 3,
-        "checkedAt": "2026-11-30T21:15:46.871549+00:00",
+        "posts": 5,
+        "checkedAt": "2026-11-30T23:00:52.553554+00:00",
         "error": null
       },
       "WatcherGuru": {
         "ok": true,
         "posts": 13,
-        "checkedAt": "2026-11-30T21:15:50.826833+00:00",
+        "checkedAt": "2026-11-30T23:00:53.918000+00:00",
         "error": null
       },
       "nntaleb": {
         "ok": true,
         "posts": 9,
-        "checkedAt": "2026-11-30T21:15:53.985443+00:00",
+        "checkedAt": "2026-11-30T23:00:56.052241+00:00",
         "error": null
       },
       "tferriss": {
         "ok": false,
         "posts": 0,
-        "checkedAt": "2026-11-30T21:15:58.453825+00:00",
+        "checkedAt": "2026-11-30T23:01:00.611252+00:00",
         "error": {
           "code": "HTTPError",
           "detail": "Free provider unavailable"
@@ -62,63 +68,67 @@
       "JohnPolomny": {
         "ok": true,
         "posts": 2,
-        "checkedAt": "2026-11-30T21:16:00.048169+00:00",
+        "checkedAt": "2026-11-30T23:01:03.751417+00:00",
         "error": null
       },
       "SantiagoAuFund": {
         "ok": true,
-        "posts": 5,
-        "checkedAt": "2026-11-30T21:16:02.048788+00:00",
+        "posts": 4,
+        "checkedAt": "2026-11-30T23:01:06.333976+00:00",
         "error": null
       },
       "BarbarianCap": {
         "ok": true,
         "posts": 14,
-        "checkedAt": "2026-11-30T21:16:03.892553+00:00",
+        "checkedAt": "2026-11-30T23:01:08.903404+00:00",
         "error": null
       },
       "JoshYoung": {
         "ok": true,
         "posts": 15,
-        "checkedAt": "2026-11-30T21:16:07.051871+00:00",
+        "checkedAt": "2026-11-30T23:01:11.166088+00:00",
         "error": null
       },
       "wmiddelkoop": {
         "ok": true,
         "posts": 9,
-        "checkedAt": "2026-11-30T21:16:09.775914+00:00",
+        "checkedAt": "2026-11-30T23:01:13.626365+00:00",
         "error": null
       },
       "White_Rabbit_OG": {
         "ok": true,
         "posts": 13,
-        "checkedAt": "2026-11-30T21:16:12.817705+00:00",
+        "checkedAt": "2026-11-30T23:01:17.933911+00:00",
         "error": null
       },
       "colonelhomsi": {
         "ok": true,
-        "posts": 7,
-        "checkedAt": "2026-11-30T21:16:15.532330+00:00",
+        "posts": 9,
+        "checkedAt": "2026-11-30T23:01:19.082206+00:00",
         "error": null
       },
       "HydroGraphInc": {
         "ok": true,
         "posts": 19,
-        "checkedAt": "2026-11-30T21:16:17.916992+00:00",
+        "checkedAt": "2026-11-30T23:01:23.635585+00:00",
         "error": null
       }
     },
     "errors": [
+      "KobeissiLetter",
+      "BambroughKevin",
       "tferriss"
     ],
     "status": "partial"
   },
-  "count": 11,
-  "accountsWithPosts": 11,
-  "fetchedAt": "2026-11-30T21:16:21.222888+00:00",
+  "count": 9,
+  "accountsWithPosts": 9,
+  "fetchedAt": "2026-11-30T23:01:26.511741+00:00",
   "windowHours": 24,
   "curation": "top12_engagement_no_economist",
   "errors": [
+    "KobeissiLetter",
+    "BambroughKevin",
     "tferriss"
   ],
   "posts": [
@@ -129,51 +139,15 @@
       "handle": "WatcherGuru",
       "createdAt": "2026-11-30T16:05:29+00:00",
       "createdAtMs": 1796054729000,
-      "likes": 10948,
-      "retweets": 602,
+      "likes": 11922,
+      "retweets": 648,
       "url": "https://x.com/WatcherGuru/status/2127433846887178740",
       "avatar": null,
       "slot": "engagement",
       "slot_order": 1,
-      "engagementScore": 11550,
-      "views": 660175,
+      "engagementScore": 12570,
+      "views": 737912,
       "media_url": "https://pbs.twimg.com/media/HYYq9OOXIAABwB2.jpg",
-      "media_alt": "Attached post media"
-    },
-    {
-      "id": "2127435945951600909",
-      "text": "BREAKING: Nvidia, $NVDA, is considering replacing its current board members after the Jensen Huang situation, per Semafor.\n\nThe move would reportedly be a \"response to criticism\" about the board's handling of the Jensen Huang situation.\n\nNvidia's stock is moving higher on the news.",
-      "author": "KobeissiLetter",
-      "handle": "KobeissiLetter",
-      "createdAt": "2026-11-30T16:13:50+00:00",
-      "createdAtMs": 1796055230000,
-      "likes": 8840,
-      "retweets": 533,
-      "url": "https://x.com/KobeissiLetter/status/2127435945951600909",
-      "avatar": null,
-      "slot": "engagement",
-      "slot_order": 2,
-      "engagementScore": 9373,
-      "views": 475058,
-      "media_url": "https://pbs.twimg.com/media/HYYr--SXMAAYCte.png",
-      "media_alt": "Attached post media"
-    },
-    {
-      "id": "2127173232705122759",
-      "text": "Your claim is genetic [in the ancestry sense].\nBring genetics, then.",
-      "author": "nntaleb",
-      "handle": "nntaleb",
-      "createdAt": "2026-11-29T22:49:54+00:00",
-      "createdAtMs": 1795992594000,
-      "likes": 872,
-      "retweets": 84,
-      "url": "https://x.com/nntaleb/status/2127173232705122759",
-      "avatar": null,
-      "slot": "engagement",
-      "slot_order": 3,
-      "engagementScore": 956,
-      "views": 61354,
-      "media_url": "https://pbs.twimg.com/media/HYU_Uv9agAEl2Gf.jpg",
       "media_alt": "Attached post media"
     },
     {
@@ -183,15 +157,33 @@
       "handle": "zerohedge",
       "createdAt": "2026-11-30T20:38:57+00:00",
       "createdAtMs": 1796071137000,
-      "likes": 522,
-      "retweets": 74,
+      "likes": 1699,
+      "retweets": 235,
       "url": "https://x.com/zerohedge/status/2127502667039510672",
       "avatar": null,
       "slot": "engagement",
-      "slot_order": 4,
-      "engagementScore": 596,
-      "views": 37603,
+      "slot_order": 2,
+      "engagementScore": 1934,
+      "views": 71423,
       "media_url": "https://pbs.twimg.com/media/HYZoVaIXkAEz_mE.jpg?name=orig",
+      "media_alt": "Attached post media"
+    },
+    {
+      "id": "2127350435434663943",
+      "text": "The NYT just letting us know that the news can be fake even when the (selected) facts are true.",
+      "author": "nntaleb",
+      "handle": "nntaleb",
+      "createdAt": "2026-11-30T10:34:02+00:00",
+      "createdAtMs": 1796034842000,
+      "likes": 858,
+      "retweets": 123,
+      "url": "https://x.com/nntaleb/status/2127350435434663943",
+      "avatar": null,
+      "slot": "engagement",
+      "slot_order": 3,
+      "engagementScore": 981,
+      "views": 44740,
+      "media_url": "https://pbs.twimg.com/media/HYXd8bhWsAATwuW.jpg?name=orig",
       "media_alt": "Attached post media"
     },
     {
@@ -201,62 +193,32 @@
       "handle": "wmiddelkoop",
       "createdAt": "2026-11-30T12:23:44+00:00",
       "createdAtMs": 1796041424000,
-      "likes": 259,
-      "retweets": 28,
+      "likes": 270,
+      "retweets": 29,
       "url": "https://x.com/wmiddelkoop/status/2127378041772945649",
       "avatar": null,
       "slot": "engagement",
-      "slot_order": 5,
-      "engagementScore": 287,
-      "views": 18455
+      "slot_order": 4,
+      "engagementScore": 299,
+      "views": 19706
     },
     {
-      "id": "2127396465542606968",
-      "text": "So uranium sector has a deeply negative month and terrible year.  Technically it looks like it bottomed.  Nice volume on the various ETFs. \n\nAnd then after Friday’s close we got Texas lifting ban on Ai data centers. Taiwan reversing policy on nuclear power and Spain flipping to a pro nuclear gov.  \n\nHaving bought this low (hopefully bottom) I’m very interested to see how the sector reacts to positive news catalysts.  \n\nAs many point out.  The uranium price is holding firm and the long term contract market is strengthening.  \n\nAnother major event to consider is the politics and polices that may develop in Kazakhstan.   With senior people being arrested and being accused of taking bribes when selling uranium the dynamic could be rather explosive.   \n\nI wonder which contracts and with which companies have resulted due to foul play.  Also, given the current situation I would think those responsible for new sales will be extremely careful to make sure to get top dollar and not risk being accused of selling below market. \n\nThis controversy could turn into a much bigger story.  Perhaps the new contracting regime will not be so nuclear utility friendly?  If they have a mandate to maximize price shouldn’t they consider curtailing production and obtaining much higher prices?  It’s not like the USA is capable or willing to permit and ramp up production anytime soon.   \n\nMost of the world is struggling to bring on mine supply.   It should be clear as day that the nation would be better off preserving reserves in the ground or stockpiling. Rather than maxing production.  \n\nSeems to me like @NAC_Kazatomprom has the ability to reduce production by 10% and the result should be a price rise that would double current profitability while slowing reserve depletion.  \n\nI hope they read this message…. :)",
-      "author": "BambroughKevin",
-      "handle": "BambroughKevin",
-      "createdAt": "2026-11-30T13:36:57+00:00",
-      "createdAtMs": 1796045817000,
-      "likes": 250,
-      "retweets": 18,
-      "url": "https://x.com/BambroughKevin/status/2127396465542606968",
-      "avatar": null,
-      "slot": "engagement",
-      "slot_order": 6,
-      "engagementScore": 268,
-      "views": 18819
-    },
-    {
-      "id": "2127245229032129023",
-      "text": "What's it like to make money in oil & gas stocks in an 11+ year bear market?\n\nA little like this:",
+      "id": "2127440794495996164",
+      "text": "China is loading up on oil ... and you're bearish?",
       "author": "JoshYoung",
       "handle": "JoshYoung",
-      "createdAt": "2026-11-30T03:35:59+00:00",
-      "createdAtMs": 1796009759000,
-      "likes": 188,
-      "retweets": 5,
-      "url": "https://x.com/JoshYoung/status/2127245229032129023",
+      "createdAt": "2026-11-30T16:33:06+00:00",
+      "createdAtMs": 1796056386000,
+      "likes": 189,
+      "retweets": 10,
+      "url": "https://x.com/JoshYoung/status/2127440794495996164",
       "avatar": null,
       "slot": "engagement",
-      "slot_order": 7,
-      "engagementScore": 193,
-      "views": 17026
-    },
-    {
-      "id": "2127174256844804185",
-      "text": "Russia deploys Yars nuclear missile systems near Barnaul!\n\nThe movement of mobile Yars nuclear missile systems has suddenly increased in Russia, causing concern for the enemy!",
-      "author": "colonelhomsi",
-      "handle": "colonelhomsi",
-      "createdAt": "2026-11-29T22:53:58+00:00",
-      "createdAtMs": 1795992838000,
-      "likes": 58,
-      "retweets": 12,
-      "url": "https://x.com/colonelhomsi/status/2127174256844804185",
-      "avatar": null,
-      "slot": "engagement",
-      "slot_order": 8,
-      "engagementScore": 70,
-      "views": 2330
+      "slot_order": 5,
+      "engagementScore": 199,
+      "views": 5865,
+      "media_url": "https://pbs.twimg.com/media/HYXJlTwWoAAQd0e?format=jpg&name=small",
+      "media_alt": "Attached post media"
     },
     {
       "id": "2127491523117998129",
@@ -265,32 +227,50 @@
       "handle": "quakes99",
       "createdAt": "2026-11-30T19:54:40+00:00",
       "createdAtMs": 1796068480000,
-      "likes": 65,
-      "retweets": 4,
+      "likes": 91,
+      "retweets": 8,
       "url": "https://x.com/quakes99/status/2127491523117998129",
       "avatar": null,
       "slot": "engagement",
-      "slot_order": 9,
-      "engagementScore": 69,
-      "views": 2804,
+      "slot_order": 6,
+      "engagementScore": 99,
+      "views": 3882,
       "media_url": "https://pbs.twimg.com/media/HYZeQx3boAAzTkC.png?name=orig",
       "media_alt": "Attached post media"
     },
     {
-      "id": "2127437384446861582",
-      "text": "always fun to hear the newest lies the zealots will come up with about you when you refuse to join their cult...😅",
+      "id": "2127501777398321638",
+      "text": "Moving from Wall Street to Y'all Street...\nhttps://santiagocapital.com/equities-in-dallas/",
       "author": "SantiagoAuFund",
       "handle": "SantiagoAuFund",
-      "createdAt": "2026-11-30T16:19:32+00:00",
-      "createdAtMs": 1796055572000,
-      "likes": 57,
-      "retweets": 1,
-      "url": "https://x.com/SantiagoAuFund/status/2127437384446861582",
+      "createdAt": "2026-11-30T20:35:25+00:00",
+      "createdAtMs": 1796070925000,
+      "likes": 78,
+      "retweets": 4,
+      "url": "https://x.com/SantiagoAuFund/status/2127501777398321638",
       "avatar": null,
       "slot": "engagement",
-      "slot_order": 10,
-      "engagementScore": 58,
-      "views": 7490
+      "slot_order": 7,
+      "engagementScore": 82,
+      "views": 12226
+    },
+    {
+      "id": "2127448933127364675",
+      "text": "Russia is prepared to respond to any threat to its existence, stated Sergey Naryshkin, head of the Foreign Intelligence Service.\n\nHe noted that the country takes its status as a nuclear power very seriously, but that it would stop at nothing should a threat become existential.",
+      "author": "colonelhomsi",
+      "handle": "colonelhomsi",
+      "createdAt": "2026-11-30T17:05:26+00:00",
+      "createdAtMs": 1796058326000,
+      "likes": 22,
+      "retweets": 4,
+      "url": "https://x.com/colonelhomsi/status/2127448933127364675",
+      "avatar": null,
+      "slot": "engagement",
+      "slot_order": 8,
+      "engagementScore": 26,
+      "views": 1312,
+      "media_url": "https://pbs.twimg.com/media/HYY3hKKWAAAUhRH.jpg?name=orig",
+      "media_alt": "Attached post media"
     },
     {
       "id": "2127379750746492968",
@@ -304,9 +284,9 @@
       "url": "https://x.com/BarbarianCap/status/2127379750746492968",
       "avatar": null,
       "slot": "engagement",
-      "slot_order": 11,
+      "slot_order": 9,
       "engagementScore": 8,
-      "views": 2660
+      "views": 2704
     }
   ]
 }
