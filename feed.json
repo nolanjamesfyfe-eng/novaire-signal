@@ -1,167 +1,136 @@
 {
   "ok": true,
-  "status": "partial",
+  "status": "ok",
   "diagnostics": {
-    "attemptedAt": "2026-11-30T02:00:54.672558+00:00",
+    "attemptedAt": "2026-11-30T02:03:01.804241+00:00",
     "provider": "FxTwitter public (free)",
     "identity": null,
     "accountsRequested": 16,
-    "accountsSucceeded": 7,
+    "accountsSucceeded": 16,
     "sources": {
       "zerohedge": {
         "ok": true,
         "posts": 16,
-        "checkedAt": "2026-11-30T02:00:56.463167+00:00",
+        "checkedAt": "2026-11-30T02:03:03.535138+00:00",
         "error": null
       },
       "KobeissiLetter": {
-        "ok": false,
-        "posts": 0,
-        "checkedAt": "2026-11-30T02:01:00.525076+00:00",
-        "error": {
-          "code": "HTTPError",
-          "detail": "Free provider unavailable"
-        }
+        "ok": true,
+        "posts": 18,
+        "checkedAt": "2026-11-30T02:03:04.721645+00:00",
+        "error": null
       },
       "BambroughKevin": {
         "ok": true,
         "posts": 13,
-        "checkedAt": "2026-11-30T02:01:02.498782+00:00",
+        "checkedAt": "2026-11-30T02:03:05.963851+00:00",
         "error": null
       },
       "hkuppy": {
         "ok": true,
         "posts": 9,
-        "checkedAt": "2026-11-30T02:01:04.451845+00:00",
+        "checkedAt": "2026-11-30T02:03:09.382910+00:00",
         "error": null
       },
       "quakes99": {
-        "ok": false,
-        "posts": 0,
-        "checkedAt": "2026-11-30T02:01:08.635872+00:00",
-        "error": {
-          "code": "HTTPError",
-          "detail": "Free provider unavailable"
-        }
+        "ok": true,
+        "posts": 2,
+        "checkedAt": "2026-11-30T02:03:12.186620+00:00",
+        "error": null
       },
       "WatcherGuru": {
         "ok": true,
         "posts": 12,
-        "checkedAt": "2026-11-30T02:01:10.358543+00:00",
+        "checkedAt": "2026-11-30T02:03:16.049748+00:00",
         "error": null
       },
       "nntaleb": {
         "ok": true,
         "posts": 9,
-        "checkedAt": "2026-11-30T02:01:13.748645+00:00",
+        "checkedAt": "2026-11-30T02:03:18.263771+00:00",
         "error": null
       },
       "tferriss": {
-        "ok": false,
-        "posts": 0,
-        "checkedAt": "2026-11-30T02:01:17.877225+00:00",
-        "error": {
-          "code": "HTTPError",
-          "detail": "Free provider unavailable"
-        }
+        "ok": true,
+        "posts": 7,
+        "checkedAt": "2026-11-30T02:03:21.437965+00:00",
+        "error": null
       },
       "JohnPolomny": {
-        "ok": false,
-        "posts": 0,
-        "checkedAt": "2026-11-30T02:01:22.382046+00:00",
-        "error": {
-          "code": "HTTPError",
-          "detail": "Free provider unavailable"
-        }
+        "ok": true,
+        "posts": 2,
+        "checkedAt": "2026-11-30T02:03:24.180423+00:00",
+        "error": null
       },
       "SantiagoAuFund": {
         "ok": true,
         "posts": 6,
-        "checkedAt": "2026-11-30T02:01:24.140569+00:00",
+        "checkedAt": "2026-11-30T02:03:25.679413+00:00",
         "error": null
       },
       "BarbarianCap": {
-        "ok": false,
-        "posts": 0,
-        "checkedAt": "2026-11-30T02:01:28.363709+00:00",
-        "error": {
-          "code": "HTTPError",
-          "detail": "Free provider unavailable"
-        }
+        "ok": true,
+        "posts": 12,
+        "checkedAt": "2026-11-30T02:03:28.783830+00:00",
+        "error": null
       },
       "JoshYoung": {
-        "ok": false,
-        "posts": 0,
-        "checkedAt": "2026-11-30T02:01:32.895530+00:00",
-        "error": {
-          "code": "HTTPError",
-          "detail": "Free provider unavailable"
-        }
+        "ok": true,
+        "posts": 11,
+        "checkedAt": "2026-11-30T02:03:30.227386+00:00",
+        "error": null
       },
       "wmiddelkoop": {
-        "ok": false,
-        "posts": 0,
-        "checkedAt": "2026-11-30T02:01:37.389359+00:00",
-        "error": {
-          "code": "HTTPError",
-          "detail": "Free provider unavailable"
-        }
+        "ok": true,
+        "posts": 12,
+        "checkedAt": "2026-11-30T02:03:33.978864+00:00",
+        "error": null
       },
       "White_Rabbit_OG": {
-        "ok": false,
-        "posts": 0,
-        "checkedAt": "2026-11-30T02:01:41.864038+00:00",
-        "error": {
-          "code": "HTTPError",
-          "detail": "Free provider unavailable"
-        }
+        "ok": true,
+        "posts": 13,
+        "checkedAt": "2026-11-30T02:03:38.059139+00:00",
+        "error": null
       },
       "colonelhomsi": {
         "ok": true,
         "posts": 13,
-        "checkedAt": "2026-11-30T02:01:43.380131+00:00",
+        "checkedAt": "2026-11-30T02:03:42.990799+00:00",
         "error": null
       },
       "HydroGraphInc": {
-        "ok": false,
-        "posts": 0,
-        "checkedAt": "2026-11-30T02:01:47.910378+00:00",
-        "error": {
-          "code": "HTTPError",
-          "detail": "Free provider unavailable"
-        }
+        "ok": true,
+        "posts": 19,
+        "checkedAt": "2026-11-30T02:03:45.214833+00:00",
+        "error": null
       }
     },
-    "errors": [
-      "KobeissiLetter",
-      "quakes99",
-      "tferriss",
-      "JohnPolomny",
-      "BarbarianCap",
-      "JoshYoung",
-      "wmiddelkoop",
-      "White_Rabbit_OG",
-      "HydroGraphInc"
-    ],
-    "status": "partial"
+    "errors": [],
+    "status": "ok"
   },
-  "count": 7,
-  "accountsWithPosts": 7,
-  "fetchedAt": "2026-11-30T02:01:50.005577+00:00",
+  "count": 12,
+  "accountsWithPosts": 12,
+  "fetchedAt": "2026-11-30T02:03:48.435143+00:00",
   "windowHours": 24,
   "curation": "top12_engagement_no_economist",
-  "errors": [
-    "KobeissiLetter",
-    "quakes99",
-    "tferriss",
-    "JohnPolomny",
-    "BarbarianCap",
-    "JoshYoung",
-    "wmiddelkoop",
-    "White_Rabbit_OG",
-    "HydroGraphInc"
-  ],
+  "errors": [],
   "posts": [
+    {
+      "id": "2127055985529475092",
+      "text": "BREAKING: Democrats are moving to eliminate the Grantor Retained Annuity Trust (GRAT) tax loophole, widely used by US tech billionaires to avoid billions of dollars in estate and gift taxes, per FT.\n\nThe loophole allows wealthy Americans to transfer asset appreciation to their heirs without paying the 40% gift and estate tax.",
+      "author": "KobeissiLetter",
+      "handle": "KobeissiLetter",
+      "createdAt": "2026-11-29T15:04:00+00:00",
+      "createdAtMs": 1795964640000,
+      "likes": 10274,
+      "retweets": 908,
+      "url": "https://x.com/KobeissiLetter/status/2127055985529475092",
+      "avatar": null,
+      "slot": "engagement",
+      "slot_order": 1,
+      "engagementScore": 11182,
+      "views": 1191837
+    },
     {
       "id": "2127077422281482680",
       "text": "JUST IN: 🇨🇳 Chinese scientists develop new technology to turn carbon dioxide into breathable oxygen for future Mars missions.",
@@ -169,14 +138,14 @@
       "handle": "WatcherGuru",
       "createdAt": "2026-11-29T16:29:11+00:00",
       "createdAtMs": 1795969751000,
-      "likes": 7340,
-      "retweets": 678,
+      "likes": 7346,
+      "retweets": 679,
       "url": "https://x.com/WatcherGuru/status/2127077422281482680",
       "avatar": null,
       "slot": "engagement",
-      "slot_order": 1,
-      "engagementScore": 8018,
-      "views": 403835,
+      "slot_order": 2,
+      "engagementScore": 8025,
+      "views": 404156,
       "media_url": "https://pbs.twimg.com/media/HYTlpI0WoAA6Dgc.jpg?name=orig",
       "media_alt": "Attached post media"
     },
@@ -187,14 +156,14 @@
       "handle": "zerohedge",
       "createdAt": "2026-11-29T21:22:04+00:00",
       "createdAtMs": 1795987324000,
-      "likes": 4169,
+      "likes": 4173,
       "retweets": 267,
       "url": "https://x.com/zerohedge/status/2127151127678357724",
       "avatar": null,
       "slot": "engagement",
-      "slot_order": 2,
-      "engagementScore": 4436,
-      "views": 141932
+      "slot_order": 3,
+      "engagementScore": 4440,
+      "views": 142100
     },
     {
       "id": "2127000635094843886",
@@ -208,9 +177,9 @@
       "url": "https://x.com/nntaleb/status/2127000635094843886",
       "avatar": null,
       "slot": "engagement",
-      "slot_order": 3,
+      "slot_order": 4,
       "engagementScore": 1846,
-      "views": 75441
+      "views": 75487
     },
     {
       "id": "2127037805830226366",
@@ -224,9 +193,27 @@
       "url": "https://x.com/BambroughKevin/status/2127037805830226366",
       "avatar": null,
       "slot": "engagement",
-      "slot_order": 4,
+      "slot_order": 5,
       "engagementScore": 363,
-      "views": 26906
+      "views": 26948
+    },
+    {
+      "id": "2127122497166627062",
+      "text": "The oil super glut narrative is wild",
+      "author": "JoshYoung",
+      "handle": "JoshYoung",
+      "createdAt": "2026-11-29T19:28:18+00:00",
+      "createdAtMs": 1795980498000,
+      "likes": 252,
+      "retweets": 12,
+      "url": "https://x.com/JoshYoung/status/2127122497166627062",
+      "avatar": null,
+      "slot": "engagement",
+      "slot_order": 6,
+      "engagementScore": 264,
+      "views": 16617,
+      "media_url": "https://pbs.twimg.com/media/HYT3__iWQAABR3o?format=jpg&name=small",
+      "media_alt": "Attached post media"
     },
     {
       "id": "2127102790149267642",
@@ -240,11 +227,43 @@
       "url": "https://x.com/SantiagoAuFund/status/2127102790149267642",
       "avatar": null,
       "slot": "engagement",
-      "slot_order": 5,
+      "slot_order": 7,
       "engagementScore": 138,
-      "views": 16023,
+      "views": 16041,
       "media_url": "https://pbs.twimg.com/media/HYTMgw0XgAAWFIP?format=jpg&name=small",
       "media_alt": "Attached post media"
+    },
+    {
+      "id": "2126991164800684138",
+      "text": "Great Silver Intel \n\nhttps://youtu.be/FxxDCw_VQaY?is=_IlAdE45mBSRBI6Y",
+      "author": "wmiddelkoop",
+      "handle": "wmiddelkoop",
+      "createdAt": "2026-11-29T10:46:25+00:00",
+      "createdAtMs": 1795949185000,
+      "likes": 116,
+      "retweets": 17,
+      "url": "https://x.com/wmiddelkoop/status/2126991164800684138",
+      "avatar": null,
+      "slot": "engagement",
+      "slot_order": 8,
+      "engagementScore": 133,
+      "views": 14868
+    },
+    {
+      "id": "2127205055732285816",
+      "text": "“I think of a hero as someone who understands the degree of responsibility that comes with his freedom.” — ​Bob Dylan",
+      "author": "tferriss",
+      "handle": "tferriss",
+      "createdAt": "2026-11-30T00:56:21+00:00",
+      "createdAtMs": 1796000181000,
+      "likes": 118,
+      "retweets": 9,
+      "url": "https://x.com/tferriss/status/2127205055732285816",
+      "avatar": null,
+      "slot": "engagement",
+      "slot_order": 9,
+      "engagementScore": 127,
+      "views": 13657
     },
     {
       "id": "2127089275137347867",
@@ -258,10 +277,28 @@
       "url": "https://x.com/hkuppy/status/2127089275137347867",
       "avatar": null,
       "slot": "engagement",
-      "slot_order": 6,
+      "slot_order": 10,
       "engagementScore": 122,
-      "views": 18623,
+      "views": 18646,
       "media_url": "https://pbs.twimg.com/media/HYSbd5pXYAAmFiy?format=jpg&name=large",
+      "media_alt": "Attached post media"
+    },
+    {
+      "id": "2127147169748836776",
+      "text": "Hey #Uranium fam!👋  I went in big on 5 U #stocks this past week when a very rare event occurred!🦕☄️ It's an event that excites BUY LOW - SELL HIGH investors🤑 after months of a completely insane U sector selloff tied to #AI tech and #Metals & #Mining thematic basket dumping🧺🤖💻🪙⛏️⤵️🗑️🤪 during a period in which the #Nuclear fuel #investing thesis has actually grown even more bullish than it was at the start of 2026!⏫⚛️⛽️🗜️🐂\n\nWhat I saw along with a multitude of other chart watchers📈👀 was 3 upward trending momentum indicators crossing BUY signal thresholds simultaneously!⤴️🛒🛒🛒🚨 \n\n🧑‍🏫These 3 indicators together form a rare triumvirate of signals marking a reversal from a downtrend to an uptrend, in other words the very strong probability that a stock has hit bottom and has begun a recovery cycle.📉↪️📈\n✅Relative Strength Index (RSI)\n✅Moving Average Convergence Divergence (MACD)\n✅Stochastic Oscillator (Stochastics)\n\nWhen the 3 Kings of Technical Analysis show up together bearing gifts🎁👑 under a shining bright Uranium star in the heavens🌟 imho it's a sign that NOW is the time to begin investing in a brighter future for U.💰🌈☀️\n\n🎇 We saw this same event occur across many U stock charts this past week (see a few examples I have included👇) and also for mining stocks in general across the board, which adds credence to this being a sign of a solid U sector reversal.💪⚛️⛏️⤴️ Friday's trading served to validate and confirm this trend reversal.📈✅\n\nDoes this 'for sure' mark a bottom?🪸🤔 Maybe... maybe not.🎭 Technical Analysis is all about using mathematical formulae to 'predict' trend reversals, but U know and I know that stocks move up and down for a multitude of reasons, and for volatile U stocks that is especially true.🎢 Major sector catalysts, company news, macroeconomics, geopolitical events, government actions, widespread shifts in sentiment, stock chatroom chatter, Wall St endorsements, a lot of things can lead to share prices unexpectedly moving up and down.📰↕️ No such thing as a 'sure thing'.⚠️\n\nBUT, this Holy Trinity of TA signals tells U that sellers are exhausted😩 making the downside risk very low and limited compared with the potential upside gains on the horizon as enthusiastic buyers enter the ring.🛍️😋\n\nWhat's more, this momentum reversal is backstopped by an ever more bullish and accelerating Nuclear Renaissance🏎️🔥⚛️🏗️👷🌏 while ongoing supply challenges persist⛽️🐌 with the most important supply/demand indicator - the Long-term Uranium Price that tracks the lowest supply contract price being offered to utilities - rising throughout this year to the highest level ever recorded💲🌋😎 which could go even higher on Monday night when November's month-end prices are reported.  We could see over $100 this week!💯😯\n\nThe other support that U investments normally receive at this time of year is a typically strong seasonal rally from autumn to spring.🍂📈🐣  We've not seen that this year due to the whole AI tech and precious metals meltdown inflicting collateral damage on uranium stocks, but there's still a chance to make up for lost time in a rapid price recovery.💣💥\n\nOh, and the other thing U must do before submitting your BUY orders, if you are a BUY LOW - SELL HIGH investor, is to have an exit strategy in hand telling U when it's time to sell.🗺️ U also need to consider all the tax consequences of your investments - dividends, capital gains and losses, etc.  Make sure your putting your purchased stocks into the right type of account, for example in a cash account with the ability to claim a tax loss if your very high risk stock does not perform as expected, rather than in a tax sheltered account where losses cannot be recovered if the markets go south.  Tax planning & efficiency is paramount!💰⚠️\n\nAnyway, that's what I wanted to share in this Sunday rambling.⛪️  As always, invest wisely based on your own personal & unique financial goals, investing experience, risk tolerance, time horizon, strategy & skills.🦉  Do your own research📚🔍🕵️ and do what's right for U and your family.👪  Good luck with your investments!☘️🤠🐂",
+      "author": "quakes99",
+      "handle": "quakes99",
+      "createdAt": "2026-11-29T21:06:20+00:00",
+      "createdAtMs": 1795986380000,
+      "likes": 110,
+      "retweets": 7,
+      "url": "https://x.com/quakes99/status/2127147169748836776",
+      "avatar": null,
+      "slot": "engagement",
+      "slot_order": 11,
+      "engagementScore": 117,
+      "views": 7547,
+      "media_url": "https://pbs.twimg.com/media/HYUjL2tacAACS3F.png?name=orig",
       "media_alt": "Attached post media"
     },
     {
@@ -271,14 +308,14 @@
       "handle": "colonelhomsi",
       "createdAt": "2026-11-29T22:53:58+00:00",
       "createdAtMs": 1795992838000,
-      "likes": 24,
+      "likes": 25,
       "retweets": 5,
       "url": "https://x.com/colonelhomsi/status/2127174256844804185",
       "avatar": null,
       "slot": "engagement",
-      "slot_order": 7,
-      "engagementScore": 29,
-      "views": 1053
+      "slot_order": 12,
+      "engagementScore": 30,
+      "views": 1056
     }
   ]
 }
