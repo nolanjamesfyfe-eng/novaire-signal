@@ -1,17 +1,11 @@
 {
-  "as_of": "2026-11-23",
+  "as_of": "2026-11-30",
   "items": {
     "HG.CN": {
       "title": "HydroGraph promoted Rob McMaster to COO and appointed Hector Miravete as Chief Commercial Officer",
       "published": "2026-11-19T00:00:00Z",
       "source": "HydroGraph Clean Power",
       "url": "https://hydrograph.com/media/"
-    },
-    "URNJ": {
-      "title": "No discrete issuer catalyst applies; official fund data dated November 20 remains the holding-level reference for the junior uranium basket",
-      "published": "2026-11-20T00:00:00Z",
-      "source": "Sprott Asset Management",
-      "url": "https://sprottetfs.com/urnj-sprott-junior-uranium-miners-etf/"
     },
     "GLO.TO": {
       "title": "No newer material issuer release verified; Global Atomic previously closed a C$57 million public offering for Dasa funding",
@@ -29,7 +23,13 @@
       "title": "Denison reported Phoenix ISR construction was 24% complete after the first full-scale construction quarter",
       "published": "2026-11-04T00:00:00Z",
       "source": "Denison Mines",
-      "url": "https://denisonmines.com/news/"
+      "url": "https://denisonmines.com/news/denison-reports-financial-and-operational-results-122851/"
+    },
+    "FVL.TO": {
+      "title": "Freegold reported 160.6 m at 1.80 g/t gold and targeted an updated Golden Summit resource for Q2 2027 ahead of PFS work",
+      "published": "2026-10-29T00:00:00Z",
+      "source": "Freegold Limited",
+      "url": "https://freegoldventures.com/news/"
     }
   }
 }
