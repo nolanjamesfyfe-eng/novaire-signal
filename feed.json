@@ -2,154 +2,126 @@
   "ok": true,
   "status": "partial",
   "diagnostics": {
-    "attemptedAt": "2026-11-30T00:24:48.771504+00:00",
+    "attemptedAt": "2026-11-30T00:50:29.348623+00:00",
     "provider": "FxTwitter public (free)",
     "identity": null,
     "accountsRequested": 16,
-    "accountsSucceeded": 13,
+    "accountsSucceeded": 15,
     "sources": {
       "zerohedge": {
         "ok": true,
         "posts": 15,
-        "checkedAt": "2026-11-30T00:24:50.359147+00:00",
+        "checkedAt": "2026-11-30T00:50:30.385516+00:00",
         "error": null
       },
       "KobeissiLetter": {
         "ok": true,
         "posts": 18,
-        "checkedAt": "2026-11-30T00:24:52.802993+00:00",
+        "checkedAt": "2026-11-30T00:50:32.651931+00:00",
         "error": null
       },
       "BambroughKevin": {
         "ok": true,
         "posts": 13,
-        "checkedAt": "2026-11-30T00:24:54.535045+00:00",
+        "checkedAt": "2026-11-30T00:50:35.580006+00:00",
         "error": null
       },
       "hkuppy": {
-        "ok": false,
-        "posts": 0,
-        "checkedAt": "2026-11-30T00:24:58.623411+00:00",
-        "error": {
-          "code": "HTTPError",
-          "detail": "Free provider unavailable"
-        }
+        "ok": true,
+        "posts": 9,
+        "checkedAt": "2026-11-30T00:50:39.276975+00:00",
+        "error": null
       },
       "quakes99": {
         "ok": true,
         "posts": 2,
-        "checkedAt": "2026-11-30T00:25:00.128383+00:00",
+        "checkedAt": "2026-11-30T00:50:40.643780+00:00",
         "error": null
       },
       "WatcherGuru": {
         "ok": true,
         "posts": 12,
-        "checkedAt": "2026-11-30T00:25:02.396655+00:00",
+        "checkedAt": "2026-11-30T00:50:43.102454+00:00",
         "error": null
       },
       "nntaleb": {
-        "ok": false,
-        "posts": 0,
-        "checkedAt": "2026-11-30T00:25:06.602127+00:00",
-        "error": {
-          "code": "HTTPError",
-          "detail": "Free provider unavailable"
-        }
+        "ok": true,
+        "posts": 9,
+        "checkedAt": "2026-11-30T00:50:44.920632+00:00",
+        "error": null
       },
       "tferriss": {
         "ok": true,
         "posts": 7,
-        "checkedAt": "2026-11-30T00:25:09.040347+00:00",
+        "checkedAt": "2026-11-30T00:50:46.164282+00:00",
         "error": null
       },
       "JohnPolomny": {
         "ok": true,
         "posts": 2,
-        "checkedAt": "2026-11-30T00:25:10.461575+00:00",
+        "checkedAt": "2026-11-30T00:50:48.450392+00:00",
         "error": null
       },
       "SantiagoAuFund": {
         "ok": true,
         "posts": 7,
-        "checkedAt": "2026-11-30T00:25:13.965051+00:00",
+        "checkedAt": "2026-11-30T00:50:52.730795+00:00",
         "error": null
       },
       "BarbarianCap": {
         "ok": true,
         "posts": 12,
-        "checkedAt": "2026-11-30T00:25:16.195851+00:00",
+        "checkedAt": "2026-11-30T00:50:56.462186+00:00",
         "error": null
       },
       "JoshYoung": {
         "ok": true,
         "posts": 12,
-        "checkedAt": "2026-11-30T00:25:17.528350+00:00",
+        "checkedAt": "2026-11-30T00:50:58.268279+00:00",
         "error": null
       },
       "wmiddelkoop": {
+        "ok": true,
+        "posts": 12,
+        "checkedAt": "2026-11-30T00:51:02.014589+00:00",
+        "error": null
+      },
+      "White_Rabbit_OG": {
+        "ok": true,
+        "posts": 13,
+        "checkedAt": "2026-11-30T00:51:03.201629+00:00",
+        "error": null
+      },
+      "colonelhomsi": {
         "ok": false,
         "posts": 0,
-        "checkedAt": "2026-11-30T00:25:21.987856+00:00",
+        "checkedAt": "2026-11-30T00:51:07.262689+00:00",
         "error": {
           "code": "HTTPError",
           "detail": "Free provider unavailable"
         }
       },
-      "White_Rabbit_OG": {
-        "ok": true,
-        "posts": 13,
-        "checkedAt": "2026-11-30T00:25:25.642187+00:00",
-        "error": null
-      },
-      "colonelhomsi": {
-        "ok": true,
-        "posts": 13,
-        "checkedAt": "2026-11-30T00:25:26.725718+00:00",
-        "error": null
-      },
       "HydroGraphInc": {
         "ok": true,
         "posts": 19,
-        "checkedAt": "2026-11-30T00:25:28.295469+00:00",
+        "checkedAt": "2026-11-30T00:51:08.395843+00:00",
         "error": null
       }
     },
     "errors": [
-      "hkuppy",
-      "nntaleb",
-      "wmiddelkoop"
+      "colonelhomsi"
     ],
     "status": "partial"
   },
-  "count": 9,
-  "accountsWithPosts": 9,
-  "fetchedAt": "2026-11-30T00:25:30.662458+00:00",
+  "count": 11,
+  "accountsWithPosts": 11,
+  "fetchedAt": "2026-11-30T00:51:11.578029+00:00",
   "windowHours": 24,
   "curation": "top12_engagement_no_economist",
   "errors": [
-    "hkuppy",
-    "nntaleb",
-    "wmiddelkoop"
+    "colonelhomsi"
   ],
   "posts": [
-    {
-      "id": "2126836763213889993",
-      "text": "JUST IN: Elon Musk's X is testing an \"Undo Refresh\" button to recover posts that disappear after refreshing your feed.",
-      "author": "WatcherGuru",
-      "handle": "WatcherGuru",
-      "createdAt": "2026-11-29T00:32:53+00:00",
-      "createdAtMs": 1795912373000,
-      "likes": 13205,
-      "retweets": 1093,
-      "url": "https://x.com/WatcherGuru/status/2126836763213889993",
-      "avatar": null,
-      "slot": "engagement",
-      "slot_order": 1,
-      "engagementScore": 14298,
-      "views": 701120,
-      "media_url": "https://pbs.twimg.com/media/HYQKdt6WkAAqTfb.jpg?name=orig",
-      "media_alt": "Attached post media"
-    },
     {
       "id": "2127055985529475092",
       "text": "BREAKING: Democrats are moving to eliminate the Grantor Retained Annuity Trust (GRAT) tax loophole, widely used by US tech billionaires to avoid billions of dollars in estate and gift taxes, per FT.\n\nThe loophole allows wealthy Americans to transfer asset appreciation to their heirs without paying the 40% gift and estate tax.",
@@ -157,14 +129,32 @@
       "handle": "KobeissiLetter",
       "createdAt": "2026-11-29T15:04:00+00:00",
       "createdAtMs": 1795964640000,
-      "likes": 9784,
-      "retweets": 863,
+      "likes": 9895,
+      "retweets": 874,
       "url": "https://x.com/KobeissiLetter/status/2127055985529475092",
       "avatar": null,
       "slot": "engagement",
+      "slot_order": 1,
+      "engagementScore": 10769,
+      "views": 1117932
+    },
+    {
+      "id": "2127077422281482680",
+      "text": "JUST IN: 🇨🇳 Chinese scientists develop new technology to turn carbon dioxide into breathable oxygen for future Mars missions.",
+      "author": "WatcherGuru",
+      "handle": "WatcherGuru",
+      "createdAt": "2026-11-29T16:29:11+00:00",
+      "createdAtMs": 1795969751000,
+      "likes": 7062,
+      "retweets": 649,
+      "url": "https://x.com/WatcherGuru/status/2127077422281482680",
+      "avatar": null,
+      "slot": "engagement",
       "slot_order": 2,
-      "engagementScore": 10647,
-      "views": 1094845
+      "engagementScore": 7711,
+      "views": 387513,
+      "media_url": "https://pbs.twimg.com/media/HYTlpI0WoAA6Dgc.jpg?name=orig",
+      "media_alt": "Attached post media"
     },
     {
       "id": "2127151127678357724",
@@ -173,14 +163,30 @@
       "handle": "zerohedge",
       "createdAt": "2026-11-29T21:22:04+00:00",
       "createdAtMs": 1795987324000,
-      "likes": 3878,
-      "retweets": 258,
+      "likes": 3968,
+      "retweets": 260,
       "url": "https://x.com/zerohedge/status/2127151127678357724",
       "avatar": null,
       "slot": "engagement",
       "slot_order": 3,
-      "engagementScore": 4136,
-      "views": 130389
+      "engagementScore": 4228,
+      "views": 134172
+    },
+    {
+      "id": "2127000635094843886",
+      "text": "Evil. Just evil. In 2026.",
+      "author": "nntaleb",
+      "handle": "nntaleb",
+      "createdAt": "2026-11-29T11:24:03+00:00",
+      "createdAtMs": 1795951443000,
+      "likes": 1629,
+      "retweets": 198,
+      "url": "https://x.com/nntaleb/status/2127000635094843886",
+      "avatar": null,
+      "slot": "engagement",
+      "slot_order": 4,
+      "engagementScore": 1827,
+      "views": 74146
     },
     {
       "id": "2127037805830226366",
@@ -189,14 +195,14 @@
       "handle": "BambroughKevin",
       "createdAt": "2026-11-29T13:51:46+00:00",
       "createdAtMs": 1795960306000,
-      "likes": 309,
-      "retweets": 24,
+      "likes": 317,
+      "retweets": 26,
       "url": "https://x.com/BambroughKevin/status/2127037805830226366",
       "avatar": null,
       "slot": "engagement",
-      "slot_order": 4,
-      "engagementScore": 333,
-      "views": 23953
+      "slot_order": 5,
+      "engagementScore": 343,
+      "views": 24825
     },
     {
       "id": "2127122497166627062",
@@ -205,14 +211,14 @@
       "handle": "JoshYoung",
       "createdAt": "2026-11-29T19:28:18+00:00",
       "createdAtMs": 1795980498000,
-      "likes": 232,
+      "likes": 236,
       "retweets": 12,
       "url": "https://x.com/JoshYoung/status/2127122497166627062",
       "avatar": null,
       "slot": "engagement",
-      "slot_order": 5,
-      "engagementScore": 244,
-      "views": 14365,
+      "slot_order": 6,
+      "engagementScore": 248,
+      "views": 14873,
       "media_url": "https://pbs.twimg.com/media/HYT3__iWQAABR3o?format=jpg&name=small",
       "media_alt": "Attached post media"
     },
@@ -223,15 +229,49 @@
       "handle": "SantiagoAuFund",
       "createdAt": "2026-11-29T18:09:59+00:00",
       "createdAtMs": 1795975799000,
-      "likes": 127,
+      "likes": 129,
       "retweets": 3,
       "url": "https://x.com/SantiagoAuFund/status/2127102790149267642",
       "avatar": null,
       "slot": "engagement",
-      "slot_order": 6,
-      "engagementScore": 130,
-      "views": 15038,
+      "slot_order": 7,
+      "engagementScore": 132,
+      "views": 15331,
       "media_url": "https://pbs.twimg.com/media/HYTMgw0XgAAWFIP?format=jpg&name=small",
+      "media_alt": "Attached post media"
+    },
+    {
+      "id": "2126991164800684138",
+      "text": "Great Silver Intel \n\nhttps://youtu.be/FxxDCw_VQaY?is=_IlAdE45mBSRBI6Y",
+      "author": "wmiddelkoop",
+      "handle": "wmiddelkoop",
+      "createdAt": "2026-11-29T10:46:25+00:00",
+      "createdAtMs": 1795949185000,
+      "likes": 115,
+      "retweets": 16,
+      "url": "https://x.com/wmiddelkoop/status/2126991164800684138",
+      "avatar": null,
+      "slot": "engagement",
+      "slot_order": 8,
+      "engagementScore": 131,
+      "views": 14688
+    },
+    {
+      "id": "2127089275137347867",
+      "text": "Back in the day, we’d send General Pershing to rough up the locals and get the mine back. \n\nDoes Canada have enough backbone to send a strongly worded communique…??🤭🤭",
+      "author": "hkuppy",
+      "handle": "hkuppy",
+      "createdAt": "2026-11-29T17:16:17+00:00",
+      "createdAtMs": 1795972577000,
+      "likes": 115,
+      "retweets": 5,
+      "url": "https://x.com/hkuppy/status/2127089275137347867",
+      "avatar": null,
+      "slot": "engagement",
+      "slot_order": 9,
+      "engagementScore": 120,
+      "views": 17897,
+      "media_url": "https://pbs.twimg.com/media/HYSbd5pXYAAmFiy?format=jpg&name=large",
       "media_alt": "Attached post media"
     },
     {
@@ -241,32 +281,16 @@
       "handle": "quakes99",
       "createdAt": "2026-11-29T21:06:20+00:00",
       "createdAtMs": 1795986380000,
-      "likes": 98,
+      "likes": 103,
       "retweets": 6,
       "url": "https://x.com/quakes99/status/2127147169748836776",
       "avatar": null,
       "slot": "engagement",
-      "slot_order": 7,
-      "engagementScore": 104,
-      "views": 6167,
+      "slot_order": 10,
+      "engagementScore": 109,
+      "views": 6560,
       "media_url": "https://pbs.twimg.com/media/HYUjL2tacAACS3F.png?name=orig",
       "media_alt": "Attached post media"
-    },
-    {
-      "id": "2127174256844804185",
-      "text": "Russia deploys Yars nuclear missile systems near Barnaul!\n\nThe movement of mobile Yars nuclear missile systems has suddenly increased in Russia, causing concern for the enemy!",
-      "author": "colonelhomsi",
-      "handle": "colonelhomsi",
-      "createdAt": "2026-11-29T22:53:58+00:00",
-      "createdAtMs": 1795992838000,
-      "likes": 18,
-      "retweets": 3,
-      "url": "https://x.com/colonelhomsi/status/2127174256844804185",
-      "avatar": null,
-      "slot": "engagement",
-      "slot_order": 8,
-      "engagementScore": 21,
-      "views": 897
     },
     {
       "id": "2127042757856547068",
@@ -280,9 +304,9 @@
       "url": "https://x.com/BarbarianCap/status/2127042757856547068",
       "avatar": null,
       "slot": "engagement",
-      "slot_order": 9,
+      "slot_order": 11,
       "engagementScore": 15,
-      "views": 2218
+      "views": 2231
     }
   ]
 }
