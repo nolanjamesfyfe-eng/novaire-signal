@@ -2,129 +2,134 @@
   "ok": true,
   "status": "partial",
   "diagnostics": {
-    "attemptedAt": "2026-11-30T00:18:03.246446+00:00",
+    "attemptedAt": "2026-11-30T00:24:48.771504+00:00",
     "provider": "FxTwitter public (free)",
     "identity": null,
     "accountsRequested": 16,
-    "accountsSucceeded": 14,
+    "accountsSucceeded": 13,
     "sources": {
       "zerohedge": {
-        "ok": false,
-        "posts": 0,
-        "checkedAt": "2026-11-30T00:18:07.328371+00:00",
-        "error": {
-          "code": "HTTPError",
-          "detail": "Free provider unavailable"
-        }
+        "ok": true,
+        "posts": 15,
+        "checkedAt": "2026-11-30T00:24:50.359147+00:00",
+        "error": null
       },
       "KobeissiLetter": {
         "ok": true,
         "posts": 18,
-        "checkedAt": "2026-11-30T00:18:09.950671+00:00",
+        "checkedAt": "2026-11-30T00:24:52.802993+00:00",
         "error": null
       },
       "BambroughKevin": {
         "ok": true,
         "posts": 13,
-        "checkedAt": "2026-11-30T00:18:12.693294+00:00",
+        "checkedAt": "2026-11-30T00:24:54.535045+00:00",
         "error": null
       },
       "hkuppy": {
-        "ok": true,
-        "posts": 9,
-        "checkedAt": "2026-11-30T00:18:14.875922+00:00",
-        "error": null
-      },
-      "quakes99": {
-        "ok": true,
-        "posts": 2,
-        "checkedAt": "2026-11-30T00:18:17.800603+00:00",
-        "error": null
-      },
-      "WatcherGuru": {
-        "ok": true,
-        "posts": 12,
-        "checkedAt": "2026-11-30T00:18:20.226044+00:00",
-        "error": null
-      },
-      "nntaleb": {
-        "ok": true,
-        "posts": 9,
-        "checkedAt": "2026-11-30T00:18:23.694094+00:00",
-        "error": null
-      },
-      "tferriss": {
-        "ok": true,
-        "posts": 7,
-        "checkedAt": "2026-11-30T00:18:27.392802+00:00",
-        "error": null
-      },
-      "JohnPolomny": {
-        "ok": true,
-        "posts": 2,
-        "checkedAt": "2026-11-30T00:18:28.716090+00:00",
-        "error": null
-      },
-      "SantiagoAuFund": {
-        "ok": true,
-        "posts": 7,
-        "checkedAt": "2026-11-30T00:18:30.789068+00:00",
-        "error": null
-      },
-      "BarbarianCap": {
         "ok": false,
         "posts": 0,
-        "checkedAt": "2026-11-30T00:18:35.133266+00:00",
+        "checkedAt": "2026-11-30T00:24:58.623411+00:00",
         "error": {
           "code": "HTTPError",
           "detail": "Free provider unavailable"
         }
       },
+      "quakes99": {
+        "ok": true,
+        "posts": 2,
+        "checkedAt": "2026-11-30T00:25:00.128383+00:00",
+        "error": null
+      },
+      "WatcherGuru": {
+        "ok": true,
+        "posts": 12,
+        "checkedAt": "2026-11-30T00:25:02.396655+00:00",
+        "error": null
+      },
+      "nntaleb": {
+        "ok": false,
+        "posts": 0,
+        "checkedAt": "2026-11-30T00:25:06.602127+00:00",
+        "error": {
+          "code": "HTTPError",
+          "detail": "Free provider unavailable"
+        }
+      },
+      "tferriss": {
+        "ok": true,
+        "posts": 7,
+        "checkedAt": "2026-11-30T00:25:09.040347+00:00",
+        "error": null
+      },
+      "JohnPolomny": {
+        "ok": true,
+        "posts": 2,
+        "checkedAt": "2026-11-30T00:25:10.461575+00:00",
+        "error": null
+      },
+      "SantiagoAuFund": {
+        "ok": true,
+        "posts": 7,
+        "checkedAt": "2026-11-30T00:25:13.965051+00:00",
+        "error": null
+      },
+      "BarbarianCap": {
+        "ok": true,
+        "posts": 12,
+        "checkedAt": "2026-11-30T00:25:16.195851+00:00",
+        "error": null
+      },
       "JoshYoung": {
         "ok": true,
         "posts": 12,
-        "checkedAt": "2026-11-30T00:18:36.599521+00:00",
+        "checkedAt": "2026-11-30T00:25:17.528350+00:00",
         "error": null
       },
       "wmiddelkoop": {
-        "ok": true,
-        "posts": 12,
-        "checkedAt": "2026-11-30T00:18:37.882926+00:00",
-        "error": null
+        "ok": false,
+        "posts": 0,
+        "checkedAt": "2026-11-30T00:25:21.987856+00:00",
+        "error": {
+          "code": "HTTPError",
+          "detail": "Free provider unavailable"
+        }
       },
       "White_Rabbit_OG": {
         "ok": true,
         "posts": 13,
-        "checkedAt": "2026-11-30T00:18:39.236164+00:00",
+        "checkedAt": "2026-11-30T00:25:25.642187+00:00",
         "error": null
       },
       "colonelhomsi": {
         "ok": true,
         "posts": 13,
-        "checkedAt": "2026-11-30T00:18:41.793383+00:00",
+        "checkedAt": "2026-11-30T00:25:26.725718+00:00",
         "error": null
       },
       "HydroGraphInc": {
         "ok": true,
         "posts": 19,
-        "checkedAt": "2026-11-30T00:18:43.349807+00:00",
+        "checkedAt": "2026-11-30T00:25:28.295469+00:00",
         "error": null
       }
     },
     "errors": [
-      "zerohedge",
-      "BarbarianCap"
+      "hkuppy",
+      "nntaleb",
+      "wmiddelkoop"
     ],
     "status": "partial"
   },
-  "count": 10,
-  "accountsWithPosts": 10,
-  "fetchedAt": "2026-11-30T00:18:45.892853+00:00",
+  "count": 9,
+  "accountsWithPosts": 9,
+  "fetchedAt": "2026-11-30T00:25:30.662458+00:00",
   "windowHours": 24,
   "curation": "top12_engagement_no_economist",
   "errors": [
-    "zerohedge",
-    "BarbarianCap"
+    "hkuppy",
+    "nntaleb",
+    "wmiddelkoop"
   ],
   "posts": [
     {
@@ -134,14 +139,14 @@
       "handle": "WatcherGuru",
       "createdAt": "2026-11-29T00:32:53+00:00",
       "createdAtMs": 1795912373000,
-      "likes": 13187,
-      "retweets": 1091,
+      "likes": 13205,
+      "retweets": 1093,
       "url": "https://x.com/WatcherGuru/status/2126836763213889993",
       "avatar": null,
       "slot": "engagement",
       "slot_order": 1,
-      "engagementScore": 14278,
-      "views": 700058,
+      "engagementScore": 14298,
+      "views": 701120,
       "media_url": "https://pbs.twimg.com/media/HYQKdt6WkAAqTfb.jpg?name=orig",
       "media_alt": "Attached post media"
     },
@@ -152,30 +157,30 @@
       "handle": "KobeissiLetter",
       "createdAt": "2026-11-29T15:04:00+00:00",
       "createdAtMs": 1795964640000,
-      "likes": 9752,
-      "retweets": 860,
+      "likes": 9784,
+      "retweets": 863,
       "url": "https://x.com/KobeissiLetter/status/2127055985529475092",
       "avatar": null,
       "slot": "engagement",
       "slot_order": 2,
-      "engagementScore": 10612,
-      "views": 1088558
+      "engagementScore": 10647,
+      "views": 1094845
     },
     {
-      "id": "2127000635094843886",
-      "text": "Evil. Just evil. In 2026.",
-      "author": "nntaleb",
-      "handle": "nntaleb",
-      "createdAt": "2026-11-29T11:24:03+00:00",
-      "createdAtMs": 1795951443000,
-      "likes": 1622,
-      "retweets": 197,
-      "url": "https://x.com/nntaleb/status/2127000635094843886",
+      "id": "2127151127678357724",
+      "text": "SPANISH CONSERVATIVES DECLARE VICTORY IN ELECTION",
+      "author": "zerohedge",
+      "handle": "zerohedge",
+      "createdAt": "2026-11-29T21:22:04+00:00",
+      "createdAtMs": 1795987324000,
+      "likes": 3878,
+      "retweets": 258,
+      "url": "https://x.com/zerohedge/status/2127151127678357724",
       "avatar": null,
       "slot": "engagement",
       "slot_order": 3,
-      "engagementScore": 1819,
-      "views": 73501
+      "engagementScore": 4136,
+      "views": 130389
     },
     {
       "id": "2127037805830226366",
@@ -184,14 +189,14 @@
       "handle": "BambroughKevin",
       "createdAt": "2026-11-29T13:51:46+00:00",
       "createdAtMs": 1795960306000,
-      "likes": 307,
+      "likes": 309,
       "retweets": 24,
       "url": "https://x.com/BambroughKevin/status/2127037805830226366",
       "avatar": null,
       "slot": "engagement",
       "slot_order": 4,
-      "engagementScore": 331,
-      "views": 23702
+      "engagementScore": 333,
+      "views": 23953
     },
     {
       "id": "2127122497166627062",
@@ -200,65 +205,33 @@
       "handle": "JoshYoung",
       "createdAt": "2026-11-29T19:28:18+00:00",
       "createdAtMs": 1795980498000,
-      "likes": 227,
+      "likes": 232,
       "retweets": 12,
       "url": "https://x.com/JoshYoung/status/2127122497166627062",
       "avatar": null,
       "slot": "engagement",
       "slot_order": 5,
-      "engagementScore": 239,
-      "views": 14217,
+      "engagementScore": 244,
+      "views": 14365,
       "media_url": "https://pbs.twimg.com/media/HYT3__iWQAABR3o?format=jpg&name=small",
       "media_alt": "Attached post media"
     },
     {
-      "id": "2126834886774235173",
-      "text": "This is not breaking news.  \nThis is literally why the current Genesis Mission and its predecessor programs started under Biden exist.",
+      "id": "2127102790149267642",
+      "text": "unreal 🤦‍♂️",
       "author": "SantiagoAuFund",
       "handle": "SantiagoAuFund",
-      "createdAt": "2026-11-29T00:25:26+00:00",
-      "createdAtMs": 1795911926000,
-      "likes": 213,
-      "retweets": 9,
-      "url": "https://x.com/SantiagoAuFund/status/2126834886774235173",
+      "createdAt": "2026-11-29T18:09:59+00:00",
+      "createdAtMs": 1795975799000,
+      "likes": 127,
+      "retweets": 3,
+      "url": "https://x.com/SantiagoAuFund/status/2127102790149267642",
       "avatar": null,
       "slot": "engagement",
       "slot_order": 6,
-      "engagementScore": 222,
-      "views": 22797
-    },
-    {
-      "id": "2126991164800684138",
-      "text": "Great Silver Intel \n\nhttps://youtu.be/FxxDCw_VQaY?is=_IlAdE45mBSRBI6Y",
-      "author": "wmiddelkoop",
-      "handle": "wmiddelkoop",
-      "createdAt": "2026-11-29T10:46:25+00:00",
-      "createdAtMs": 1795949185000,
-      "likes": 112,
-      "retweets": 16,
-      "url": "https://x.com/wmiddelkoop/status/2126991164800684138",
-      "avatar": null,
-      "slot": "engagement",
-      "slot_order": 7,
-      "engagementScore": 128,
-      "views": 14577
-    },
-    {
-      "id": "2127089275137347867",
-      "text": "Back in the day, we’d send General Pershing to rough up the locals and get the mine back. \n\nDoes Canada have enough backbone to send a strongly worded communique…??🤭🤭",
-      "author": "hkuppy",
-      "handle": "hkuppy",
-      "createdAt": "2026-11-29T17:16:17+00:00",
-      "createdAtMs": 1795972577000,
-      "likes": 113,
-      "retweets": 5,
-      "url": "https://x.com/hkuppy/status/2127089275137347867",
-      "avatar": null,
-      "slot": "engagement",
-      "slot_order": 8,
-      "engagementScore": 118,
-      "views": 17548,
-      "media_url": "https://pbs.twimg.com/media/HYSbd5pXYAAmFiy?format=jpg&name=large",
+      "engagementScore": 130,
+      "views": 15038,
+      "media_url": "https://pbs.twimg.com/media/HYTMgw0XgAAWFIP?format=jpg&name=small",
       "media_alt": "Attached post media"
     },
     {
@@ -268,14 +241,14 @@
       "handle": "quakes99",
       "createdAt": "2026-11-29T21:06:20+00:00",
       "createdAtMs": 1795986380000,
-      "likes": 95,
+      "likes": 98,
       "retweets": 6,
       "url": "https://x.com/quakes99/status/2127147169748836776",
       "avatar": null,
       "slot": "engagement",
-      "slot_order": 9,
-      "engagementScore": 101,
-      "views": 6080,
+      "slot_order": 7,
+      "engagementScore": 104,
+      "views": 6167,
       "media_url": "https://pbs.twimg.com/media/HYUjL2tacAACS3F.png?name=orig",
       "media_alt": "Attached post media"
     },
@@ -291,9 +264,25 @@
       "url": "https://x.com/colonelhomsi/status/2127174256844804185",
       "avatar": null,
       "slot": "engagement",
-      "slot_order": 10,
+      "slot_order": 8,
       "engagementScore": 21,
-      "views": 872
+      "views": 897
+    },
+    {
+      "id": "2127042757856547068",
+      "text": "Now he is also lying about *how* he used AI- and getting CNed\n\nPeople who lie about small things also lie about big things \n\nOf course, everyone already knew that about the slimy POS #rokhanna",
+      "author": "BarbarianCap",
+      "handle": "BarbarianCap",
+      "createdAt": "2026-11-29T14:11:26+00:00",
+      "createdAtMs": 1795961486000,
+      "likes": 14,
+      "retweets": 1,
+      "url": "https://x.com/BarbarianCap/status/2127042757856547068",
+      "avatar": null,
+      "slot": "engagement",
+      "slot_order": 9,
+      "engagementScore": 15,
+      "views": 2218
     }
   ]
 }
