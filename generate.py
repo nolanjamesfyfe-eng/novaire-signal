@@ -6274,7 +6274,7 @@ def main():
 
     print("  🔍 Fetching catalysts (yfinance news)...")
     sorted_holdings = sorted(
-        [h["ticker"] for h in (holdings_source or HOLDINGS)],
+        [h["ticker"] for h in (holdings_source or HOLDINGS) if not h.get("covered_call")],
         key=lambda t: (portfolio_data.get(t, {}).get("value") or 0),
         reverse=True
     )
