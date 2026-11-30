@@ -3783,8 +3783,8 @@ def render_html(weather, bangkok_news, zh_news, portfolio_data, catalysts,
     # ── Allocation chart: fail closed to the Google Sheet source of truth ──
     donut_svg, legend_html, allocation_source_html = build_sheet_allocation_component(_meta)
 
-    # ── Top 5 by value ──
-    top5 = [t for t, *_ in port_sorted[:5]]
+    # ── Top 5 by value; covered-call rows are exposure overlays, not holdings ──
+    top5 = [t for t, holding, *_ in port_sorted if not holding.get("covered_call")][:5]
 
     # ── Catalysts HTML (top 5, latest verified item within 14 days) ──
     # If ALL 5 have no news → one collapsed line. Otherwise show per-ticker lines.
@@ -5711,8 +5711,8 @@ def render_portfolio_html(portfolio_data, catalysts, fx, holdings_source=None, g
     # ── Allocation chart: fail closed to the Google Sheet source of truth ──
     donut_svg, legend_html, allocation_source_html = build_sheet_allocation_component(_meta)
 
-    # ── Top 5 catalysts ──
-    top5 = [t for t, *_ in port_sorted[:5]]
+    # ── Top 5 catalysts; covered-call rows are exposure overlays, not holdings ──
+    top5 = [t for t, holding, *_ in port_sorted if not holding.get("covered_call")][:5]
     fresh_cats  = [(t, catalysts.get(t)) for t in top5 if catalysts.get(t) and catalysts.get(t, {}).get("fresh")]
     no_news_tks = [t for t in top5 if not (catalysts.get(t) and catalysts.get(t, {}).get("fresh"))]
 
