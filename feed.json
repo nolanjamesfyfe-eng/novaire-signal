@@ -1,119 +1,131 @@
 {
   "ok": true,
-  "status": "ok",
+  "status": "partial",
   "diagnostics": {
-    "attemptedAt": "2026-12-01T21:15:35.692969+00:00",
+    "attemptedAt": "2026-12-01T23:00:39.723742+00:00",
     "provider": "FxTwitter public (free)",
     "identity": null,
     "accountsRequested": 16,
-    "accountsSucceeded": 16,
+    "accountsSucceeded": 14,
     "sources": {
       "zerohedge": {
         "ok": true,
         "posts": 17,
-        "checkedAt": "2026-12-01T21:15:38.105752+00:00",
+        "checkedAt": "2026-12-01T23:00:40.693916+00:00",
         "error": null
       },
       "KobeissiLetter": {
         "ok": true,
         "posts": 17,
-        "checkedAt": "2026-12-01T21:15:39.294825+00:00",
+        "checkedAt": "2026-12-01T23:00:41.891250+00:00",
         "error": null
       },
       "BambroughKevin": {
         "ok": true,
         "posts": 12,
-        "checkedAt": "2026-12-01T21:15:40.487721+00:00",
+        "checkedAt": "2026-12-01T23:00:43.798266+00:00",
         "error": null
       },
       "hkuppy": {
         "ok": true,
         "posts": 8,
-        "checkedAt": "2026-12-01T21:15:42.353348+00:00",
+        "checkedAt": "2026-12-01T23:00:45.568913+00:00",
         "error": null
       },
       "quakes99": {
-        "ok": true,
-        "posts": 5,
-        "checkedAt": "2026-12-01T21:15:44.066084+00:00",
-        "error": null
+        "ok": false,
+        "posts": 0,
+        "checkedAt": "2026-12-01T23:00:50.118520+00:00",
+        "error": {
+          "code": "HTTPError",
+          "detail": "Free provider unavailable"
+        }
       },
       "WatcherGuru": {
         "ok": true,
-        "posts": 15,
-        "checkedAt": "2026-12-01T21:15:45.226187+00:00",
+        "posts": 12,
+        "checkedAt": "2026-12-01T23:00:52.054787+00:00",
         "error": null
       },
       "nntaleb": {
         "ok": true,
         "posts": 10,
-        "checkedAt": "2026-12-01T21:15:46.734293+00:00",
+        "checkedAt": "2026-12-01T23:00:55.438799+00:00",
         "error": null
       },
       "tferriss": {
         "ok": true,
         "posts": 7,
-        "checkedAt": "2026-12-01T21:15:48.961884+00:00",
+        "checkedAt": "2026-12-01T23:00:56.666850+00:00",
         "error": null
       },
       "JohnPolomny": {
         "ok": true,
         "posts": 2,
-        "checkedAt": "2026-12-01T21:15:52.876443+00:00",
+        "checkedAt": "2026-12-01T23:01:00.900694+00:00",
         "error": null
       },
       "SantiagoAuFund": {
         "ok": true,
         "posts": 3,
-        "checkedAt": "2026-12-01T21:15:57.367357+00:00",
+        "checkedAt": "2026-12-01T23:01:03.932481+00:00",
         "error": null
       },
       "BarbarianCap": {
         "ok": true,
         "posts": 18,
-        "checkedAt": "2026-12-01T21:16:00.929109+00:00",
+        "checkedAt": "2026-12-01T23:01:05.366907+00:00",
         "error": null
       },
       "JoshYoung": {
         "ok": true,
         "posts": 14,
-        "checkedAt": "2026-12-01T21:16:02.545235+00:00",
+        "checkedAt": "2026-12-01T23:01:07.286472+00:00",
         "error": null
       },
       "wmiddelkoop": {
-        "ok": true,
-        "posts": 10,
-        "checkedAt": "2026-12-01T21:16:04.491776+00:00",
-        "error": null
+        "ok": false,
+        "posts": 0,
+        "checkedAt": "2026-12-01T23:01:11.320882+00:00",
+        "error": {
+          "code": "HTTPError",
+          "detail": "Free provider unavailable"
+        }
       },
       "White_Rabbit_OG": {
         "ok": true,
         "posts": 13,
-        "checkedAt": "2026-12-01T21:16:06.442219+00:00",
+        "checkedAt": "2026-12-01T23:01:13.617726+00:00",
         "error": null
       },
       "colonelhomsi": {
         "ok": true,
-        "posts": 13,
-        "checkedAt": "2026-12-01T21:16:07.574185+00:00",
+        "posts": 15,
+        "checkedAt": "2026-12-01T23:01:15.613928+00:00",
         "error": null
       },
       "HydroGraphInc": {
         "ok": true,
         "posts": 19,
-        "checkedAt": "2026-12-01T21:16:08.934999+00:00",
+        "checkedAt": "2026-12-01T23:01:17.004566+00:00",
         "error": null
       }
     },
-    "errors": [],
-    "status": "ok"
+    "errors": [
+      "quakes99",
+      "wmiddelkoop"
+    ],
+    "status": "partial"
   },
-  "count": 11,
-  "accountsWithPosts": 11,
-  "fetchedAt": "2026-12-01T21:16:11.983625+00:00",
+  "count": 9,
+  "accountsWithPosts": 9,
+  "fetchedAt": "2026-12-01T23:01:19.366874+00:00",
   "windowHours": 24,
   "curation": "top12_engagement_no_economist",
-  "errors": [],
+  "errors": [
+    "quakes99",
+    "wmiddelkoop"
+  ],
   "posts": [
     {
       "id": "2127781455694532925",
@@ -122,14 +134,14 @@
       "handle": "WatcherGuru",
       "createdAt": "2026-12-01T15:06:45+00:00",
       "createdAtMs": 1796137605000,
-      "likes": 7860,
-      "retweets": 1389,
+      "likes": 8475,
+      "retweets": 1486,
       "url": "https://x.com/WatcherGuru/status/2127781455694532925",
       "avatar": null,
       "slot": "engagement",
       "slot_order": 1,
-      "engagementScore": 9249,
-      "views": 730992
+      "engagementScore": 9961,
+      "views": 814300
     },
     {
       "id": "2127764199422009645",
@@ -138,14 +150,14 @@
       "handle": "KobeissiLetter",
       "createdAt": "2026-12-01T13:58:11+00:00",
       "createdAtMs": 1796133491000,
-      "likes": 4887,
-      "retweets": 684,
+      "likes": 5097,
+      "retweets": 716,
       "url": "https://x.com/KobeissiLetter/status/2127764199422009645",
       "avatar": null,
       "slot": "engagement",
       "slot_order": 2,
-      "engagementScore": 5571,
-      "views": 615637,
+      "engagementScore": 5813,
+      "views": 664363,
       "media_url": "https://pbs.twimg.com/media/HYdV_lOXAAAm3ry.jpg?name=orig",
       "media_alt": "Attached post media"
     },
@@ -156,50 +168,30 @@
       "handle": "nntaleb",
       "createdAt": "2026-12-01T10:54:15+00:00",
       "createdAtMs": 1796122455000,
-      "likes": 1270,
-      "retweets": 198,
+      "likes": 1345,
+      "retweets": 207,
       "url": "https://x.com/nntaleb/status/2127717909594071528",
       "avatar": null,
       "slot": "engagement",
       "slot_order": 3,
-      "engagementScore": 1468,
-      "views": 44593
+      "engagementScore": 1552,
+      "views": 46697
     },
     {
-      "id": "2127531912650510539",
-      "text": "My son, my father, or my husband died in the war, so why should others get to live?\n\nSelf-destruction in Ukraine is in full swing!",
-      "author": "colonelhomsi",
-      "handle": "colonelhomsi",
-      "createdAt": "2026-11-30T22:35:10+00:00",
-      "createdAtMs": 1796078110000,
-      "likes": 252,
-      "retweets": 113,
-      "url": "https://x.com/colonelhomsi/status/2127531912650510539",
+      "id": "2127875499284206075",
+      "text": "USAID's Global Censorship Machine Remains A Monstrous Threat To Freedom https://www.zerohedge.com/political/usaids-global-censorship-machine-remains-monstrous-threat-freedom",
+      "author": "zerohedge",
+      "handle": "zerohedge",
+      "createdAt": "2026-12-01T21:20:27+00:00",
+      "createdAtMs": 1796160027000,
+      "likes": 414,
+      "retweets": 88,
+      "url": "https://x.com/zerohedge/status/2127875499284206075",
       "avatar": null,
       "slot": "engagement",
       "slot_order": 4,
-      "engagementScore": 365,
-      "views": 8303,
-      "media_url": "https://pbs.twimg.com/media/HYdLUBzXwAA7Ihn.jpg",
-      "media_alt": "Attached post media"
-    },
-    {
-      "id": "2127773281411535241",
-      "text": "Good morning oil bulls",
-      "author": "JoshYoung",
-      "handle": "JoshYoung",
-      "createdAt": "2026-12-01T14:34:17+00:00",
-      "createdAtMs": 1796135657000,
-      "likes": 339,
-      "retweets": 10,
-      "url": "https://x.com/JoshYoung/status/2127773281411535241",
-      "avatar": null,
-      "slot": "engagement",
-      "slot_order": 5,
-      "engagementScore": 349,
-      "views": 11161,
-      "media_url": "https://pbs.twimg.com/media/HYdehePbYAApDz-.jpg?name=orig",
-      "media_alt": "Attached post media"
+      "engagementScore": 502,
+      "views": 47998
     },
     {
       "id": "2127840583859179993",
@@ -208,46 +200,48 @@
       "handle": "SantiagoAuFund",
       "createdAt": "2026-12-01T19:01:43+00:00",
       "createdAtMs": 1796151703000,
-      "likes": 283,
-      "retweets": 15,
+      "likes": 372,
+      "retweets": 26,
       "url": "https://x.com/SantiagoAuFund/status/2127840583859179993",
       "avatar": null,
       "slot": "engagement",
-      "slot_order": 6,
-      "engagementScore": 298,
-      "views": 13678
+      "slot_order": 5,
+      "engagementScore": 398,
+      "views": 17232
     },
     {
-      "id": "2127845530655146318",
-      "text": "*IDF SAYS KILLED DEPUTY HEAD OF HAMAS' AERIAL ARRAY",
-      "author": "zerohedge",
-      "handle": "zerohedge",
-      "createdAt": "2026-12-01T19:21:22+00:00",
-      "createdAtMs": 1796152882000,
-      "likes": 285,
-      "retweets": 11,
-      "url": "https://x.com/zerohedge/status/2127845530655146318",
+      "id": "2127773281411535241",
+      "text": "Good morning oil bulls",
+      "author": "JoshYoung",
+      "handle": "JoshYoung",
+      "createdAt": "2026-12-01T14:34:17+00:00",
+      "createdAtMs": 1796135657000,
+      "likes": 356,
+      "retweets": 10,
+      "url": "https://x.com/JoshYoung/status/2127773281411535241",
+      "avatar": null,
+      "slot": "engagement",
+      "slot_order": 6,
+      "engagementScore": 366,
+      "views": 12107,
+      "media_url": "https://pbs.twimg.com/media/HYdehePbYAApDz-.jpg?name=orig",
+      "media_alt": "Attached post media"
+    },
+    {
+      "id": "2127546222571590061",
+      "text": "Due to a lack of supplies, Ukrainian Armed Forces began to retreat from Druzhkivka..",
+      "author": "colonelhomsi",
+      "handle": "colonelhomsi",
+      "createdAt": "2026-11-30T23:32:02+00:00",
+      "createdAtMs": 1796081522000,
+      "likes": 149,
+      "retweets": 17,
+      "url": "https://x.com/colonelhomsi/status/2127546222571590061",
       "avatar": null,
       "slot": "engagement",
       "slot_order": 7,
-      "engagementScore": 296,
-      "views": 64407
-    },
-    {
-      "id": "2127770004259287264",
-      "text": "‘The obvious question is: if they had the balls to assassinate the president, what else have they been up to?’",
-      "author": "wmiddelkoop",
-      "handle": "wmiddelkoop",
-      "createdAt": "2026-12-01T14:21:15+00:00",
-      "createdAtMs": 1796134875000,
-      "likes": 187,
-      "retweets": 35,
-      "url": "https://x.com/wmiddelkoop/status/2127770004259287264",
-      "avatar": null,
-      "slot": "engagement",
-      "slot_order": 8,
-      "engagementScore": 222,
-      "views": 12553
+      "engagementScore": 166,
+      "views": 4661
     },
     {
       "id": "2127749570113216978",
@@ -256,14 +250,14 @@
       "handle": "BarbarianCap",
       "createdAt": "2026-12-01T13:00:03+00:00",
       "createdAtMs": 1796130003000,
-      "likes": 83,
+      "likes": 92,
       "retweets": 1,
       "url": "https://x.com/BarbarianCap/status/2127749570113216978",
       "avatar": null,
       "slot": "engagement",
-      "slot_order": 9,
-      "engagementScore": 84,
-      "views": 10162
+      "slot_order": 8,
+      "engagementScore": 93,
+      "views": 11216
     },
     {
       "id": "2127797627160789309",
@@ -272,32 +266,14 @@
       "handle": "BambroughKevin",
       "createdAt": "2026-12-01T16:11:01+00:00",
       "createdAtMs": 1796141461000,
-      "likes": 59,
+      "likes": 66,
       "retweets": 2,
       "url": "https://x.com/BambroughKevin/status/2127797627160789309",
       "avatar": null,
       "slot": "engagement",
-      "slot_order": 10,
-      "engagementScore": 61,
-      "views": 4435
-    },
-    {
-      "id": "2127831866669678658",
-      "text": "🚨Multiple Kazatomprom $KAP Executives Depart🕴️⚛️⛏️🇰🇿  Three management team members of world's largest #Uranium producer have abruptly left the company, with one being investigated for alleged corruption👮 causing disruptions & creating uncertainty.😟🤠🐂 https://www.energyintel.com/000001a2-2c5d-dc9f-a7bb-acffcd6e0000",
-      "author": "quakes99",
-      "handle": "quakes99",
-      "createdAt": "2026-12-01T18:27:04+00:00",
-      "createdAtMs": 1796149624000,
-      "likes": 43,
-      "retweets": 4,
-      "url": "https://x.com/quakes99/status/2127831866669678658",
-      "avatar": null,
-      "slot": "engagement",
-      "slot_order": 11,
-      "engagementScore": 47,
-      "views": 2859,
-      "media_url": "https://pbs.twimg.com/media/HYeSTaOa0AAzx_o.jpg?name=orig",
-      "media_alt": "Attached post media"
+      "slot_order": 9,
+      "engagementScore": 68,
+      "views": 4902
     }
   ]
 }
