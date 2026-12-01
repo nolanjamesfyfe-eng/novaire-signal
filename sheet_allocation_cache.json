@@ -2,24 +2,24 @@
   "sheet_id": "1rqRNI6z3rqXGCMlPbsbVEJUw82DCskU9qf9sKEXMnak",
   "sheet_gid": "527699504",
   "sheet_name": "TFSA/WS",
-  "fetched_at_utc": "2026-12-01T00:50:19.051816+00:00",
-  "sector_allocation_total_pct": 100.0,
+  "fetched_at_utc": "2026-12-01T21:15:23.983447+00:00",
+  "sector_allocation_total_pct": 99.99,
   "sector_allocations_pct": [
     [
       "Graphene",
-      75.03
+      73.5
     ],
     [
       "Uranium",
-      23.93
+      25.42
     ],
     [
       "Gold",
-      0.85
+      0.9
     ],
     [
       "Molybdenum",
-      0.11
+      0.1
     ],
     [
       "Palladium-Platinum",
@@ -27,7 +27,7 @@
     ],
     [
       "YEG RS",
-      0.04
+      0.03
     ]
   ]
 }
