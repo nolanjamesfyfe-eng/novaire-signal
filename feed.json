@@ -2,134 +2,129 @@
   "ok": true,
   "status": "partial",
   "diagnostics": {
-    "attemptedAt": "2026-11-30T23:00:37.452861+00:00",
+    "attemptedAt": "2026-12-01T00:50:29.790170+00:00",
     "provider": "FxTwitter public (free)",
     "identity": null,
     "accountsRequested": 16,
-    "accountsSucceeded": 13,
+    "accountsSucceeded": 14,
     "sources": {
       "zerohedge": {
         "ok": true,
-        "posts": 18,
-        "checkedAt": "2026-11-30T23:00:39.277037+00:00",
+        "posts": 13,
+        "checkedAt": "2026-12-01T00:50:31.987346+00:00",
         "error": null
       },
       "KobeissiLetter": {
-        "ok": false,
-        "posts": 0,
-        "checkedAt": "2026-11-30T23:00:43.756843+00:00",
-        "error": {
-          "code": "HTTPError",
-          "detail": "Free provider unavailable"
-        }
+        "ok": true,
+        "posts": 20,
+        "checkedAt": "2026-12-01T00:50:34.351544+00:00",
+        "error": null
       },
       "BambroughKevin": {
-        "ok": false,
-        "posts": 0,
-        "checkedAt": "2026-11-30T23:00:48.230245+00:00",
-        "error": {
-          "code": "HTTPError",
-          "detail": "Free provider unavailable"
-        }
+        "ok": true,
+        "posts": 14,
+        "checkedAt": "2026-12-01T00:50:35.800009+00:00",
+        "error": null
       },
       "hkuppy": {
         "ok": true,
         "posts": 9,
-        "checkedAt": "2026-11-30T23:00:50.149014+00:00",
+        "checkedAt": "2026-12-01T00:50:37.905737+00:00",
         "error": null
       },
       "quakes99": {
         "ok": true,
         "posts": 5,
-        "checkedAt": "2026-11-30T23:00:52.553554+00:00",
+        "checkedAt": "2026-12-01T00:50:39.824553+00:00",
         "error": null
       },
       "WatcherGuru": {
         "ok": true,
         "posts": 13,
-        "checkedAt": "2026-11-30T23:00:53.918000+00:00",
+        "checkedAt": "2026-12-01T00:50:41.344397+00:00",
         "error": null
       },
       "nntaleb": {
-        "ok": true,
-        "posts": 9,
-        "checkedAt": "2026-11-30T23:00:56.052241+00:00",
-        "error": null
-      },
-      "tferriss": {
         "ok": false,
         "posts": 0,
-        "checkedAt": "2026-11-30T23:01:00.611252+00:00",
+        "checkedAt": "2026-12-01T00:50:45.852601+00:00",
         "error": {
           "code": "HTTPError",
           "detail": "Free provider unavailable"
         }
       },
+      "tferriss": {
+        "ok": true,
+        "posts": 7,
+        "checkedAt": "2026-12-01T00:50:49.965226+00:00",
+        "error": null
+      },
       "JohnPolomny": {
         "ok": true,
         "posts": 2,
-        "checkedAt": "2026-11-30T23:01:03.751417+00:00",
+        "checkedAt": "2026-12-01T00:50:52.027443+00:00",
         "error": null
       },
       "SantiagoAuFund": {
         "ok": true,
-        "posts": 4,
-        "checkedAt": "2026-11-30T23:01:06.333976+00:00",
+        "posts": 3,
+        "checkedAt": "2026-12-01T00:50:53.547385+00:00",
         "error": null
       },
       "BarbarianCap": {
         "ok": true,
-        "posts": 14,
-        "checkedAt": "2026-11-30T23:01:08.903404+00:00",
+        "posts": 18,
+        "checkedAt": "2026-12-01T00:50:55.758781+00:00",
         "error": null
       },
       "JoshYoung": {
         "ok": true,
         "posts": 15,
-        "checkedAt": "2026-11-30T23:01:11.166088+00:00",
+        "checkedAt": "2026-12-01T00:50:58.890759+00:00",
         "error": null
       },
       "wmiddelkoop": {
-        "ok": true,
-        "posts": 9,
-        "checkedAt": "2026-11-30T23:01:13.626365+00:00",
-        "error": null
+        "ok": false,
+        "posts": 0,
+        "checkedAt": "2026-12-01T00:51:03.403089+00:00",
+        "error": {
+          "code": "HTTPError",
+          "detail": "Free provider unavailable"
+        }
       },
       "White_Rabbit_OG": {
         "ok": true,
         "posts": 13,
-        "checkedAt": "2026-11-30T23:01:17.933911+00:00",
+        "checkedAt": "2026-12-01T00:51:06.794721+00:00",
         "error": null
       },
       "colonelhomsi": {
         "ok": true,
-        "posts": 9,
-        "checkedAt": "2026-11-30T23:01:19.082206+00:00",
+        "posts": 10,
+        "checkedAt": "2026-12-01T00:51:08.132461+00:00",
         "error": null
       },
       "HydroGraphInc": {
         "ok": true,
         "posts": 19,
-        "checkedAt": "2026-11-30T23:01:23.635585+00:00",
+        "checkedAt": "2026-12-01T00:51:10.130749+00:00",
         "error": null
       }
     },
     "errors": [
-      "KobeissiLetter",
-      "BambroughKevin",
-      "tferriss"
+      "nntaleb",
+      "wmiddelkoop"
     ],
     "status": "partial"
   },
-  "count": 9,
-  "accountsWithPosts": 9,
-  "fetchedAt": "2026-11-30T23:01:26.511741+00:00",
+  "count": 10,
+  "accountsWithPosts": 10,
+  "fetchedAt": "2026-12-01T00:51:13.473857+00:00",
   "windowHours": 24,
   "curation": "top12_engagement_no_economist",
   "errors": [
-    "KobeissiLetter",
-    "BambroughKevin",
-    "tferriss"
+    "nntaleb",
+    "wmiddelkoop"
   ],
   "posts": [
     {
@@ -139,68 +134,84 @@
       "handle": "WatcherGuru",
       "createdAt": "2026-11-30T16:05:29+00:00",
       "createdAtMs": 1796054729000,
-      "likes": 11922,
-      "retweets": 648,
+      "likes": 12566,
+      "retweets": 691,
       "url": "https://x.com/WatcherGuru/status/2127433846887178740",
       "avatar": null,
       "slot": "engagement",
       "slot_order": 1,
-      "engagementScore": 12570,
-      "views": 737912,
+      "engagementScore": 13257,
+      "views": 801309,
       "media_url": "https://pbs.twimg.com/media/HYYq9OOXIAABwB2.jpg",
       "media_alt": "Attached post media"
     },
     {
-      "id": "2127502667039510672",
-      "text": "The Jensen gambit failed, so we are back to square one:",
-      "author": "zerohedge",
-      "handle": "zerohedge",
-      "createdAt": "2026-11-30T20:38:57+00:00",
-      "createdAtMs": 1796071137000,
-      "likes": 1699,
-      "retweets": 235,
-      "url": "https://x.com/zerohedge/status/2127502667039510672",
+      "id": "2127435945951600909",
+      "text": "BREAKING: Nvidia, $NVDA, is considering replacing its current board members after the Jensen Huang situation, per Semafor.\n\nThe move would reportedly be a \"response to criticism\" about the board's handling of the Jensen Huang situation.\n\nNvidia's stock is moving higher on the news.",
+      "author": "KobeissiLetter",
+      "handle": "KobeissiLetter",
+      "createdAt": "2026-11-30T16:13:50+00:00",
+      "createdAtMs": 1796055230000,
+      "likes": 10154,
+      "retweets": 617,
+      "url": "https://x.com/KobeissiLetter/status/2127435945951600909",
       "avatar": null,
       "slot": "engagement",
       "slot_order": 2,
-      "engagementScore": 1934,
-      "views": 71423,
-      "media_url": "https://pbs.twimg.com/media/HYZoVaIXkAEz_mE.jpg?name=orig",
+      "engagementScore": 10771,
+      "views": 568169,
+      "media_url": "https://pbs.twimg.com/media/HYYr--SXMAAYCte.png",
       "media_alt": "Attached post media"
     },
     {
-      "id": "2127350435434663943",
-      "text": "The NYT just letting us know that the news can be fake even when the (selected) facts are true.",
-      "author": "nntaleb",
-      "handle": "nntaleb",
-      "createdAt": "2026-11-30T10:34:02+00:00",
-      "createdAtMs": 1796034842000,
-      "likes": 858,
-      "retweets": 123,
-      "url": "https://x.com/nntaleb/status/2127350435434663943",
+      "id": "2127541369312796923",
+      "text": "*ANTHROPIC SAYS RELEASED THEORETICAL PAPERS ON CRYPTOGRAPHY \n\n*ANTHROPIC SAYS RESULTS DO NOT HAVE REAL-WORLD CONSEQUENCES",
+      "author": "zerohedge",
+      "handle": "zerohedge",
+      "createdAt": "2026-11-30T23:12:44+00:00",
+      "createdAtMs": 1796080364000,
+      "likes": 887,
+      "retweets": 79,
+      "url": "https://x.com/zerohedge/status/2127541369312796923",
       "avatar": null,
       "slot": "engagement",
       "slot_order": 3,
-      "engagementScore": 981,
-      "views": 44740,
-      "media_url": "https://pbs.twimg.com/media/HYXd8bhWsAATwuW.jpg?name=orig",
+      "engagementScore": 966,
+      "views": 186056,
+      "media_url": "https://pbs.twimg.com/media/HYaMVuXW0AAgiNt.jpg",
       "media_alt": "Attached post media"
     },
     {
-      "id": "2127378041772945649",
-      "text": "Canaccord uranium comment: \nthere is an unsustainable disconnect and we’re faced with one of the most compelling buying opportunities in a decade. Sprott U-Miners ETF down 30% over 12 months while spot uranium up 20% with equities are pricing uranium at an average of ~$72/lb vs. spot at ~$90/lb and term prices north of $100/lb; P/NAVs averaging ~0.5x, with the sector the most shorted sub-sector on the ASX at ~13% market-cap weighted. The setup from a demand perspective is fantastic, look towards India who are targeting growth from 8 GW to 100 GW in nuclear and have signed large contracts with Kazatomprom and Cameco and is actively seeking Australian uranium supply, or the US targeting to quadruple nuclear by 2050, we have China with 42 reactors under construction and we forecast 2035 nuclear capacity of 566GWe (flat versus prior), which equates to 287Mlb of annual U3O8 demand (vs. 192Mlb in 2025)",
-      "author": "wmiddelkoop",
-      "handle": "wmiddelkoop",
-      "createdAt": "2026-11-30T12:23:44+00:00",
-      "createdAtMs": 1796041424000,
-      "likes": 270,
-      "retweets": 29,
-      "url": "https://x.com/wmiddelkoop/status/2127378041772945649",
+      "id": "2127205055732285816",
+      "text": "“I think of a hero as someone who understands the degree of responsibility that comes with his freedom.” — ​Bob Dylan",
+      "author": "tferriss",
+      "handle": "tferriss",
+      "createdAt": "2026-11-30T00:56:21+00:00",
+      "createdAtMs": 1796000181000,
+      "likes": 591,
+      "retweets": 47,
+      "url": "https://x.com/tferriss/status/2127205055732285816",
       "avatar": null,
       "slot": "engagement",
       "slot_order": 4,
-      "engagementScore": 299,
-      "views": 19706
+      "engagementScore": 638,
+      "views": 56619
+    },
+    {
+      "id": "2127396465542606968",
+      "text": "So uranium sector has a deeply negative month and terrible year.  Technically it looks like it bottomed.  Nice volume on the various ETFs. \n\nAnd then after Friday’s close we got Texas lifting ban on Ai data centers. Taiwan reversing policy on nuclear power and Spain flipping to a pro nuclear gov.  \n\nHaving bought this low (hopefully bottom) I’m very interested to see how the sector reacts to positive news catalysts.  \n\nAs many point out.  The uranium price is holding firm and the long term contract market is strengthening.  \n\nAnother major event to consider is the politics and polices that may develop in Kazakhstan.   With senior people being arrested and being accused of taking bribes when selling uranium the dynamic could be rather explosive.   \n\nI wonder which contracts and with which companies have resulted due to foul play.  Also, given the current situation I would think those responsible for new sales will be extremely careful to make sure to get top dollar and not risk being accused of selling below market. \n\nThis controversy could turn into a much bigger story.  Perhaps the new contracting regime will not be so nuclear utility friendly?  If they have a mandate to maximize price shouldn’t they consider curtailing production and obtaining much higher prices?  It’s not like the USA is capable or willing to permit and ramp up production anytime soon.   \n\nMost of the world is struggling to bring on mine supply.   It should be clear as day that the nation would be better off preserving reserves in the ground or stockpiling. Rather than maxing production.  \n\nSeems to me like @NAC_Kazatomprom has the ability to reduce production by 10% and the result should be a price rise that would double current profitability while slowing reserve depletion.  \n\nI hope they read this message…. :)",
+      "author": "BambroughKevin",
+      "handle": "BambroughKevin",
+      "createdAt": "2026-11-30T13:36:57+00:00",
+      "createdAtMs": 1796045817000,
+      "likes": 289,
+      "retweets": 23,
+      "url": "https://x.com/BambroughKevin/status/2127396465542606968",
+      "avatar": null,
+      "slot": "engagement",
+      "slot_order": 5,
+      "engagementScore": 312,
+      "views": 21867
     },
     {
       "id": "2127440794495996164",
@@ -209,14 +220,14 @@
       "handle": "JoshYoung",
       "createdAt": "2026-11-30T16:33:06+00:00",
       "createdAtMs": 1796056386000,
-      "likes": 189,
+      "likes": 200,
       "retweets": 10,
       "url": "https://x.com/JoshYoung/status/2127440794495996164",
       "avatar": null,
       "slot": "engagement",
-      "slot_order": 5,
-      "engagementScore": 199,
-      "views": 5865,
+      "slot_order": 6,
+      "engagementScore": 210,
+      "views": 6202,
       "media_url": "https://pbs.twimg.com/media/HYXJlTwWoAAQd0e?format=jpg&name=small",
       "media_alt": "Attached post media"
     },
@@ -227,14 +238,14 @@
       "handle": "quakes99",
       "createdAt": "2026-11-30T19:54:40+00:00",
       "createdAtMs": 1796068480000,
-      "likes": 91,
-      "retweets": 8,
+      "likes": 107,
+      "retweets": 9,
       "url": "https://x.com/quakes99/status/2127491523117998129",
       "avatar": null,
       "slot": "engagement",
-      "slot_order": 6,
-      "engagementScore": 99,
-      "views": 3882,
+      "slot_order": 7,
+      "engagementScore": 116,
+      "views": 4391,
       "media_url": "https://pbs.twimg.com/media/HYZeQx3boAAzTkC.png?name=orig",
       "media_alt": "Attached post media"
     },
@@ -245,32 +256,30 @@
       "handle": "SantiagoAuFund",
       "createdAt": "2026-11-30T20:35:25+00:00",
       "createdAtMs": 1796070925000,
-      "likes": 78,
-      "retweets": 4,
+      "likes": 103,
+      "retweets": 6,
       "url": "https://x.com/SantiagoAuFund/status/2127501777398321638",
       "avatar": null,
       "slot": "engagement",
-      "slot_order": 7,
-      "engagementScore": 82,
-      "views": 12226
+      "slot_order": 8,
+      "engagementScore": 109,
+      "views": 15354
     },
     {
-      "id": "2127448933127364675",
-      "text": "Russia is prepared to respond to any threat to its existence, stated Sergey Naryshkin, head of the Foreign Intelligence Service.\n\nHe noted that the country takes its status as a nuclear power very seriously, but that it would stop at nothing should a threat become existential.",
+      "id": "2127531912650510539",
+      "text": "My son, my father, or my husband died in the war, so why should others get to live?\n\nSelf-destruction in Ukraine is in full swing!",
       "author": "colonelhomsi",
       "handle": "colonelhomsi",
-      "createdAt": "2026-11-30T17:05:26+00:00",
-      "createdAtMs": 1796058326000,
-      "likes": 22,
-      "retweets": 4,
-      "url": "https://x.com/colonelhomsi/status/2127448933127364675",
+      "createdAt": "2026-11-30T22:35:10+00:00",
+      "createdAtMs": 1796078110000,
+      "likes": 32,
+      "retweets": 12,
+      "url": "https://x.com/colonelhomsi/status/2127531912650510539",
       "avatar": null,
       "slot": "engagement",
-      "slot_order": 8,
-      "engagementScore": 26,
-      "views": 1312,
-      "media_url": "https://pbs.twimg.com/media/HYY3hKKWAAAUhRH.jpg?name=orig",
-      "media_alt": "Attached post media"
+      "slot_order": 9,
+      "engagementScore": 44,
+      "views": 1333
     },
     {
       "id": "2127379750746492968",
@@ -284,9 +293,9 @@
       "url": "https://x.com/BarbarianCap/status/2127379750746492968",
       "avatar": null,
       "slot": "engagement",
-      "slot_order": 9,
+      "slot_order": 10,
       "engagementScore": 8,
-      "views": 2704
+      "views": 2751
     }
   ]
 }
