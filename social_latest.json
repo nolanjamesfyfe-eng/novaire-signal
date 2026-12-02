@@ -9,11 +9,11 @@
     "published_at": "2026-11-26T08:46:11+00:00",
     "views": null,
     "likes": 32,
-    "verified_at": "2026-12-01T23:01:24.875370+00:00",
+    "verified_at": "2026-12-02T00:51:25.869901+00:00",
     "source": "Instagram public profile embed",
     "metrics_status": "Instagram public view count unavailable",
-    "likes_verified_at": "2026-12-01T23:01:26.797375+00:00",
-    "metrics_checked_at": "2026-12-01T23:01:26.797375+00:00",
+    "likes_verified_at": "2026-12-02T00:51:27.955220+00:00",
+    "metrics_checked_at": "2026-12-02T00:51:27.955220+00:00",
     "metrics_source": "Instagram logged-out post API"
   },
   "youtube": {
@@ -92,6 +92,9 @@
       "source": "YouTube public channel tabs and watch pages"
     }
   },
-  "refreshed_at": "2026-12-01T23:01:29.126437+00:00",
-  "errors": {}
+  "refreshed_at": "2026-12-02T00:51:29.464291+00:00",
+  "errors": {
+    "second_renaissance": "429 Client Error: Too Many Requests for url: https://www.google.com/sorry/index?continue=https://www.youtube.com/watch%3Fv%3DIAKvGCiEANI&q=EhAqAkeAAF6f9wAAAAAAAAABGJDXvdgGIjAyONqIqfjeLBZv0RDpe1QnffhG06d6gXWkGqzMBfVmg7E0gOOiVgY4nu-itGKBJisyAnJSWgFDYLaDqr6zsMmVggE",
+    "j_novaire": "429 Client Error: Too Many Requests for url: https://www.google.com/sorry/index?continue=https://www.youtube.com/watch%3Fv%3Dd2KngoZRFAs&q=EhAqAkeAAF6f9wAAAAAAAAABGJHXvdgGIjB8cxCl1tuHmod2-8B8XRJ3OTQq2A4ttsGXI12ix5D3mmObdBT5pNfm0pf2uEHbZQIyAnJSWgFDYO2a3uTckYuc8QE"
+  }
 }
