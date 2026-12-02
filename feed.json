@@ -2,7 +2,7 @@
   "ok": true,
   "status": "partial",
   "diagnostics": {
-    "attemptedAt": "2026-12-02T21:15:30.739496+00:00",
+    "attemptedAt": "2026-12-02T23:00:36.266945+00:00",
     "provider": "FxTwitter public (free)",
     "identity": null,
     "accountsRequested": 16,
@@ -10,157 +10,157 @@
     "sources": {
       "zerohedge": {
         "ok": true,
-        "posts": 15,
-        "checkedAt": "2026-12-02T21:15:31.972183+00:00",
+        "posts": 17,
+        "checkedAt": "2026-12-02T23:00:39.047387+00:00",
         "error": null
       },
       "KobeissiLetter": {
-        "ok": false,
-        "posts": 0,
-        "checkedAt": "2026-12-02T21:15:36.303036+00:00",
-        "error": {
-          "code": "HTTPError",
-          "detail": "Free provider unavailable"
-        }
+        "ok": true,
+        "posts": 19,
+        "checkedAt": "2026-12-02T23:00:40.290756+00:00",
+        "error": null
       },
       "BambroughKevin": {
         "ok": true,
         "posts": 13,
-        "checkedAt": "2026-12-02T21:15:39.075235+00:00",
+        "checkedAt": "2026-12-02T23:00:41.488451+00:00",
         "error": null
       },
       "hkuppy": {
         "ok": true,
         "posts": 5,
-        "checkedAt": "2026-12-02T21:15:43.013987+00:00",
+        "checkedAt": "2026-12-02T23:00:43.645886+00:00",
         "error": null
       },
       "quakes99": {
         "ok": true,
-        "posts": 2,
-        "checkedAt": "2026-12-02T21:15:44.698071+00:00",
+        "posts": 1,
+        "checkedAt": "2026-12-02T23:00:48.467134+00:00",
         "error": null
       },
       "WatcherGuru": {
         "ok": true,
         "posts": 13,
-        "checkedAt": "2026-12-02T21:15:46.809138+00:00",
+        "checkedAt": "2026-12-02T23:00:52.739593+00:00",
         "error": null
       },
       "nntaleb": {
         "ok": true,
-        "posts": 9,
-        "checkedAt": "2026-12-02T21:15:50.642344+00:00",
+        "posts": 8,
+        "checkedAt": "2026-12-02T23:00:54.965898+00:00",
         "error": null
       },
       "tferriss": {
         "ok": true,
         "posts": 7,
-        "checkedAt": "2026-12-02T21:15:52.389611+00:00",
+        "checkedAt": "2026-12-02T23:00:56.696687+00:00",
         "error": null
       },
       "JohnPolomny": {
-        "ok": true,
-        "posts": 2,
-        "checkedAt": "2026-12-02T21:15:54.620142+00:00",
-        "error": null
-      },
-      "SantiagoAuFund": {
-        "ok": true,
-        "posts": 7,
-        "checkedAt": "2026-12-02T21:15:55.919251+00:00",
-        "error": null
-      },
-      "BarbarianCap": {
-        "ok": true,
-        "posts": 18,
-        "checkedAt": "2026-12-02T21:15:58.678023+00:00",
-        "error": null
-      },
-      "JoshYoung": {
-        "ok": true,
-        "posts": 9,
-        "checkedAt": "2026-12-02T21:16:00.553436+00:00",
-        "error": null
-      },
-      "wmiddelkoop": {
         "ok": false,
         "posts": 0,
-        "checkedAt": "2026-12-02T21:16:04.733485+00:00",
+        "checkedAt": "2026-12-02T23:01:01.716055+00:00",
         "error": {
           "code": "HTTPError",
           "detail": "Free provider unavailable"
         }
       },
+      "SantiagoAuFund": {
+        "ok": true,
+        "posts": 9,
+        "checkedAt": "2026-12-02T23:01:05.000064+00:00",
+        "error": null
+      },
+      "BarbarianCap": {
+        "ok": false,
+        "posts": 0,
+        "checkedAt": "2026-12-02T23:01:09.377079+00:00",
+        "error": {
+          "code": "HTTPError",
+          "detail": "Free provider unavailable"
+        }
+      },
+      "JoshYoung": {
+        "ok": true,
+        "posts": 9,
+        "checkedAt": "2026-12-02T23:01:13.874357+00:00",
+        "error": null
+      },
+      "wmiddelkoop": {
+        "ok": true,
+        "posts": 11,
+        "checkedAt": "2026-12-02T23:01:15.596733+00:00",
+        "error": null
+      },
       "White_Rabbit_OG": {
         "ok": true,
         "posts": 13,
-        "checkedAt": "2026-12-02T21:16:06.685704+00:00",
+        "checkedAt": "2026-12-02T23:01:19.478521+00:00",
         "error": null
       },
       "colonelhomsi": {
         "ok": true,
-        "posts": 17,
-        "checkedAt": "2026-12-02T21:16:07.810247+00:00",
+        "posts": 16,
+        "checkedAt": "2026-12-02T23:01:20.815031+00:00",
         "error": null
       },
       "HydroGraphInc": {
         "ok": true,
         "posts": 19,
-        "checkedAt": "2026-12-02T21:16:11.279645+00:00",
+        "checkedAt": "2026-12-02T23:01:22.972493+00:00",
         "error": null
       }
     },
     "errors": [
-      "KobeissiLetter",
-      "wmiddelkoop"
+      "JohnPolomny",
+      "BarbarianCap"
     ],
     "status": "partial"
   },
-  "count": 11,
-  "accountsWithPosts": 11,
-  "fetchedAt": "2026-12-02T21:16:14.021170+00:00",
+  "count": 12,
+  "accountsWithPosts": 12,
+  "fetchedAt": "2026-12-02T23:01:26.061472+00:00",
   "windowHours": 24,
   "curation": "top12_engagement_no_economist",
   "errors": [
-    "KobeissiLetter",
-    "wmiddelkoop"
+    "JohnPolomny",
+    "BarbarianCap"
   ],
   "posts": [
     {
-      "id": "2127901847658561777",
-      "text": "BREAKING: Berkshire Hathaway announces Billionaire Warren Buffett has died at 96.",
-      "author": "WatcherGuru",
-      "handle": "WatcherGuru",
-      "createdAt": "2026-12-01T23:05:09+00:00",
-      "createdAtMs": 1796166309000,
-      "likes": 50392,
-      "retweets": 6806,
-      "url": "https://x.com/WatcherGuru/status/2127901847658561777",
+      "id": "2127901740410478810",
+      "text": "BREAKING: Warren Buffett has passed away at the age of 96.\n\nRest in peace to the greatest investor of all time.",
+      "author": "KobeissiLetter",
+      "handle": "KobeissiLetter",
+      "createdAt": "2026-12-01T23:04:44+00:00",
+      "createdAtMs": 1796166284000,
+      "likes": 122432,
+      "retweets": 18755,
+      "url": "https://x.com/KobeissiLetter/status/2127901740410478810",
       "avatar": null,
       "slot": "engagement",
       "slot_order": 1,
-      "engagementScore": 57198,
-      "views": 3303494,
-      "media_url": "https://pbs.twimg.com/media/HYfTc6VXsAALhHP.jpg?name=orig",
+      "engagementScore": 141187,
+      "views": 9083666,
+      "media_url": "https://pbs.twimg.com/media/HYfTWsXWIAAXHr2.jpg?name=orig",
       "media_alt": "Attached post media"
     },
     {
-      "id": "2127890488292413562",
-      "text": "Nothing unusual just American representatives filming the start of the Maidan on November 22, 2013, while drinking wine in their hotel rooms in Kiev and saying: \"Perfect, we bought them in a matter of minutes! This is the cheapest deal in our history!\"",
-      "author": "colonelhomsi",
-      "handle": "colonelhomsi",
-      "createdAt": "2026-12-01T22:20:01+00:00",
-      "createdAtMs": 1796163601000,
-      "likes": 1402,
-      "retweets": 525,
-      "url": "https://x.com/colonelhomsi/status/2127890488292413562",
+      "id": "2128139385040220164",
+      "text": "Warren Buffett's children will inherit less than 1% of his $150,000,000,000 fortune.\n\nOver 99% will be donated to charity.",
+      "author": "WatcherGuru",
+      "handle": "WatcherGuru",
+      "createdAt": "2026-12-02T14:49:02+00:00",
+      "createdAtMs": 1796222942000,
+      "likes": 42061,
+      "retweets": 2162,
+      "url": "https://x.com/WatcherGuru/status/2128139385040220164",
       "avatar": null,
       "slot": "engagement",
       "slot_order": 2,
-      "engagementScore": 1927,
-      "views": 29182,
-      "media_url": "https://pbs.twimg.com/media/HYg1_aDWMAAlRsl.jpg",
+      "engagementScore": 44223,
+      "views": 4639761,
+      "media_url": "https://pbs.twimg.com/media/HYirfe7WoAA5fQL.jpg?name=orig",
       "media_alt": "Attached post media"
     },
     {
@@ -170,34 +170,32 @@
       "handle": "nntaleb",
       "createdAt": "2026-12-02T15:31:14+00:00",
       "createdAtMs": 1796225474000,
-      "likes": 1309,
-      "retweets": 97,
+      "likes": 1384,
+      "retweets": 103,
       "url": "https://x.com/nntaleb/status/2128150002891718825",
       "avatar": null,
       "slot": "engagement",
       "slot_order": 3,
-      "engagementScore": 1406,
-      "views": 71185,
+      "engagementScore": 1487,
+      "views": 77777,
       "media_url": "https://pbs.twimg.com/media/HYizeVhXYAAQ59a?format=jpg&name=small",
       "media_alt": "Attached post media"
     },
     {
-      "id": "2128205979208781855",
-      "text": "They think QE already started -> biggest ever 10Y Treasury buyback offer in history (red bar, top right)",
+      "id": "2128224074300022876",
+      "text": "*APPLE SEES SHORTAGES OF IPHONE DUO SCREENS, PARTS AMID CRACKS\n\nlol",
       "author": "zerohedge",
       "handle": "zerohedge",
-      "createdAt": "2026-12-02T19:13:40+00:00",
-      "createdAtMs": 1796238820000,
-      "likes": 727,
-      "retweets": 117,
-      "url": "https://x.com/zerohedge/status/2128205979208781855",
+      "createdAt": "2026-12-02T20:25:34+00:00",
+      "createdAtMs": 1796243134000,
+      "likes": 806,
+      "retweets": 38,
+      "url": "https://x.com/zerohedge/status/2128224074300022876",
       "avatar": null,
       "slot": "engagement",
       "slot_order": 4,
       "engagementScore": 844,
-      "views": 114077,
-      "media_url": "https://pbs.twimg.com/media/HYjnsC6WYAESKLQ.jpg?name=orig",
-      "media_alt": "Attached post media"
+      "views": 98215
     },
     {
       "id": "2127902677388738999",
@@ -206,14 +204,32 @@
       "handle": "hkuppy",
       "createdAt": "2026-12-01T23:08:27+00:00",
       "createdAtMs": 1796166507000,
-      "likes": 747,
+      "likes": 751,
       "retweets": 52,
       "url": "https://x.com/hkuppy/status/2127902677388738999",
       "avatar": null,
       "slot": "engagement",
       "slot_order": 5,
-      "engagementScore": 799,
-      "views": 35421
+      "engagementScore": 803,
+      "views": 35770
+    },
+    {
+      "id": "2128087939057848366",
+      "text": "Never forget, she was convicted …\n\nIn her club that doesn’t seem to be a problem 😇💰",
+      "author": "wmiddelkoop",
+      "handle": "wmiddelkoop",
+      "createdAt": "2026-12-02T11:24:37+00:00",
+      "createdAtMs": 1796210677000,
+      "likes": 521,
+      "retweets": 117,
+      "url": "https://x.com/wmiddelkoop/status/2128087939057848366",
+      "avatar": null,
+      "slot": "engagement",
+      "slot_order": 6,
+      "engagementScore": 638,
+      "views": 13251,
+      "media_url": "https://pbs.twimg.com/media/HYgX-obWIAAeA2_?format=jpg&name=small",
+      "media_alt": "Attached post media"
     },
     {
       "id": "2127939187076665773",
@@ -222,14 +238,14 @@
       "handle": "SantiagoAuFund",
       "createdAt": "2026-12-02T01:33:32+00:00",
       "createdAtMs": 1796175212000,
-      "likes": 267,
+      "likes": 270,
       "retweets": 17,
       "url": "https://x.com/SantiagoAuFund/status/2127939187076665773",
       "avatar": null,
       "slot": "engagement",
-      "slot_order": 6,
-      "engagementScore": 284,
-      "views": 16633
+      "slot_order": 7,
+      "engagementScore": 287,
+      "views": 16945
     },
     {
       "id": "2128104357342449915",
@@ -238,14 +254,14 @@
       "handle": "BambroughKevin",
       "createdAt": "2026-12-02T12:29:51+00:00",
       "createdAtMs": 1796214591000,
-      "likes": 162,
-      "retweets": 18,
+      "likes": 173,
+      "retweets": 19,
       "url": "https://x.com/BambroughKevin/status/2128104357342449915",
       "avatar": null,
       "slot": "engagement",
-      "slot_order": 7,
-      "engagementScore": 180,
-      "views": 12219,
+      "slot_order": 8,
+      "engagementScore": 192,
+      "views": 12890,
       "media_url": "https://pbs.twimg.com/media/HYhwBj5WoAA332a?format=jpg&name=small",
       "media_alt": "Attached post media"
     },
@@ -261,9 +277,9 @@
       "url": "https://x.com/JoshYoung/status/2127905779172999192",
       "avatar": null,
       "slot": "engagement",
-      "slot_order": 8,
+      "slot_order": 9,
       "engagementScore": 113,
-      "views": 9044,
+      "views": 9109,
       "media_url": "https://pbs.twimg.com/media/HYfqd7cW0AAigEP.jpg",
       "media_alt": "Attached post media"
     },
@@ -274,48 +290,48 @@
       "handle": "tferriss",
       "createdAt": "2026-12-02T00:13:52+00:00",
       "createdAtMs": 1796170432000,
-      "likes": 89,
+      "likes": 90,
       "retweets": 2,
       "url": "https://x.com/tferriss/status/2127919138966553078",
       "avatar": null,
       "slot": "engagement",
-      "slot_order": 9,
-      "engagementScore": 91,
-      "views": 21492
-    },
-    {
-      "id": "2128183713846690073",
-      "text": "With global #Uranium demand soaring in an unanticipated #Nuclear Renaissance⏫⚛️🏗️👷the Spot #U3O8 price is heading higher over $90 again⤴️ on its path to catch up with a new all-time record high $98.50 long-term price, now Up +25c to $90.13 at #Nuclear fuel brokers @Numerco 🤠🐂",
-      "author": "quakes99",
-      "handle": "quakes99",
-      "createdAt": "2026-12-02T17:45:11+00:00",
-      "createdAtMs": 1796233511000,
-      "likes": 51,
-      "retweets": 7,
-      "url": "https://x.com/quakes99/status/2128183713846690073",
-      "avatar": null,
-      "slot": "engagement",
       "slot_order": 10,
-      "engagementScore": 58,
-      "views": 2488,
-      "media_url": "https://pbs.twimg.com/media/HYjSmT9aUAAL0uB.png?name=orig",
-      "media_alt": "Attached post media"
+      "engagementScore": 92,
+      "views": 21719
     },
     {
-      "id": "2128102874643087607",
-      "text": "Your Buffett take is neither particularly insightful nor unique",
-      "author": "BarbarianCap",
-      "handle": "BarbarianCap",
-      "createdAt": "2026-12-02T12:23:58+00:00",
-      "createdAtMs": 1796214238000,
-      "likes": 33,
-      "retweets": 0,
-      "url": "https://x.com/BarbarianCap/status/2128102874643087607",
+      "id": "2127903157749682599",
+      "text": "Fires broke out in Dnipropetrovsk..",
+      "author": "colonelhomsi",
+      "handle": "colonelhomsi",
+      "createdAt": "2026-12-01T23:10:21+00:00",
+      "createdAtMs": 1796166621000,
+      "likes": 63,
+      "retweets": 8,
+      "url": "https://x.com/colonelhomsi/status/2127903157749682599",
       "avatar": null,
       "slot": "engagement",
       "slot_order": 11,
-      "engagementScore": 33,
-      "views": 4558
+      "engagementScore": 71,
+      "views": 1434
+    },
+    {
+      "id": "2128237448614605233",
+      "text": "🏎️🔥A rapidly accelerating #Nuclear resurgence is driving #Uranium supply vs demand dynamics to their most bullish in 40 years↕️⚛️⛽️🌟🐂 sending most major U #stocks & ETFs higher today📈 but held back by swing traders taking profits to rotate into rising #gold & #silver🌦️🔁🐒🤠",
+      "author": "quakes99",
+      "handle": "quakes99",
+      "createdAt": "2026-12-02T21:18:43+00:00",
+      "createdAtMs": 1796246323000,
+      "likes": 41,
+      "retweets": 1,
+      "url": "https://x.com/quakes99/status/2128237448614605233",
+      "avatar": null,
+      "slot": "engagement",
+      "slot_order": 12,
+      "engagementScore": 42,
+      "views": 2501,
+      "media_url": "https://pbs.twimg.com/media/HYkEeEWaAAAvuIc.jpg?name=orig",
+      "media_alt": "Attached post media"
     }
   ]
 }
