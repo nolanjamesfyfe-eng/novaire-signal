@@ -1,171 +1,164 @@
 {
   "ok": true,
-  "status": "ok",
+  "status": "partial",
   "diagnostics": {
-    "attemptedAt": "2026-12-03T21:15:31.150247+00:00",
+    "attemptedAt": "2026-12-03T23:00:42.021183+00:00",
     "provider": "FxTwitter public (free)",
     "identity": null,
     "accountsRequested": 16,
-    "accountsSucceeded": 16,
+    "accountsSucceeded": 11,
     "sources": {
       "zerohedge": {
         "ok": true,
-        "posts": 15,
-        "checkedAt": "2026-12-03T21:15:33.045488+00:00",
+        "posts": 13,
+        "checkedAt": "2026-12-03T23:00:45.629006+00:00",
         "error": null
       },
       "KobeissiLetter": {
         "ok": true,
         "posts": 16,
-        "checkedAt": "2026-12-03T21:15:38.096230+00:00",
+        "checkedAt": "2026-12-03T23:00:47.721743+00:00",
         "error": null
       },
       "BambroughKevin": {
         "ok": true,
         "posts": 13,
-        "checkedAt": "2026-12-03T21:15:42.576457+00:00",
+        "checkedAt": "2026-12-03T23:00:49.197141+00:00",
         "error": null
       },
       "hkuppy": {
         "ok": true,
         "posts": 9,
-        "checkedAt": "2026-12-03T21:15:45.825008+00:00",
+        "checkedAt": "2026-12-03T23:00:51.918118+00:00",
         "error": null
       },
       "quakes99": {
         "ok": true,
         "posts": 1,
-        "checkedAt": "2026-12-03T21:15:50.300380+00:00",
+        "checkedAt": "2026-12-03T23:00:53.434398+00:00",
         "error": null
       },
       "WatcherGuru": {
-        "ok": true,
-        "posts": 14,
-        "checkedAt": "2026-12-03T21:15:51.458714+00:00",
-        "error": null
+        "ok": false,
+        "posts": 0,
+        "checkedAt": "2026-12-03T23:00:57.572007+00:00",
+        "error": {
+          "code": "HTTPError",
+          "detail": "Free provider unavailable"
+        }
       },
       "nntaleb": {
         "ok": true,
         "posts": 10,
-        "checkedAt": "2026-12-03T21:15:53.845516+00:00",
+        "checkedAt": "2026-12-03T23:00:59.604852+00:00",
         "error": null
       },
       "tferriss": {
-        "ok": true,
-        "posts": 8,
-        "checkedAt": "2026-12-03T21:15:56.721414+00:00",
-        "error": null
+        "ok": false,
+        "posts": 0,
+        "checkedAt": "2026-12-03T23:01:04.310366+00:00",
+        "error": {
+          "code": "HTTPError",
+          "detail": "Free provider unavailable"
+        }
       },
       "JohnPolomny": {
-        "ok": true,
-        "posts": 2,
-        "checkedAt": "2026-12-03T21:16:01.458295+00:00",
-        "error": null
+        "ok": false,
+        "posts": 0,
+        "checkedAt": "2026-12-03T23:01:08.930512+00:00",
+        "error": {
+          "code": "HTTPError",
+          "detail": "Free provider unavailable"
+        }
       },
       "SantiagoAuFund": {
         "ok": true,
-        "posts": 10,
-        "checkedAt": "2026-12-03T21:16:02.957140+00:00",
+        "posts": 11,
+        "checkedAt": "2026-12-03T23:01:10.602578+00:00",
         "error": null
       },
       "BarbarianCap": {
         "ok": true,
         "posts": 13,
-        "checkedAt": "2026-12-03T21:16:06.909517+00:00",
+        "checkedAt": "2026-12-03T23:01:12.266040+00:00",
         "error": null
       },
       "JoshYoung": {
         "ok": true,
         "posts": 7,
-        "checkedAt": "2026-12-03T21:16:08.595421+00:00",
+        "checkedAt": "2026-12-03T23:01:13.546492+00:00",
         "error": null
       },
       "wmiddelkoop": {
-        "ok": true,
-        "posts": 9,
-        "checkedAt": "2026-12-03T21:16:10.083523+00:00",
-        "error": null
+        "ok": false,
+        "posts": 0,
+        "checkedAt": "2026-12-03T23:01:18.215581+00:00",
+        "error": {
+          "code": "HTTPError",
+          "detail": "Free provider unavailable"
+        }
       },
       "White_Rabbit_OG": {
-        "ok": true,
-        "posts": 13,
-        "checkedAt": "2026-12-03T21:16:14.068432+00:00",
-        "error": null
+        "ok": false,
+        "posts": 0,
+        "checkedAt": "2026-12-03T23:01:22.824917+00:00",
+        "error": {
+          "code": "HTTPError",
+          "detail": "Free provider unavailable"
+        }
       },
       "colonelhomsi": {
         "ok": true,
         "posts": 10,
-        "checkedAt": "2026-12-03T21:16:16.300784+00:00",
+        "checkedAt": "2026-12-03T23:01:26.427940+00:00",
         "error": null
       },
       "HydroGraphInc": {
         "ok": true,
         "posts": 19,
-        "checkedAt": "2026-12-03T21:16:19.192864+00:00",
+        "checkedAt": "2026-12-03T23:01:28.267166+00:00",
         "error": null
       }
     },
-    "errors": [],
-    "status": "ok"
+    "errors": [
+      "WatcherGuru",
+      "tferriss",
+      "JohnPolomny",
+      "wmiddelkoop",
+      "White_Rabbit_OG"
+    ],
+    "status": "partial"
   },
-  "count": 12,
-  "accountsWithPosts": 12,
-  "fetchedAt": "2026-12-03T21:16:22.888831+00:00",
+  "count": 10,
+  "accountsWithPosts": 10,
+  "fetchedAt": "2026-12-03T23:01:30.487403+00:00",
   "windowHours": 24,
   "curation": "top12_engagement_no_economist",
-  "errors": [],
+  "errors": [
+    "WatcherGuru",
+    "tferriss",
+    "JohnPolomny",
+    "wmiddelkoop",
+    "White_Rabbit_OG"
+  ],
   "posts": [
     {
-      "id": "2128453161405100350",
-      "text": "BREAKING: Bitcoin collapses over -10%, falling below $53,000, after the NSA and CISA urge a shift to post-quantum encryption due to AI-related security concerns.\n\nETH falls toward $1,500, its lowest level since April 2025.",
+      "id": "2128527171966693655",
+      "text": "BREAKING: President Trump releases a statement on the ongoing testimony of Nvidia CEO Jensen Huang:\n\nTrump says Jensen Huang \"must be allowed\" to lead Nvidia \"if nothing important is found\" in the investigation of the situation.\n\nTrump also says we \"almost had a complete market collapse\" when Jensen resigned.",
       "author": "KobeissiLetter",
       "handle": "KobeissiLetter",
-      "createdAt": "2026-12-03T11:35:53+00:00",
-      "createdAtMs": 1796297753000,
-      "likes": 9483,
-      "retweets": 1066,
-      "url": "https://x.com/KobeissiLetter/status/2128453161405100350",
+      "createdAt": "2026-12-03T16:29:58+00:00",
+      "createdAtMs": 1796315398000,
+      "likes": 4888,
+      "retweets": 461,
+      "url": "https://x.com/KobeissiLetter/status/2128527171966693655",
       "avatar": null,
       "slot": "engagement",
       "slot_order": 1,
-      "engagementScore": 10549,
-      "views": 849214,
-      "media_url": "https://pbs.twimg.com/media/HYnI3njXQAALi14.jpg?name=orig",
+      "engagementScore": 5349,
+      "views": 527975,
+      "media_url": "https://pbs.twimg.com/media/HYoLbooWMAAgANr.png?name=orig",
       "media_alt": "Attached post media"
-    },
-    {
-      "id": "2128563396479971470",
-      "text": "JUST IN: Bitcoin cryptographer and early contributor Adam Back says he is buying more $BTC.",
-      "author": "WatcherGuru",
-      "handle": "WatcherGuru",
-      "createdAt": "2026-12-03T18:53:55+00:00",
-      "createdAtMs": 1796324035000,
-      "likes": 6420,
-      "retweets": 427,
-      "url": "https://x.com/WatcherGuru/status/2128563396479971470",
-      "avatar": null,
-      "slot": "engagement",
-      "slot_order": 2,
-      "engagementScore": 6847,
-      "views": 257854,
-      "media_url": "https://pbs.twimg.com/media/HYotIMiWQAAjs3S.jpg?name=orig",
-      "media_alt": "Attached post media"
-    },
-    {
-      "id": "2128580396560617933",
-      "text": "WTF\n\n*TRUMP: WARSH CALLED THIS MORNING\n*TRUMP: WARSH TOLD HIM HIGH JOB NUMBERS PROJECTED",
-      "author": "zerohedge",
-      "handle": "zerohedge",
-      "createdAt": "2026-12-03T20:01:28+00:00",
-      "createdAtMs": 1796328088000,
-      "likes": 1535,
-      "retweets": 95,
-      "url": "https://x.com/zerohedge/status/2128580396560617933",
-      "avatar": null,
-      "slot": "engagement",
-      "slot_order": 3,
-      "engagementScore": 1630,
-      "views": 205382
     },
     {
       "id": "2128463516013035536",
@@ -174,64 +167,30 @@
       "handle": "nntaleb",
       "createdAt": "2026-12-03T12:17:01+00:00",
       "createdAtMs": 1796300221000,
-      "likes": 1162,
-      "retweets": 159,
+      "likes": 1225,
+      "retweets": 173,
       "url": "https://x.com/nntaleb/status/2128463516013035536",
       "avatar": null,
       "slot": "engagement",
-      "slot_order": 4,
-      "engagementScore": 1321,
-      "views": 54173
+      "slot_order": 2,
+      "engagementScore": 1398,
+      "views": 56633
     },
     {
-      "id": "2128456788609572890",
-      "text": "Gold has always returned to the line of expanding money supply .. just wait for it",
-      "author": "wmiddelkoop",
-      "handle": "wmiddelkoop",
-      "createdAt": "2026-12-03T11:50:17+00:00",
-      "createdAtMs": 1796298617000,
-      "likes": 761,
-      "retweets": 106,
-      "url": "https://x.com/wmiddelkoop/status/2128456788609572890",
+      "id": "2128598775425855778",
+      "text": "*TESLA SHAREHOLDERS APPROVE MUSK PAY PACKAGE IN ADVISORY VOTE",
+      "author": "zerohedge",
+      "handle": "zerohedge",
+      "createdAt": "2026-12-03T21:14:30+00:00",
+      "createdAtMs": 1796332470000,
+      "likes": 816,
+      "retweets": 32,
+      "url": "https://x.com/zerohedge/status/2128598775425855778",
       "avatar": null,
       "slot": "engagement",
-      "slot_order": 5,
-      "engagementScore": 867,
-      "views": 27754,
-      "media_url": "https://pbs.twimg.com/media/HYk3EesbkAAgjpS?format=jpg&name=small",
-      "media_alt": "Attached post media"
-    },
-    {
-      "id": "2128519746547290367",
-      "text": "Do not work more to fix overwhelm — prioritize. If you don’t prioritize, everything seems urgent and important. If you define the single most important task for each day, almost nothing seems urgent or important.",
-      "author": "tferriss",
-      "handle": "tferriss",
-      "createdAt": "2026-12-03T16:00:28+00:00",
-      "createdAtMs": 1796313628000,
-      "likes": 747,
-      "retweets": 39,
-      "url": "https://x.com/tferriss/status/2128519746547290367",
-      "avatar": null,
-      "slot": "engagement",
-      "slot_order": 6,
-      "engagementScore": 786,
-      "views": 33798
-    },
-    {
-      "id": "2128246968355078473",
-      "text": "Kiev. A missile flies over a building, after which an air-defense missile strikes the same building!",
-      "author": "colonelhomsi",
-      "handle": "colonelhomsi",
-      "createdAt": "2026-12-02T21:56:32+00:00",
-      "createdAtMs": 1796248592000,
-      "likes": 496,
-      "retweets": 108,
-      "url": "https://x.com/colonelhomsi/status/2128246968355078473",
-      "avatar": null,
-      "slot": "engagement",
-      "slot_order": 7,
-      "engagementScore": 604,
-      "views": 39700
+      "slot_order": 3,
+      "engagementScore": 848,
+      "views": 76023
     },
     {
       "id": "2128266321121116168",
@@ -240,14 +199,14 @@
       "handle": "SantiagoAuFund",
       "createdAt": "2026-12-02T23:13:26+00:00",
       "createdAtMs": 1796253206000,
-      "likes": 304,
+      "likes": 308,
       "retweets": 17,
       "url": "https://x.com/SantiagoAuFund/status/2128266321121116168",
       "avatar": null,
       "slot": "engagement",
-      "slot_order": 8,
-      "engagementScore": 321,
-      "views": 15082,
+      "slot_order": 4,
+      "engagementScore": 325,
+      "views": 15225,
       "media_url": "https://pbs.twimg.com/media/HYkg_-KXYAAInDd.jpg",
       "media_alt": "Attached post media"
     },
@@ -258,14 +217,14 @@
       "handle": "JoshYoung",
       "createdAt": "2026-12-03T01:28:05+00:00",
       "createdAtMs": 1796261285000,
-      "likes": 280,
+      "likes": 286,
       "retweets": 16,
       "url": "https://x.com/JoshYoung/status/2128300205531402472",
       "avatar": null,
       "slot": "engagement",
-      "slot_order": 9,
-      "engagementScore": 296,
-      "views": 14445,
+      "slot_order": 5,
+      "engagementScore": 302,
+      "views": 14695,
       "media_url": "https://pbs.twimg.com/media/HYljyGVbwAIAg3D.jpg",
       "media_alt": "Attached post media"
     },
@@ -276,14 +235,14 @@
       "handle": "hkuppy",
       "createdAt": "2026-12-03T18:44:56+00:00",
       "createdAtMs": 1796323496000,
-      "likes": 127,
+      "likes": 145,
       "retweets": 5,
       "url": "https://x.com/hkuppy/status/2128561138891927935",
       "avatar": null,
       "slot": "engagement",
-      "slot_order": 10,
-      "engagementScore": 132,
-      "views": 9826
+      "slot_order": 6,
+      "engagementScore": 150,
+      "views": 11891
     },
     {
       "id": "2128515502435918260",
@@ -292,31 +251,67 @@
       "handle": "BambroughKevin",
       "createdAt": "2026-12-03T15:43:36+00:00",
       "createdAtMs": 1796312616000,
-      "likes": 110,
-      "retweets": 14,
+      "likes": 125,
+      "retweets": 15,
       "url": "https://x.com/BambroughKevin/status/2128515502435918260",
       "avatar": null,
       "slot": "engagement",
-      "slot_order": 11,
-      "engagementScore": 124,
-      "views": 3991
+      "slot_order": 7,
+      "engagementScore": 140,
+      "views": 4344
     },
     {
-      "id": "2128537599015076300",
-      "text": "💰🌊Strong fund flows into #Uranium ETFs today, especially $URA Up + 2.4% on heavy volume, are signalling a definitely positive change in sentiment that's pushing U sector higher📈⚛️⛏️🤑 as the incredibly bullish #Nuclear news flow has become just too powerful to ignore.🎆🫣🤠🐂",
-      "author": "quakes99",
-      "handle": "quakes99",
-      "createdAt": "2026-12-03T17:11:24+00:00",
-      "createdAtMs": 1796317884000,
-      "likes": 78,
-      "retweets": 9,
-      "url": "https://x.com/quakes99/status/2128537599015076300",
+      "id": "2128529818224324961",
+      "text": "The third batch of Rassvet satellites has been launched into orbit!\n\nThis morning, a medium-class Soyuz-2.1b launch vehicle lifted off from the Plesetsk Cosmodrome, placing the third batch of Rassvet satellites developed by Bureau 1440 into orbit.",
+      "author": "colonelhomsi",
+      "handle": "colonelhomsi",
+      "createdAt": "2026-12-03T16:40:29+00:00",
+      "createdAtMs": 1796316029000,
+      "likes": 69,
+      "retweets": 13,
+      "url": "https://x.com/colonelhomsi/status/2128529818224324961",
       "avatar": null,
       "slot": "engagement",
-      "slot_order": 12,
-      "engagementScore": 87,
-      "views": 3410,
-      "media_url": "https://pbs.twimg.com/media/HYoVipWboAANqS2.png?name=orig",
+      "slot_order": 8,
+      "engagementScore": 82,
+      "views": 1559,
+      "media_url": "https://pbs.twimg.com/media/HYoOjpuWwAApb3h.jpg?name=orig",
+      "media_alt": "Attached post media"
+    },
+    {
+      "id": "2128600593732338068",
+      "text": "🪀Yo-yoing US markets struggled today🇺🇸🔃😟but the bias for #Uranium #mining #stocks was to the upside📈⚛️⛏️😃 as unbelievably bullish & accelerating #Nuclear momentum has hit the highest level I've ever seen in my 16 years as a U sector investor!🔥⏫⚛️🌟🪐😲Lost for words!💬🤠🐂",
+      "author": "quakes99",
+      "handle": "quakes99",
+      "createdAt": "2026-12-03T21:21:43+00:00",
+      "createdAtMs": 1796332903000,
+      "likes": 41,
+      "retweets": 6,
+      "url": "https://x.com/quakes99/status/2128600593732338068",
+      "avatar": null,
+      "slot": "engagement",
+      "slot_order": 9,
+      "engagementScore": 47,
+      "views": 2122,
+      "media_url": "https://pbs.twimg.com/media/HYpOudoaEAACCwF.jpg?name=orig",
+      "media_alt": "Attached post media"
+    },
+    {
+      "id": "2128291715115286768",
+      "text": "Gravity won",
+      "author": "BarbarianCap",
+      "handle": "BarbarianCap",
+      "createdAt": "2026-12-03T00:54:21+00:00",
+      "createdAtMs": 1796259261000,
+      "likes": 6,
+      "retweets": 0,
+      "url": "https://x.com/BarbarianCap/status/2128291715115286768",
+      "avatar": null,
+      "slot": "engagement",
+      "slot_order": 10,
+      "engagementScore": 6,
+      "views": 1404,
+      "media_url": "https://pbs.twimg.com/media/HYk15EhWQAANE_0.png?name=orig",
       "media_alt": "Attached post media"
     }
   ]
