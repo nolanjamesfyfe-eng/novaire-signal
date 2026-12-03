@@ -5,15 +5,15 @@
     "lat": 13.7563,
     "lon": 100.5018,
     "tz_offset": 7,
-    "temp": 26.5,
-    "high": 35.1,
-    "low": 26.5,
-    "humidity": 81,
+    "temp": 27.5,
+    "high": 34.7,
+    "low": 26.3,
+    "humidity": 76,
     "condition": "Clear Sky ☀️",
-    "aqi": 88,
+    "aqi": 87,
     "aqi_label": "Moderate",
     "ok": true,
-    "cached_at": "2026-12-02T23:00:09.449539+00:00"
+    "cached_at": "2026-12-03T00:50:06.538498+00:00"
   },
   "Edmonton": {
     "name": "Edmonton",
@@ -21,15 +21,15 @@
     "lat": 53.5461,
     "lon": -113.4938,
     "tz_offset": -6,
-    "temp": -0.6,
-    "high": 0.9,
+    "temp": -1.3,
+    "high": 1.0,
     "low": -5.8,
-    "humidity": 72,
-    "condition": "Partly Cloudy ⛅",
+    "humidity": 69,
+    "condition": "Clear Sky ☀️",
     "aqi": 50,
     "aqi_label": "Good",
     "ok": true,
-    "cached_at": "2026-12-02T23:00:09.808524+00:00"
+    "cached_at": "2026-12-03T00:50:06.889215+00:00"
   },
   "Medellín": {
     "name": "Medellín",
@@ -37,15 +37,15 @@
     "lat": 6.2442,
     "lon": -75.5812,
     "tz_offset": -5,
-    "temp": 20.4,
+    "temp": 20.1,
     "high": 27.6,
     "low": 18.7,
-    "humidity": 99,
-    "condition": "Light Drizzle 🌦",
+    "humidity": 98,
+    "condition": "Overcast ☁️",
     "aqi": 52,
     "aqi_label": "Moderate",
     "ok": true,
-    "cached_at": "2026-12-02T23:00:10.198445+00:00"
+    "cached_at": "2026-12-03T00:50:07.239532+00:00"
   },
   "Montevideo": {
     "name": "Montevideo",
@@ -53,14 +53,14 @@
     "lat": -34.9011,
     "lon": -56.1645,
     "tz_offset": -3,
-    "temp": 16.5,
+    "temp": 16.0,
     "high": 21.5,
-    "low": 15.9,
-    "humidity": 65,
-    "condition": "Clear Sky ☀️",
+    "low": 16.0,
+    "humidity": 66,
+    "condition": "Mainly Clear 🌤",
     "aqi": 41,
     "aqi_label": "Good",
     "ok": true,
-    "cached_at": "2026-12-02T23:00:10.552547+00:00"
+    "cached_at": "2026-12-03T00:50:07.589335+00:00"
   }
 }
