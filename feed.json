@@ -2,151 +2,187 @@
   "ok": true,
   "status": "partial",
   "diagnostics": {
-    "attemptedAt": "2026-12-03T02:00:53.173812+00:00",
+    "attemptedAt": "2026-12-03T02:03:02.157589+00:00",
     "provider": "FxTwitter public (free)",
     "identity": null,
     "accountsRequested": 16,
     "accountsSucceeded": 10,
     "sources": {
       "zerohedge": {
-        "ok": true,
-        "posts": 17,
-        "checkedAt": "2026-12-03T02:00:55.011624+00:00",
-        "error": null
-      },
-      "KobeissiLetter": {
         "ok": false,
         "posts": 0,
-        "checkedAt": "2026-12-03T02:00:59.366658+00:00",
+        "checkedAt": "2026-12-03T02:03:06.063671+00:00",
         "error": {
           "code": "HTTPError",
           "detail": "Free provider unavailable"
         }
       },
-      "BambroughKevin": {
+      "KobeissiLetter": {
         "ok": true,
-        "posts": 12,
-        "checkedAt": "2026-12-03T02:01:00.596219+00:00",
+        "posts": 19,
+        "checkedAt": "2026-12-03T02:03:07.482939+00:00",
         "error": null
+      },
+      "BambroughKevin": {
+        "ok": false,
+        "posts": 0,
+        "checkedAt": "2026-12-03T02:03:12.076416+00:00",
+        "error": {
+          "code": "HTTPError",
+          "detail": "Free provider unavailable"
+        }
       },
       "hkuppy": {
         "ok": true,
         "posts": 5,
-        "checkedAt": "2026-12-03T02:01:02.930125+00:00",
+        "checkedAt": "2026-12-03T02:03:14.587104+00:00",
         "error": null
       },
       "quakes99": {
         "ok": true,
         "posts": 1,
-        "checkedAt": "2026-12-03T02:01:04.494765+00:00",
+        "checkedAt": "2026-12-03T02:03:15.832258+00:00",
         "error": null
       },
       "WatcherGuru": {
-        "ok": false,
-        "posts": 0,
-        "checkedAt": "2026-12-03T02:01:09.085909+00:00",
-        "error": {
-          "code": "HTTPError",
-          "detail": "Free provider unavailable"
-        }
+        "ok": true,
+        "posts": 12,
+        "checkedAt": "2026-12-03T02:03:19.269758+00:00",
+        "error": null
       },
       "nntaleb": {
         "ok": true,
         "posts": 8,
-        "checkedAt": "2026-12-03T02:01:13.000628+00:00",
+        "checkedAt": "2026-12-03T02:03:22.083453+00:00",
         "error": null
       },
       "tferriss": {
-        "ok": false,
-        "posts": 0,
-        "checkedAt": "2026-12-03T02:01:17.138721+00:00",
-        "error": {
-          "code": "HTTPError",
-          "detail": "Free provider unavailable"
-        }
+        "ok": true,
+        "posts": 7,
+        "checkedAt": "2026-12-03T02:03:24.750123+00:00",
+        "error": null
       },
       "JohnPolomny": {
         "ok": true,
         "posts": 2,
-        "checkedAt": "2026-12-03T02:01:19.434064+00:00",
+        "checkedAt": "2026-12-03T02:03:26.107492+00:00",
         "error": null
       },
       "SantiagoAuFund": {
-        "ok": false,
-        "posts": 0,
-        "checkedAt": "2026-12-03T02:01:23.737798+00:00",
-        "error": {
-          "code": "HTTPError",
-          "detail": "Free provider unavailable"
-        }
+        "ok": true,
+        "posts": 10,
+        "checkedAt": "2026-12-03T02:03:31.051774+00:00",
+        "error": null
       },
       "BarbarianCap": {
-        "ok": true,
-        "posts": 16,
-        "checkedAt": "2026-12-03T02:01:28.147343+00:00",
-        "error": null
-      },
-      "JoshYoung": {
         "ok": false,
         "posts": 0,
-        "checkedAt": "2026-12-03T02:01:32.483520+00:00",
+        "checkedAt": "2026-12-03T02:03:35.343370+00:00",
         "error": {
           "code": "HTTPError",
           "detail": "Free provider unavailable"
         }
       },
-      "wmiddelkoop": {
+      "JoshYoung": {
         "ok": true,
-        "posts": 9,
-        "checkedAt": "2026-12-03T02:01:34.607573+00:00",
+        "posts": 8,
+        "checkedAt": "2026-12-03T02:03:36.799738+00:00",
         "error": null
+      },
+      "wmiddelkoop": {
+        "ok": false,
+        "posts": 0,
+        "checkedAt": "2026-12-03T02:03:41.058129+00:00",
+        "error": {
+          "code": "HTTPError",
+          "detail": "Free provider unavailable"
+        }
       },
       "White_Rabbit_OG": {
         "ok": true,
         "posts": 13,
-        "checkedAt": "2026-12-03T02:01:35.957444+00:00",
+        "checkedAt": "2026-12-03T02:03:45.259135+00:00",
         "error": null
       },
       "colonelhomsi": {
         "ok": false,
         "posts": 0,
-        "checkedAt": "2026-12-03T02:01:40.376737+00:00",
+        "checkedAt": "2026-12-03T02:03:49.620119+00:00",
         "error": {
           "code": "HTTPError",
           "detail": "Free provider unavailable"
         }
       },
       "HydroGraphInc": {
-        "ok": true,
-        "posts": 19,
-        "checkedAt": "2026-12-03T02:01:42.082379+00:00",
-        "error": null
+        "ok": false,
+        "posts": 0,
+        "checkedAt": "2026-12-03T02:03:53.916025+00:00",
+        "error": {
+          "code": "HTTPError",
+          "detail": "Free provider unavailable"
+        }
       }
     },
     "errors": [
-      "KobeissiLetter",
-      "WatcherGuru",
-      "tferriss",
-      "SantiagoAuFund",
-      "JoshYoung",
-      "colonelhomsi"
+      "zerohedge",
+      "BambroughKevin",
+      "BarbarianCap",
+      "wmiddelkoop",
+      "colonelhomsi",
+      "HydroGraphInc"
     ],
     "status": "partial"
   },
   "count": 7,
   "accountsWithPosts": 7,
-  "fetchedAt": "2026-12-03T02:01:44.261795+00:00",
+  "fetchedAt": "2026-12-03T02:03:56.117358+00:00",
   "windowHours": 24,
   "curation": "top12_engagement_no_economist",
   "errors": [
-    "KobeissiLetter",
-    "WatcherGuru",
-    "tferriss",
-    "SantiagoAuFund",
-    "JoshYoung",
-    "colonelhomsi"
+    "zerohedge",
+    "BambroughKevin",
+    "BarbarianCap",
+    "wmiddelkoop",
+    "colonelhomsi",
+    "HydroGraphInc"
   ],
   "posts": [
+    {
+      "id": "2128139385040220164",
+      "text": "Warren Buffett's children will inherit less than 1% of his $150,000,000,000 fortune.\n\nOver 99% will be donated to charity.",
+      "author": "WatcherGuru",
+      "handle": "WatcherGuru",
+      "createdAt": "2026-12-02T14:49:02+00:00",
+      "createdAtMs": 1796222942000,
+      "likes": 46242,
+      "retweets": 2428,
+      "url": "https://x.com/WatcherGuru/status/2128139385040220164",
+      "avatar": null,
+      "slot": "engagement",
+      "slot_order": 1,
+      "engagementScore": 48670,
+      "views": 6281314,
+      "media_url": "https://pbs.twimg.com/media/HYirfe7WoAA5fQL.jpg?name=orig",
+      "media_alt": "Attached post media"
+    },
+    {
+      "id": "2128158183067877743",
+      "text": "BREAKING: Nvidia, $NVDA, CEO Jensen Huang unexpectedly takes the stage for a surprise appearance at the company's GTC event in Washington, DC.\n\n\"I was gone for a couple of weeks, sorry about that,\" Huang says.",
+      "author": "KobeissiLetter",
+      "handle": "KobeissiLetter",
+      "createdAt": "2026-12-02T16:03:44+00:00",
+      "createdAtMs": 1796227424000,
+      "likes": 5213,
+      "retweets": 180,
+      "url": "https://x.com/KobeissiLetter/status/2128158183067877743",
+      "avatar": null,
+      "slot": "engagement",
+      "slot_order": 2,
+      "engagementScore": 5393,
+      "views": 395870,
+      "media_url": "https://pbs.twimg.com/media/HYi89zsW8AABHjR.png",
+      "media_alt": "Attached post media"
+    },
     {
       "id": "2128150002891718825",
       "text": "Compounding. Only compounding.",
@@ -154,68 +190,32 @@
       "handle": "nntaleb",
       "createdAt": "2026-12-02T15:31:14+00:00",
       "createdAtMs": 1796225474000,
-      "likes": 1494,
+      "likes": 1496,
       "retweets": 114,
       "url": "https://x.com/nntaleb/status/2128150002891718825",
       "avatar": null,
       "slot": "engagement",
-      "slot_order": 1,
-      "engagementScore": 1608,
-      "views": 85219,
+      "slot_order": 3,
+      "engagementScore": 1610,
+      "views": 85305,
       "media_url": "https://pbs.twimg.com/media/HYizeVhXYAAQ59a?format=jpg&name=small",
       "media_alt": "Attached post media"
     },
     {
-      "id": "2128087939057848366",
-      "text": "Never forget, she was convicted …\n\nIn her club that doesn’t seem to be a problem 😇💰",
-      "author": "wmiddelkoop",
-      "handle": "wmiddelkoop",
-      "createdAt": "2026-12-02T11:24:37+00:00",
-      "createdAtMs": 1796210677000,
-      "likes": 547,
-      "retweets": 123,
-      "url": "https://x.com/wmiddelkoop/status/2128087939057848366",
-      "avatar": null,
-      "slot": "engagement",
-      "slot_order": 2,
-      "engagementScore": 670,
-      "views": 13714,
-      "media_url": "https://pbs.twimg.com/media/HYgX-obWIAAeA2_?format=jpg&name=small",
-      "media_alt": "Attached post media"
-    },
-    {
-      "id": "2128279317654466805",
-      "text": "Appeals Court Allows Firing-Squad Execution of Fort Hood Shooter: WSJ",
-      "author": "zerohedge",
-      "handle": "zerohedge",
-      "createdAt": "2026-12-03T00:05:05+00:00",
-      "createdAtMs": 1796256305000,
-      "likes": 593,
-      "retweets": 30,
-      "url": "https://x.com/zerohedge/status/2128279317654466805",
-      "avatar": null,
-      "slot": "engagement",
-      "slot_order": 3,
-      "engagementScore": 623,
-      "views": 50804
-    },
-    {
-      "id": "2128104357342449915",
-      "text": "It’s amazing how quickly the sentiment for a sector can change.  The macro environment for nuclear power and uranium is simply excellent.   \n\nI think it’s never been better. And the supply demand balancing looking years out necessitates much higher uranium prices.",
-      "author": "BambroughKevin",
-      "handle": "BambroughKevin",
-      "createdAt": "2026-12-02T12:29:51+00:00",
-      "createdAtMs": 1796214591000,
-      "likes": 184,
-      "retweets": 21,
-      "url": "https://x.com/BambroughKevin/status/2128104357342449915",
+      "id": "2128125453009613308",
+      "text": "LOL...what a world\nhttps://www.yahoo.com/news/us/articles/nvidia-executive-kimberly-powell-leave-041728253.html?soc_src=social-sh&soc_trk=tw&tsrc=twtr",
+      "author": "SantiagoAuFund",
+      "handle": "SantiagoAuFund",
+      "createdAt": "2026-12-02T13:53:41+00:00",
+      "createdAtMs": 1796219621000,
+      "likes": 205,
+      "retweets": 8,
+      "url": "https://x.com/SantiagoAuFund/status/2128125453009613308",
       "avatar": null,
       "slot": "engagement",
       "slot_order": 4,
-      "engagementScore": 205,
-      "views": 13797,
-      "media_url": "https://pbs.twimg.com/media/HYhwBj5WoAA332a?format=jpg&name=small",
-      "media_alt": "Attached post media"
+      "engagementScore": 213,
+      "views": 72893
     },
     {
       "id": "2128144582164558106",
@@ -231,7 +231,7 @@
       "slot": "engagement",
       "slot_order": 5,
       "engagementScore": 148,
-      "views": 14814
+      "views": 14817
     },
     {
       "id": "2128237448614605233",
@@ -247,25 +247,25 @@
       "slot": "engagement",
       "slot_order": 6,
       "engagementScore": 61,
-      "views": 3257,
+      "views": 3272,
       "media_url": "https://pbs.twimg.com/media/HYkEeEWaAAAvuIc.jpg?name=orig",
       "media_alt": "Attached post media"
     },
     {
-      "id": "2128102874643087607",
-      "text": "Your Buffett take is neither particularly insightful nor unique",
-      "author": "BarbarianCap",
-      "handle": "BarbarianCap",
-      "createdAt": "2026-12-02T12:23:58+00:00",
-      "createdAtMs": 1796214238000,
-      "likes": 35,
-      "retweets": 0,
-      "url": "https://x.com/BarbarianCap/status/2128102874643087607",
+      "id": "2128300205531402472",
+      "text": "Oil bear as oil heads back towards $100",
+      "author": "JoshYoung",
+      "handle": "JoshYoung",
+      "createdAt": "2026-12-03T01:28:05+00:00",
+      "createdAtMs": 1796261285000,
+      "likes": 47,
+      "retweets": 2,
+      "url": "https://x.com/JoshYoung/status/2128300205531402472",
       "avatar": null,
       "slot": "engagement",
       "slot_order": 7,
-      "engagementScore": 35,
-      "views": 5402
+      "engagementScore": 49,
+      "views": 2251
     }
   ]
 }
