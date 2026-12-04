@@ -2,70 +2,67 @@
   "ok": true,
   "status": "partial",
   "diagnostics": {
-    "attemptedAt": "2026-12-03T23:00:42.021183+00:00",
+    "attemptedAt": "2026-12-04T00:50:34.318738+00:00",
     "provider": "FxTwitter public (free)",
     "identity": null,
     "accountsRequested": 16,
-    "accountsSucceeded": 11,
+    "accountsSucceeded": 12,
     "sources": {
       "zerohedge": {
         "ok": true,
-        "posts": 13,
-        "checkedAt": "2026-12-03T23:00:45.629006+00:00",
+        "posts": 12,
+        "checkedAt": "2026-12-04T00:50:38.061418+00:00",
         "error": null
       },
       "KobeissiLetter": {
         "ok": true,
         "posts": 16,
-        "checkedAt": "2026-12-03T23:00:47.721743+00:00",
+        "checkedAt": "2026-12-04T00:50:42.073328+00:00",
         "error": null
       },
       "BambroughKevin": {
         "ok": true,
         "posts": 13,
-        "checkedAt": "2026-12-03T23:00:49.197141+00:00",
+        "checkedAt": "2026-12-04T00:50:46.026076+00:00",
         "error": null
       },
       "hkuppy": {
         "ok": true,
         "posts": 9,
-        "checkedAt": "2026-12-03T23:00:51.918118+00:00",
+        "checkedAt": "2026-12-04T00:50:49.183167+00:00",
         "error": null
       },
       "quakes99": {
-        "ok": true,
-        "posts": 1,
-        "checkedAt": "2026-12-03T23:00:53.434398+00:00",
-        "error": null
-      },
-      "WatcherGuru": {
         "ok": false,
         "posts": 0,
-        "checkedAt": "2026-12-03T23:00:57.572007+00:00",
+        "checkedAt": "2026-12-04T00:50:53.237032+00:00",
         "error": {
           "code": "HTTPError",
           "detail": "Free provider unavailable"
         }
+      },
+      "WatcherGuru": {
+        "ok": true,
+        "posts": 14,
+        "checkedAt": "2026-12-04T00:50:54.802852+00:00",
+        "error": null
       },
       "nntaleb": {
         "ok": true,
         "posts": 10,
-        "checkedAt": "2026-12-03T23:00:59.604852+00:00",
+        "checkedAt": "2026-12-04T00:50:58.864522+00:00",
         "error": null
       },
       "tferriss": {
-        "ok": false,
-        "posts": 0,
-        "checkedAt": "2026-12-03T23:01:04.310366+00:00",
-        "error": {
-          "code": "HTTPError",
-          "detail": "Free provider unavailable"
-        }
+        "ok": true,
+        "posts": 8,
+        "checkedAt": "2026-12-04T00:51:00.202779+00:00",
+        "error": null
       },
       "JohnPolomny": {
         "ok": false,
         "posts": 0,
-        "checkedAt": "2026-12-03T23:01:08.930512+00:00",
+        "checkedAt": "2026-12-04T00:51:05.422144+00:00",
         "error": {
           "code": "HTTPError",
           "detail": "Free provider unavailable"
@@ -74,34 +71,31 @@
       "SantiagoAuFund": {
         "ok": true,
         "posts": 11,
-        "checkedAt": "2026-12-03T23:01:10.602578+00:00",
+        "checkedAt": "2026-12-04T00:51:07.273248+00:00",
         "error": null
       },
       "BarbarianCap": {
         "ok": true,
-        "posts": 13,
-        "checkedAt": "2026-12-03T23:01:12.266040+00:00",
+        "posts": 12,
+        "checkedAt": "2026-12-04T00:51:09.966854+00:00",
         "error": null
       },
       "JoshYoung": {
         "ok": true,
         "posts": 7,
-        "checkedAt": "2026-12-03T23:01:13.546492+00:00",
+        "checkedAt": "2026-12-04T00:51:11.470907+00:00",
         "error": null
       },
       "wmiddelkoop": {
-        "ok": false,
-        "posts": 0,
-        "checkedAt": "2026-12-03T23:01:18.215581+00:00",
-        "error": {
-          "code": "HTTPError",
-          "detail": "Free provider unavailable"
-        }
+        "ok": true,
+        "posts": 7,
+        "checkedAt": "2026-12-04T00:51:15.510881+00:00",
+        "error": null
       },
       "White_Rabbit_OG": {
         "ok": false,
         "posts": 0,
-        "checkedAt": "2026-12-03T23:01:22.824917+00:00",
+        "checkedAt": "2026-12-04T00:51:19.671642+00:00",
         "error": {
           "code": "HTTPError",
           "detail": "Free provider unavailable"
@@ -110,38 +104,57 @@
       "colonelhomsi": {
         "ok": true,
         "posts": 10,
-        "checkedAt": "2026-12-03T23:01:26.427940+00:00",
+        "checkedAt": "2026-12-04T00:51:21.638483+00:00",
         "error": null
       },
       "HydroGraphInc": {
-        "ok": true,
-        "posts": 19,
-        "checkedAt": "2026-12-03T23:01:28.267166+00:00",
-        "error": null
+        "ok": false,
+        "posts": 0,
+        "checkedAt": "2026-12-04T00:51:25.698213+00:00",
+        "error": {
+          "code": "HTTPError",
+          "detail": "Free provider unavailable"
+        }
       }
     },
     "errors": [
-      "WatcherGuru",
-      "tferriss",
+      "quakes99",
       "JohnPolomny",
-      "wmiddelkoop",
-      "White_Rabbit_OG"
+      "White_Rabbit_OG",
+      "HydroGraphInc"
     ],
     "status": "partial"
   },
-  "count": 10,
-  "accountsWithPosts": 10,
-  "fetchedAt": "2026-12-03T23:01:30.487403+00:00",
+  "count": 12,
+  "accountsWithPosts": 12,
+  "fetchedAt": "2026-12-04T00:51:29.259738+00:00",
   "windowHours": 24,
   "curation": "top12_engagement_no_economist",
   "errors": [
-    "WatcherGuru",
-    "tferriss",
+    "quakes99",
     "JohnPolomny",
-    "wmiddelkoop",
-    "White_Rabbit_OG"
+    "White_Rabbit_OG",
+    "HydroGraphInc"
   ],
   "posts": [
+    {
+      "id": "2128563396479971470",
+      "text": "JUST IN: Bitcoin cryptographer and early contributor Adam Back says he is buying more $BTC.",
+      "author": "WatcherGuru",
+      "handle": "WatcherGuru",
+      "createdAt": "2026-12-03T18:53:55+00:00",
+      "createdAtMs": 1796324035000,
+      "likes": 8988,
+      "retweets": 610,
+      "url": "https://x.com/WatcherGuru/status/2128563396479971470",
+      "avatar": null,
+      "slot": "engagement",
+      "slot_order": 1,
+      "engagementScore": 9598,
+      "views": 333691,
+      "media_url": "https://pbs.twimg.com/media/HYotIMiWQAAjs3S.jpg?name=orig",
+      "media_alt": "Attached post media"
+    },
     {
       "id": "2128527171966693655",
       "text": "BREAKING: President Trump releases a statement on the ongoing testimony of Nvidia CEO Jensen Huang:\n\nTrump says Jensen Huang \"must be allowed\" to lead Nvidia \"if nothing important is found\" in the investigation of the situation.\n\nTrump also says we \"almost had a complete market collapse\" when Jensen resigned.",
@@ -149,16 +162,32 @@
       "handle": "KobeissiLetter",
       "createdAt": "2026-12-03T16:29:58+00:00",
       "createdAtMs": 1796315398000,
-      "likes": 4888,
-      "retweets": 461,
+      "likes": 5151,
+      "retweets": 497,
       "url": "https://x.com/KobeissiLetter/status/2128527171966693655",
       "avatar": null,
       "slot": "engagement",
-      "slot_order": 1,
-      "engagementScore": 5349,
-      "views": 527975,
+      "slot_order": 2,
+      "engagementScore": 5648,
+      "views": 567325,
       "media_url": "https://pbs.twimg.com/media/HYoLbooWMAAgANr.png?name=orig",
       "media_alt": "Attached post media"
+    },
+    {
+      "id": "2128620405359345908",
+      "text": "Death Of Woke Art: Oscars To Exit Broadcast TV For YouTube, Take 44% Pay Cut After Audience Collapse https://www.zerohedge.com/markets/death-woke-art-oscars-exit-broadcast-tv-youtube-take-44-pay-cut-after-audience-collapse?utm_source=x&utm_medium=social&utm_campaign=zerohedge&utm_content=auto-1134832",
+      "author": "zerohedge",
+      "handle": "zerohedge",
+      "createdAt": "2026-12-03T22:40:27+00:00",
+      "createdAtMs": 1796337627000,
+      "likes": 2016,
+      "retweets": 288,
+      "url": "https://x.com/zerohedge/status/2128620405359345908",
+      "avatar": null,
+      "slot": "engagement",
+      "slot_order": 3,
+      "engagementScore": 2304,
+      "views": 97030
     },
     {
       "id": "2128463516013035536",
@@ -167,47 +196,47 @@
       "handle": "nntaleb",
       "createdAt": "2026-12-03T12:17:01+00:00",
       "createdAtMs": 1796300221000,
-      "likes": 1225,
-      "retweets": 173,
+      "likes": 1280,
+      "retweets": 177,
       "url": "https://x.com/nntaleb/status/2128463516013035536",
       "avatar": null,
       "slot": "engagement",
-      "slot_order": 2,
-      "engagementScore": 1398,
-      "views": 56633
-    },
-    {
-      "id": "2128598775425855778",
-      "text": "*TESLA SHAREHOLDERS APPROVE MUSK PAY PACKAGE IN ADVISORY VOTE",
-      "author": "zerohedge",
-      "handle": "zerohedge",
-      "createdAt": "2026-12-03T21:14:30+00:00",
-      "createdAtMs": 1796332470000,
-      "likes": 816,
-      "retweets": 32,
-      "url": "https://x.com/zerohedge/status/2128598775425855778",
-      "avatar": null,
-      "slot": "engagement",
-      "slot_order": 3,
-      "engagementScore": 848,
-      "views": 76023
-    },
-    {
-      "id": "2128266321121116168",
-      "text": "That otta fix it",
-      "author": "SantiagoAuFund",
-      "handle": "SantiagoAuFund",
-      "createdAt": "2026-12-02T23:13:26+00:00",
-      "createdAtMs": 1796253206000,
-      "likes": 308,
-      "retweets": 17,
-      "url": "https://x.com/SantiagoAuFund/status/2128266321121116168",
-      "avatar": null,
-      "slot": "engagement",
       "slot_order": 4,
-      "engagementScore": 325,
-      "views": 15225,
-      "media_url": "https://pbs.twimg.com/media/HYkg_-KXYAAInDd.jpg",
+      "engagementScore": 1457,
+      "views": 58620
+    },
+    {
+      "id": "2128519746547290367",
+      "text": "Do not work more to fix overwhelm — prioritize. If you don’t prioritize, everything seems urgent and important. If you define the single most important task for each day, almost nothing seems urgent or important.",
+      "author": "tferriss",
+      "handle": "tferriss",
+      "createdAt": "2026-12-03T16:00:28+00:00",
+      "createdAtMs": 1796313628000,
+      "likes": 1027,
+      "retweets": 54,
+      "url": "https://x.com/tferriss/status/2128519746547290367",
+      "avatar": null,
+      "slot": "engagement",
+      "slot_order": 5,
+      "engagementScore": 1081,
+      "views": 47131
+    },
+    {
+      "id": "2128456788609572890",
+      "text": "Gold has always returned to the line of expanding money supply .. just wait for it",
+      "author": "wmiddelkoop",
+      "handle": "wmiddelkoop",
+      "createdAt": "2026-12-03T11:50:17+00:00",
+      "createdAtMs": 1796298617000,
+      "likes": 923,
+      "retweets": 125,
+      "url": "https://x.com/wmiddelkoop/status/2128456788609572890",
+      "avatar": null,
+      "slot": "engagement",
+      "slot_order": 6,
+      "engagementScore": 1048,
+      "views": 33281,
+      "media_url": "https://pbs.twimg.com/media/HYk3EesbkAAgjpS?format=jpg&name=small",
       "media_alt": "Attached post media"
     },
     {
@@ -217,14 +246,14 @@
       "handle": "JoshYoung",
       "createdAt": "2026-12-03T01:28:05+00:00",
       "createdAtMs": 1796261285000,
-      "likes": 286,
+      "likes": 287,
       "retweets": 16,
       "url": "https://x.com/JoshYoung/status/2128300205531402472",
       "avatar": null,
       "slot": "engagement",
-      "slot_order": 5,
-      "engagementScore": 302,
-      "views": 14695,
+      "slot_order": 7,
+      "engagementScore": 303,
+      "views": 14910,
       "media_url": "https://pbs.twimg.com/media/HYljyGVbwAIAg3D.jpg",
       "media_alt": "Attached post media"
     },
@@ -235,14 +264,14 @@
       "handle": "hkuppy",
       "createdAt": "2026-12-03T18:44:56+00:00",
       "createdAtMs": 1796323496000,
-      "likes": 145,
-      "retweets": 5,
+      "likes": 154,
+      "retweets": 7,
       "url": "https://x.com/hkuppy/status/2128561138891927935",
       "avatar": null,
       "slot": "engagement",
-      "slot_order": 6,
-      "engagementScore": 150,
-      "views": 11891
+      "slot_order": 8,
+      "engagementScore": 161,
+      "views": 12890
     },
     {
       "id": "2128515502435918260",
@@ -251,68 +280,64 @@
       "handle": "BambroughKevin",
       "createdAt": "2026-12-03T15:43:36+00:00",
       "createdAtMs": 1796312616000,
-      "likes": 125,
+      "likes": 136,
       "retweets": 15,
       "url": "https://x.com/BambroughKevin/status/2128515502435918260",
       "avatar": null,
       "slot": "engagement",
-      "slot_order": 7,
-      "engagementScore": 140,
-      "views": 4344
-    },
-    {
-      "id": "2128529818224324961",
-      "text": "The third batch of Rassvet satellites has been launched into orbit!\n\nThis morning, a medium-class Soyuz-2.1b launch vehicle lifted off from the Plesetsk Cosmodrome, placing the third batch of Rassvet satellites developed by Bureau 1440 into orbit.",
-      "author": "colonelhomsi",
-      "handle": "colonelhomsi",
-      "createdAt": "2026-12-03T16:40:29+00:00",
-      "createdAtMs": 1796316029000,
-      "likes": 69,
-      "retweets": 13,
-      "url": "https://x.com/colonelhomsi/status/2128529818224324961",
-      "avatar": null,
-      "slot": "engagement",
-      "slot_order": 8,
-      "engagementScore": 82,
-      "views": 1559,
-      "media_url": "https://pbs.twimg.com/media/HYoOjpuWwAApb3h.jpg?name=orig",
-      "media_alt": "Attached post media"
-    },
-    {
-      "id": "2128600593732338068",
-      "text": "🪀Yo-yoing US markets struggled today🇺🇸🔃😟but the bias for #Uranium #mining #stocks was to the upside📈⚛️⛏️😃 as unbelievably bullish & accelerating #Nuclear momentum has hit the highest level I've ever seen in my 16 years as a U sector investor!🔥⏫⚛️🌟🪐😲Lost for words!💬🤠🐂",
-      "author": "quakes99",
-      "handle": "quakes99",
-      "createdAt": "2026-12-03T21:21:43+00:00",
-      "createdAtMs": 1796332903000,
-      "likes": 41,
-      "retweets": 6,
-      "url": "https://x.com/quakes99/status/2128600593732338068",
-      "avatar": null,
-      "slot": "engagement",
       "slot_order": 9,
-      "engagementScore": 47,
-      "views": 2122,
-      "media_url": "https://pbs.twimg.com/media/HYpOudoaEAACCwF.jpg?name=orig",
-      "media_alt": "Attached post media"
+      "engagementScore": 151,
+      "views": 4722
     },
     {
-      "id": "2128291715115286768",
-      "text": "Gravity won",
-      "author": "BarbarianCap",
-      "handle": "BarbarianCap",
-      "createdAt": "2026-12-03T00:54:21+00:00",
-      "createdAtMs": 1796259261000,
-      "likes": 6,
-      "retweets": 0,
-      "url": "https://x.com/BarbarianCap/status/2128291715115286768",
+      "id": "2128458739078594623",
+      "text": "Give the people just enough understanding to hang them self with…and they will",
+      "author": "SantiagoAuFund",
+      "handle": "SantiagoAuFund",
+      "createdAt": "2026-12-03T11:58:02+00:00",
+      "createdAtMs": 1796299082000,
+      "likes": 119,
+      "retweets": 7,
+      "url": "https://x.com/SantiagoAuFund/status/2128458739078594623",
       "avatar": null,
       "slot": "engagement",
       "slot_order": 10,
-      "engagementScore": 6,
-      "views": 1404,
-      "media_url": "https://pbs.twimg.com/media/HYk15EhWQAANE_0.png?name=orig",
+      "engagementScore": 126,
+      "views": 11891,
+      "media_url": "https://pbs.twimg.com/media/HYjftOFXAAErgKq?format=jpg&name=small",
       "media_alt": "Attached post media"
+    },
+    {
+      "id": "2128606755298931104",
+      "text": "Russian folk tradition! ❤️\nA lively solo dance, accompanied by the cheerful sounds of the accordion and a traditional song featuring short, dynamic Russian folk melodies!",
+      "author": "colonelhomsi",
+      "handle": "colonelhomsi",
+      "createdAt": "2026-12-03T21:46:12+00:00",
+      "createdAtMs": 1796334372000,
+      "likes": 80,
+      "retweets": 15,
+      "url": "https://x.com/colonelhomsi/status/2128606755298931104",
+      "avatar": null,
+      "slot": "engagement",
+      "slot_order": 11,
+      "engagementScore": 95,
+      "views": 1496
+    },
+    {
+      "id": "2128296048636399790",
+      "text": "Exxon and Chevron hold back on capital spending despite Iran war windfall $XOM $CVX https://www.ft.com/content/73bd2124-1ac6-4db8-9c84-5ae95a10d6de?syn-25a6b1a6=1",
+      "author": "BarbarianCap",
+      "handle": "BarbarianCap",
+      "createdAt": "2026-12-03T01:11:34+00:00",
+      "createdAtMs": 1796260294000,
+      "likes": 4,
+      "retweets": 0,
+      "url": "https://x.com/BarbarianCap/status/2128296048636399790",
+      "avatar": null,
+      "slot": "engagement",
+      "slot_order": 12,
+      "engagementScore": 4,
+      "views": 1197
     }
   ]
 }
