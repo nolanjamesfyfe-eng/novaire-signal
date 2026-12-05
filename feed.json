@@ -2,109 +2,118 @@
   "ok": true,
   "status": "partial",
   "diagnostics": {
-    "attemptedAt": "2026-12-04T23:00:36.419696+00:00",
+    "attemptedAt": "2026-12-05T00:50:29.687134+00:00",
     "provider": "FxTwitter public (free)",
     "identity": null,
     "accountsRequested": 16,
-    "accountsSucceeded": 14,
+    "accountsSucceeded": 11,
     "sources": {
       "zerohedge": {
-        "ok": true,
-        "posts": 17,
-        "checkedAt": "2026-12-04T23:00:39.795934+00:00",
-        "error": null
-      },
-      "KobeissiLetter": {
-        "ok": true,
-        "posts": 18,
-        "checkedAt": "2026-12-04T23:00:41.008760+00:00",
-        "error": null
-      },
-      "BambroughKevin": {
-        "ok": true,
-        "posts": 16,
-        "checkedAt": "2026-12-04T23:00:43.082700+00:00",
-        "error": null
-      },
-      "hkuppy": {
-        "ok": true,
-        "posts": 8,
-        "checkedAt": "2026-12-04T23:00:44.444039+00:00",
-        "error": null
-      },
-      "quakes99": {
-        "ok": true,
-        "posts": 2,
-        "checkedAt": "2026-12-04T23:00:47.044772+00:00",
-        "error": null
-      },
-      "WatcherGuru": {
-        "ok": true,
-        "posts": 14,
-        "checkedAt": "2026-12-04T23:00:48.192625+00:00",
-        "error": null
-      },
-      "nntaleb": {
-        "ok": true,
-        "posts": 10,
-        "checkedAt": "2026-12-04T23:00:51.487449+00:00",
-        "error": null
-      },
-      "tferriss": {
-        "ok": true,
-        "posts": 7,
-        "checkedAt": "2026-12-04T23:00:53.492752+00:00",
-        "error": null
-      },
-      "JohnPolomny": {
-        "ok": true,
-        "posts": 1,
-        "checkedAt": "2026-12-04T23:00:54.812216+00:00",
-        "error": null
-      },
-      "SantiagoAuFund": {
-        "ok": true,
-        "posts": 5,
-        "checkedAt": "2026-12-04T23:00:56.465496+00:00",
-        "error": null
-      },
-      "BarbarianCap": {
         "ok": false,
         "posts": 0,
-        "checkedAt": "2026-12-04T23:01:00.629168+00:00",
+        "checkedAt": "2026-12-05T00:50:33.420752+00:00",
         "error": {
           "code": "HTTPError",
           "detail": "Free provider unavailable"
         }
       },
-      "JoshYoung": {
+      "KobeissiLetter": {
         "ok": true,
-        "posts": 8,
-        "checkedAt": "2026-12-04T23:01:02.186011+00:00",
+        "posts": 19,
+        "checkedAt": "2026-12-05T00:50:37.355816+00:00",
         "error": null
       },
-      "wmiddelkoop": {
+      "BambroughKevin": {
+        "ok": true,
+        "posts": 16,
+        "checkedAt": "2026-12-05T00:50:40.960465+00:00",
+        "error": null
+      },
+      "hkuppy": {
         "ok": true,
         "posts": 10,
-        "checkedAt": "2026-12-04T23:01:04.027341+00:00",
+        "checkedAt": "2026-12-05T00:50:42.497609+00:00",
         "error": null
+      },
+      "quakes99": {
+        "ok": true,
+        "posts": 2,
+        "checkedAt": "2026-12-05T00:50:45.861950+00:00",
+        "error": null
+      },
+      "WatcherGuru": {
+        "ok": true,
+        "posts": 15,
+        "checkedAt": "2026-12-05T00:50:48.604530+00:00",
+        "error": null
+      },
+      "nntaleb": {
+        "ok": true,
+        "posts": 10,
+        "checkedAt": "2026-12-05T00:50:53.210544+00:00",
+        "error": null
+      },
+      "tferriss": {
+        "ok": true,
+        "posts": 7,
+        "checkedAt": "2026-12-05T00:50:56.078673+00:00",
+        "error": null
+      },
+      "JohnPolomny": {
+        "ok": false,
+        "posts": 0,
+        "checkedAt": "2026-12-05T00:51:00.142607+00:00",
+        "error": {
+          "code": "HTTPError",
+          "detail": "Free provider unavailable"
+        }
+      },
+      "SantiagoAuFund": {
+        "ok": true,
+        "posts": 5,
+        "checkedAt": "2026-12-05T00:51:03.328632+00:00",
+        "error": null
+      },
+      "BarbarianCap": {
+        "ok": true,
+        "posts": 17,
+        "checkedAt": "2026-12-05T00:51:04.950916+00:00",
+        "error": null
+      },
+      "JoshYoung": {
+        "ok": false,
+        "posts": 0,
+        "checkedAt": "2026-12-05T00:51:09.060573+00:00",
+        "error": {
+          "code": "HTTPError",
+          "detail": "Free provider unavailable"
+        }
+      },
+      "wmiddelkoop": {
+        "ok": false,
+        "posts": 0,
+        "checkedAt": "2026-12-05T00:51:13.237886+00:00",
+        "error": {
+          "code": "HTTPError",
+          "detail": "Free provider unavailable"
+        }
       },
       "White_Rabbit_OG": {
         "ok": true,
         "posts": 13,
-        "checkedAt": "2026-12-04T23:01:06.007381+00:00",
+        "checkedAt": "2026-12-05T00:51:15.143260+00:00",
         "error": null
       },
       "colonelhomsi": {
         "ok": true,
         "posts": 3,
-        "checkedAt": "2026-12-04T23:01:07.273579+00:00",
+        "checkedAt": "2026-12-05T00:51:16.191454+00:00",
         "error": null
       },
       "HydroGraphInc": {
         "ok": false,
         "posts": 0,
-        "checkedAt": "2026-12-04T23:01:11.571580+00:00",
+        "checkedAt": "2026-12-05T00:51:20.302233+00:00",
         "error": {
           "code": "HTTPError",
           "detail": "Free provider unavailable"
@@ -112,102 +121,62 @@
       }
     },
     "errors": [
-      "BarbarianCap",
+      "zerohedge",
+      "JohnPolomny",
+      "JoshYoung",
+      "wmiddelkoop",
       "HydroGraphInc"
     ],
     "status": "partial"
   },
-  "count": 11,
-  "accountsWithPosts": 11,
-  "fetchedAt": "2026-12-04T23:01:14.485587+00:00",
+  "count": 9,
+  "accountsWithPosts": 9,
+  "fetchedAt": "2026-12-05T00:51:22.310641+00:00",
   "windowHours": 24,
   "curation": "top12_engagement_no_economist",
   "errors": [
-    "BarbarianCap",
+    "zerohedge",
+    "JohnPolomny",
+    "JoshYoung",
+    "wmiddelkoop",
     "HydroGraphInc"
   ],
   "posts": [
     {
-      "id": "2128912497222533466",
-      "text": "BREAKING: Bitcoin crashes below $50,000 for the first time since 2024.",
+      "id": "2128990513831494106",
+      "text": "JUST IN: Bitcoin crashes under $42,000 as $1.9 billion is liquidated from the crypto market in the past 30 minutes.",
       "author": "WatcherGuru",
       "handle": "WatcherGuru",
-      "createdAt": "2026-12-04T18:01:07+00:00",
-      "createdAtMs": 1796407267000,
-      "likes": 9356,
-      "retweets": 988,
-      "url": "https://x.com/WatcherGuru/status/2128912497222533466",
+      "createdAt": "2026-12-04T23:11:07+00:00",
+      "createdAtMs": 1796425867000,
+      "likes": 8279,
+      "retweets": 1015,
+      "url": "https://x.com/WatcherGuru/status/2128990513831494106",
       "avatar": null,
       "slot": "engagement",
       "slot_order": 1,
-      "engagementScore": 10344,
-      "views": 610422,
-      "media_url": "https://pbs.twimg.com/media/HYtqogMW0AA7Tri.jpg?name=orig",
+      "engagementScore": 9294,
+      "views": 681317,
+      "media_url": "https://pbs.twimg.com/media/HYuxlrwXkAAMn_r.jpg?name=orig",
       "media_alt": "Attached post media"
     },
     {
-      "id": "2128941408497332415",
-      "text": "Sentiment update:\n\nThe newest narrative is now that Nvidia, $NVDA, is the next Enron and the entire AI Revolution is built on an accounting illusion.\n\nJust 24 hours ago, the narrative was that the world was ending due to AI's ability to \"break encryption.\"\n\nDays ago, the narrative was that Congress would \"ban AI\" after the US Midterm Elections.\n\nWeeks ago, the narrative was that AI demand was effectively insatiable and Nvidia could do no wrong.\n\nThe amount of noise in this market is truly incredible.\n\nAs we have seen time and time again, sentiment tends to swing much further than fundamentals in both directions.\n\nThis is your sign to ignore the noise.",
+      "id": "2128990749308162437",
+      "text": "BREAKING: Bitcoin crashes below $42,000, now down nearly -20% on the day.\n\n$2 billion worth of levered positions have been liquidated over the last 60 minutes.",
       "author": "KobeissiLetter",
       "handle": "KobeissiLetter",
-      "createdAt": "2026-12-04T19:56:00+00:00",
-      "createdAtMs": 1796414160000,
-      "likes": 4603,
-      "retweets": 334,
-      "url": "https://x.com/KobeissiLetter/status/2128941408497332415",
+      "createdAt": "2026-12-04T23:12:04+00:00",
+      "createdAtMs": 1796425924000,
+      "likes": 6578,
+      "retweets": 764,
+      "url": "https://x.com/KobeissiLetter/status/2128990749308162437",
       "avatar": null,
       "slot": "engagement",
       "slot_order": 2,
-      "engagementScore": 4937,
-      "views": 364016
-    },
-    {
-      "id": "2128969165004550327",
-      "text": "*NVIDIA BOARD PROBES CEO HUANG OVER CONFLICT OF INTEREST",
-      "author": "zerohedge",
-      "handle": "zerohedge",
-      "createdAt": "2026-12-04T21:46:17+00:00",
-      "createdAtMs": 1796420777000,
-      "likes": 569,
-      "retweets": 50,
-      "url": "https://x.com/zerohedge/status/2128969165004550327",
-      "avatar": null,
-      "slot": "engagement",
-      "slot_order": 3,
-      "engagementScore": 619,
-      "views": 119109
-    },
-    {
-      "id": "2128741921892048958",
-      "text": "It’s Starting\n\nU$ local/state/federal budget deficits will cause havoc in the not too distant future \n\n#fortherecord",
-      "author": "wmiddelkoop",
-      "handle": "wmiddelkoop",
-      "createdAt": "2026-12-04T06:43:18+00:00",
-      "createdAtMs": 1796366598000,
-      "likes": 208,
-      "retweets": 33,
-      "url": "https://x.com/wmiddelkoop/status/2128741921892048958",
-      "avatar": null,
-      "slot": "engagement",
-      "slot_order": 4,
-      "engagementScore": 241,
-      "views": 22810
-    },
-    {
-      "id": "2128632207082422703",
-      "text": "For all those who have been thinking the Dems will come back into power and go easy on trade deals with China and defund national security programs I’d point you to Democratic representatives comments today and over the last few weeks.",
-      "author": "SantiagoAuFund",
-      "handle": "SantiagoAuFund",
-      "createdAt": "2026-12-03T23:27:20+00:00",
-      "createdAtMs": 1796340440000,
-      "likes": 202,
-      "retweets": 11,
-      "url": "https://x.com/SantiagoAuFund/status/2128632207082422703",
-      "avatar": null,
-      "slot": "engagement",
-      "slot_order": 5,
-      "engagementScore": 213,
-      "views": 15014
+      "engagementScore": 7342,
+      "views": 497277,
+      "media_url": "https://pbs.twimg.com/media/HYuxzXEXcAAfjb8.jpg?name=orig",
+      "media_alt": "Attached post media"
     },
     {
       "id": "2128837937617908058",
@@ -216,65 +185,47 @@
       "handle": "BambroughKevin",
       "createdAt": "2026-12-04T13:04:50+00:00",
       "createdAtMs": 1796389490000,
-      "likes": 165,
-      "retweets": 15,
+      "likes": 177,
+      "retweets": 16,
       "url": "https://x.com/BambroughKevin/status/2128837937617908058",
       "avatar": null,
       "slot": "engagement",
-      "slot_order": 6,
-      "engagementScore": 180,
-      "views": 10753
+      "slot_order": 3,
+      "engagementScore": 193,
+      "views": 11364
     },
     {
-      "id": "2128877268839882969",
-      "text": "NEW podcast episode is up! \n\n\"Jason Fried (@jasonfried) — The Case Against Planning, Gliding and Not Grinding, 21 Days Without Complaining, and How to Escape the Connoisseur Trap\"\n\nPlease enjoy! 🙌",
+      "id": "2128962778740179180",
+      "text": "“Any sufficiently advanced technology is indistinguishable from magic.”\n— ​Arthur C. Clarke",
       "author": "tferriss",
       "handle": "tferriss",
-      "createdAt": "2026-12-04T15:41:08+00:00",
-      "createdAtMs": 1796398868000,
+      "createdAt": "2026-12-04T21:20:55+00:00",
+      "createdAtMs": 1796419255000,
+      "likes": 64,
+      "retweets": 5,
+      "url": "https://x.com/tferriss/status/2128962778740179180",
+      "avatar": null,
+      "slot": "engagement",
+      "slot_order": 4,
+      "engagementScore": 69,
+      "views": 18159
+    },
+    {
+      "id": "2128993644241952848",
+      "text": "Going to sell these for 5 ounces of lead a piece...",
+      "author": "SantiagoAuFund",
+      "handle": "SantiagoAuFund",
+      "createdAt": "2026-12-04T23:23:34+00:00",
+      "createdAtMs": 1796426614000,
       "likes": 58,
-      "retweets": 4,
-      "url": "https://x.com/tferriss/status/2128877268839882969",
+      "retweets": 5,
+      "url": "https://x.com/SantiagoAuFund/status/2128993644241952848",
       "avatar": null,
       "slot": "engagement",
-      "slot_order": 7,
-      "engagementScore": 62,
-      "views": 37797
-    },
-    {
-      "id": "2128842153178870127",
-      "text": "I didn’t know they could do first day BK motions from the White House…🤭",
-      "author": "hkuppy",
-      "handle": "hkuppy",
-      "createdAt": "2026-12-04T13:21:35+00:00",
-      "createdAtMs": 1796390495000,
-      "likes": 52,
-      "retweets": 0,
-      "url": "https://x.com/hkuppy/status/2128842153178870127",
-      "avatar": null,
-      "slot": "engagement",
-      "slot_order": 8,
-      "engagementScore": 52,
-      "views": 10237,
-      "media_url": "https://pbs.twimg.com/media/HYsqpuLXkAAZhT3.jpg?name=orig",
-      "media_alt": "Attached post media"
-    },
-    {
-      "id": "2128934199478640870",
-      "text": "Here we go!🌊🏄 Another new US #Nuclear microreactor has been authorized for initial startup📶⚛️⚡✅🇺🇸 on the path to achieving Radiant's goal of making mass produced factory-built, transportable Nuclear power a commercial reality!🚛⚛️🏭🧑‍🏭🤠🐂 #Uranium #NuclearRenaissance #USA",
-      "author": "quakes99",
-      "handle": "quakes99",
-      "createdAt": "2026-12-04T19:27:21+00:00",
-      "createdAtMs": 1796412441000,
-      "likes": 43,
-      "retweets": 6,
-      "url": "https://x.com/quakes99/status/2128934199478640870",
-      "avatar": null,
-      "slot": "engagement",
-      "slot_order": 9,
-      "engagementScore": 49,
-      "views": 2520,
-      "media_url": "https://pbs.twimg.com/media/HYt6C8LWsAEAiTz?format=jpg&name=medium",
+      "slot_order": 5,
+      "engagementScore": 63,
+      "views": 7141,
+      "media_url": "https://pbs.twimg.com/media/HYu0XApXcAEhstT.jpg?name=orig",
       "media_alt": "Attached post media"
     },
     {
@@ -284,30 +235,68 @@
       "handle": "colonelhomsi",
       "createdAt": "2026-12-04T17:22:48+00:00",
       "createdAtMs": 1796404968000,
-      "likes": 44,
-      "retweets": 5,
+      "likes": 50,
+      "retweets": 6,
       "url": "https://x.com/colonelhomsi/status/2128902853519401025",
       "avatar": null,
       "slot": "engagement",
-      "slot_order": 10,
-      "engagementScore": 49,
-      "views": 1492
+      "slot_order": 6,
+      "engagementScore": 56,
+      "views": 1794
     },
     {
-      "id": "2128934269221286219",
-      "text": "PSA: don't send obviously AI generated emails asking for internships or \"quick\" calls or coffee meetings.\n\nIf you can't be bothered to use your brain and time to write the email, you should expect the recipient to respond accordingly.",
-      "author": "JoshYoung",
-      "handle": "JoshYoung",
-      "createdAt": "2026-12-04T19:27:38+00:00",
-      "createdAtMs": 1796412458000,
-      "likes": 42,
-      "retweets": 1,
-      "url": "https://x.com/JoshYoung/status/2128934269221286219",
+      "id": "2128934199478640870",
+      "text": "Here we go!🌊🏄 Another new US #Nuclear microreactor has been authorized for initial startup📶⚛️⚡✅🇺🇸 on the path to achieving Radiant's goal of making mass produced factory-built, transportable Nuclear power a commercial reality!🚛⚛️🏭🧑‍🏭🤠🐂 #Uranium #NuclearRenaissance #USA",
+      "author": "quakes99",
+      "handle": "quakes99",
+      "createdAt": "2026-12-04T19:27:21+00:00",
+      "createdAtMs": 1796412441000,
+      "likes": 47,
+      "retweets": 6,
+      "url": "https://x.com/quakes99/status/2128934199478640870",
       "avatar": null,
       "slot": "engagement",
-      "slot_order": 11,
-      "engagementScore": 43,
-      "views": 5105
+      "slot_order": 7,
+      "engagementScore": 53,
+      "views": 2786,
+      "media_url": "https://pbs.twimg.com/media/HYt6C8LWsAEAiTz?format=jpg&name=medium",
+      "media_alt": "Attached post media"
+    },
+    {
+      "id": "2128842153178870127",
+      "text": "I didn’t know they could do first day BK motions from the White House…🤭",
+      "author": "hkuppy",
+      "handle": "hkuppy",
+      "createdAt": "2026-12-04T13:21:35+00:00",
+      "createdAtMs": 1796390495000,
+      "likes": 53,
+      "retweets": 0,
+      "url": "https://x.com/hkuppy/status/2128842153178870127",
+      "avatar": null,
+      "slot": "engagement",
+      "slot_order": 8,
+      "engagementScore": 53,
+      "views": 10567,
+      "media_url": "https://pbs.twimg.com/media/HYsqpuLXkAAZhT3.jpg?name=orig",
+      "media_alt": "Attached post media"
+    },
+    {
+      "id": "2128844853085630605",
+      "text": "we have to put this one in the fintwit archive for future review",
+      "author": "BarbarianCap",
+      "handle": "BarbarianCap",
+      "createdAt": "2026-12-04T13:32:19+00:00",
+      "createdAtMs": 1796391139000,
+      "likes": 5,
+      "retweets": 0,
+      "url": "https://x.com/BarbarianCap/status/2128844853085630605",
+      "avatar": null,
+      "slot": "engagement",
+      "slot_order": 9,
+      "engagementScore": 5,
+      "views": 1245,
+      "media_url": "https://pbs.twimg.com/media/HYoxqCKWoAAgxhN?format=png&name=small",
+      "media_alt": "Attached post media"
     }
   ]
 }
