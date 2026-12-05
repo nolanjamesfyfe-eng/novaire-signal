@@ -22,8 +22,8 @@ const out = process.env.QA_OUT || '/root/.hermes/cache/images/flaneur-life-title
       }));
       assert.equal(rows.length,4);
       assert.equal(rows[0].text,'WONDERFRUIT 🔮');
-      assert.equal(rows[3].text,'Soviet Quest 🚂');
-      assert.deepEqual(rows.map(r=>r.href),['https://wonderfruit.co/','https://thailand.edc.com/en/','https://manontherise.com/retreat','https://sovietsidequest.com/']);
+      assert.equal(rows[3].text,'LATAM ADVENTURE 🌎');
+      assert.deepEqual(rows.map(r=>r.href),['https://wonderfruit.co/','https://thailand.edc.com/en/','https://manontherise.com/retreat',undefined]);
       for(const r of rows){
         const peer=rows.find(o=>Math.abs(o.item.y-r.item.y)<2)||rows[0];assert(Math.abs(r.label.y-peer.label.y)<1,`${width}: title tops differ`);
         assert(Math.abs(r.item.width-rows[0].item.width)<1,`${width}: columns unequal`);

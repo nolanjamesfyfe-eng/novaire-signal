@@ -3696,12 +3696,12 @@ def render_html(weather, bangkok_news, zh_news, portfolio_data, catalysts,
 
     # ── Personal countdowns ──
     trip_date = _date(2026, 9, 29)
-    trans_siberian_date = _date(2027, 9, 1)
+    latam_date = _date(2027, 8, 20)
     edc_thailand_date = _date(2026, 12, 18)
     wonderfruit_date = _date(2026, 12, 5)
     mastermind_retreat_date = _date(2027, 1, 19)
     trip_countdown_text = countdown_label(trip_date, "since departure")
-    trans_siberian_countdown_text = countdown_label(trans_siberian_date, "since departure")
+    latam_countdown_text = countdown_label(latam_date, "since departure")
     edc_countdown_text = countdown_label(edc_thailand_date, "since EDC")
     wonderfruit_countdown_text = countdown_label(wonderfruit_date, "since Wonderfruit")
     retreat_countdown_text = countdown_label(mastermind_retreat_date, "since kickoff")
@@ -4811,11 +4811,11 @@ def render_html(weather, bangkok_news, zh_news, portfolio_data, catalysts,
         <div class="countdown-days">{retreat_countdown_text}</div>
         <div class="countdown-date">Jan 19</div>
       </a>
-      <a class="countdown-item" data-date="2027-09-01" href="https://sovietsidequest.com" target="_blank" rel="noopener noreferrer" aria-label="Open the Soviet Quest website">
-        <div class="countdown-label">Soviet Quest 🚂</div>
-        <div class="countdown-days">{trans_siberian_countdown_text}</div>
-        <div class="countdown-date">Sep 2027</div>
-      </a>
+      <div class="countdown-item" data-date="2027-08-20" aria-label="LATAM Adventure countdown">
+        <div class="countdown-label">LATAM ADVENTURE 🌎</div>
+        <div class="countdown-days">{latam_countdown_text}</div>
+        <div class="countdown-date">Aug 20</div>
+      </div>
     </div></div>
   </details>
 

@@ -178,9 +178,10 @@ class RenderContractTests(unittest.TestCase):
             "Open the Wonderfruit website": "https://wonderfruit.co",
             "Open the EDC Thailand website": "https://thailand.edc.com/en/",
             "Open the Man On The Rise Retreat landing page": "https://manontherise.com/retreat",
-            "Open the Soviet Quest website": "https://sovietsidequest.com",
         }
         self.assertEqual(self.html.count('class="countdown-item"'), 4)
+        self.assertIn('<div class="countdown-label">LATAM ADVENTURE 🌎</div>', self.html)
+        self.assertNotIn("sovietsidequest.com", self.html)
         for label, url in destinations.items():
             self.assertIn(
                 f'<a class="countdown-item" href="{url}" target="_blank" rel="noopener noreferrer" aria-label="{label}">',
