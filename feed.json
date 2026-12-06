@@ -2,115 +2,121 @@
   "ok": true,
   "status": "partial",
   "diagnostics": {
-    "attemptedAt": "2026-12-05T23:00:39.116981+00:00",
+    "attemptedAt": "2026-12-06T00:50:27.825542+00:00",
     "provider": "FxTwitter public (free)",
     "identity": null,
     "accountsRequested": 16,
-    "accountsSucceeded": 12,
+    "accountsSucceeded": 10,
     "sources": {
       "zerohedge": {
-        "ok": true,
-        "posts": 16,
-        "checkedAt": "2026-12-05T23:00:43.463678+00:00",
-        "error": null
+        "ok": false,
+        "posts": 0,
+        "checkedAt": "2026-12-06T00:50:31.510462+00:00",
+        "error": {
+          "code": "HTTPError",
+          "detail": "Free provider unavailable"
+        }
       },
       "KobeissiLetter": {
         "ok": true,
         "posts": 17,
-        "checkedAt": "2026-12-05T23:00:45.577413+00:00",
+        "checkedAt": "2026-12-06T00:50:33.771903+00:00",
         "error": null
       },
       "BambroughKevin": {
-        "ok": true,
-        "posts": 16,
-        "checkedAt": "2026-12-05T23:00:46.891238+00:00",
-        "error": null
+        "ok": false,
+        "posts": 0,
+        "checkedAt": "2026-12-06T00:50:37.782424+00:00",
+        "error": {
+          "code": "HTTPError",
+          "detail": "Free provider unavailable"
+        }
       },
       "hkuppy": {
-        "ok": true,
-        "posts": 11,
-        "checkedAt": "2026-12-05T23:00:48.953641+00:00",
-        "error": null
+        "ok": false,
+        "posts": 0,
+        "checkedAt": "2026-12-06T00:50:42.077454+00:00",
+        "error": {
+          "code": "HTTPError",
+          "detail": "Free provider unavailable"
+        }
       },
       "quakes99": {
         "ok": true,
         "posts": 2,
-        "checkedAt": "2026-12-05T23:00:52.462404+00:00",
+        "checkedAt": "2026-12-06T00:50:44.426562+00:00",
         "error": null
       },
       "WatcherGuru": {
-        "ok": false,
-        "posts": 0,
-        "checkedAt": "2026-12-05T23:00:56.485966+00:00",
-        "error": {
-          "code": "HTTPError",
-          "detail": "Free provider unavailable"
-        }
+        "ok": true,
+        "posts": 12,
+        "checkedAt": "2026-12-06T00:50:45.967510+00:00",
+        "error": null
       },
       "nntaleb": {
-        "ok": false,
-        "posts": 0,
-        "checkedAt": "2026-12-05T23:01:00.607050+00:00",
-        "error": {
-          "code": "HTTPError",
-          "detail": "Free provider unavailable"
-        }
+        "ok": true,
+        "posts": 12,
+        "checkedAt": "2026-12-06T00:50:50.360965+00:00",
+        "error": null
       },
       "tferriss": {
         "ok": true,
-        "posts": 7,
-        "checkedAt": "2026-12-05T23:01:03.132633+00:00",
+        "posts": 6,
+        "checkedAt": "2026-12-06T00:50:52.489961+00:00",
         "error": null
       },
       "JohnPolomny": {
         "ok": true,
         "posts": 1,
-        "checkedAt": "2026-12-05T23:01:05.548399+00:00",
+        "checkedAt": "2026-12-06T00:50:54.344426+00:00",
         "error": null
       },
       "SantiagoAuFund": {
-        "ok": true,
-        "posts": 5,
-        "checkedAt": "2026-12-05T23:01:07.445493+00:00",
-        "error": null
-      },
-      "BarbarianCap": {
-        "ok": true,
-        "posts": 11,
-        "checkedAt": "2026-12-05T23:01:11.634112+00:00",
-        "error": null
-      },
-      "JoshYoung": {
         "ok": false,
         "posts": 0,
-        "checkedAt": "2026-12-05T23:01:15.659768+00:00",
+        "checkedAt": "2026-12-06T00:50:58.406096+00:00",
         "error": {
           "code": "HTTPError",
           "detail": "Free provider unavailable"
         }
       },
+      "BarbarianCap": {
+        "ok": true,
+        "posts": 14,
+        "checkedAt": "2026-12-06T00:50:59.684934+00:00",
+        "error": null
+      },
+      "JoshYoung": {
+        "ok": true,
+        "posts": 6,
+        "checkedAt": "2026-12-06T00:51:02.776868+00:00",
+        "error": null
+      },
       "wmiddelkoop": {
         "ok": true,
         "posts": 16,
-        "checkedAt": "2026-12-05T23:01:18.742082+00:00",
+        "checkedAt": "2026-12-06T00:51:05.261789+00:00",
         "error": null
       },
       "White_Rabbit_OG": {
         "ok": true,
         "posts": 13,
-        "checkedAt": "2026-12-05T23:01:20.981775+00:00",
+        "checkedAt": "2026-12-06T00:51:07.051887+00:00",
         "error": null
       },
       "colonelhomsi": {
-        "ok": true,
-        "posts": 11,
-        "checkedAt": "2026-12-05T23:01:22.436107+00:00",
-        "error": null
+        "ok": false,
+        "posts": 0,
+        "checkedAt": "2026-12-06T00:51:11.138936+00:00",
+        "error": {
+          "code": "HTTPError",
+          "detail": "Free provider unavailable"
+        }
       },
       "HydroGraphInc": {
         "ok": false,
         "posts": 0,
-        "checkedAt": "2026-12-05T23:01:26.465719+00:00",
+        "checkedAt": "2026-12-06T00:51:15.249644+00:00",
         "error": {
           "code": "HTTPError",
           "detail": "Free provider unavailable"
@@ -118,22 +124,26 @@
       }
     },
     "errors": [
-      "WatcherGuru",
-      "nntaleb",
-      "JoshYoung",
+      "zerohedge",
+      "BambroughKevin",
+      "hkuppy",
+      "SantiagoAuFund",
+      "colonelhomsi",
       "HydroGraphInc"
     ],
     "status": "partial"
   },
-  "count": 8,
-  "accountsWithPosts": 8,
-  "fetchedAt": "2026-12-05T23:01:28.716835+00:00",
+  "count": 6,
+  "accountsWithPosts": 6,
+  "fetchedAt": "2026-12-06T00:51:16.566399+00:00",
   "windowHours": 24,
   "curation": "top12_engagement_no_economist",
   "errors": [
-    "WatcherGuru",
-    "nntaleb",
-    "JoshYoung",
+    "zerohedge",
+    "BambroughKevin",
+    "hkuppy",
+    "SantiagoAuFund",
+    "colonelhomsi",
     "HydroGraphInc"
   ],
   "posts": [
@@ -144,64 +154,68 @@
       "handle": "KobeissiLetter",
       "createdAt": "2026-12-05T02:46:00+00:00",
       "createdAtMs": 1796438760000,
-      "likes": 17966,
-      "retweets": 1794,
+      "likes": 18432,
+      "retweets": 1845,
       "url": "https://x.com/KobeissiLetter/status/2129044588325183870",
       "avatar": null,
       "slot": "engagement",
       "slot_order": 1,
-      "engagementScore": 19760,
-      "views": 1351368,
+      "engagementScore": 20277,
+      "views": 1397569,
       "media_url": "https://pbs.twimg.com/media/HYvrbrDXgAANo-u.jpg",
       "media_alt": "Attached post media"
     },
     {
-      "id": "2129268598111658368",
-      "text": "Anthropic and OpenAI release joint statement on \"recent advances in cryptography\", saying that while they have \"separately found weaknesses in some of the cryptography that protects the internet\"... \"these findings do not affect NIST’s post-quantum standards and they aren’t an immediate threat to the public.\"\n\nThey add that they \"have restricted access to these findings, tightened security around our most capable models, and are not publishing our methods or exact discovery timelines... both companies are also increasing safeguards around our commercial and internal models to prevent them from helping to develop new attacks on widely used cryptography.\"\n\nThey also say that Anthropic and OpenAI are bringing \"forward the migration of our own systems from several years out to the first half of 2027, with critical systems finishing migration earlier.\"\n\nhttps://twitter.com/AnthropicAI/status/2129264898932899987",
-      "author": "zerohedge",
-      "handle": "zerohedge",
-      "createdAt": "2026-12-05T17:36:08+00:00",
-      "createdAtMs": 1796492168000,
-      "likes": 980,
-      "retweets": 133,
-      "url": "https://x.com/zerohedge/status/2129268598111658368",
+      "id": "2129063282417742315",
+      "text": "JUST IN: Binance founder CZ says \"Bitcoin will stay.\"\n\n\"At the next ATH, people will say, oh that guy is so lucky to have gotten into crypto early.\"",
+      "author": "WatcherGuru",
+      "handle": "WatcherGuru",
+      "createdAt": "2026-12-05T04:00:17+00:00",
+      "createdAtMs": 1796443217000,
+      "likes": 6661,
+      "retweets": 519,
+      "url": "https://x.com/WatcherGuru/status/2129063282417742315",
       "avatar": null,
       "slot": "engagement",
       "slot_order": 2,
-      "engagementScore": 1113,
-      "views": 159047
+      "engagementScore": 7180,
+      "views": 394172,
+      "media_url": "https://pbs.twimg.com/media/HYvzxa-WMAAgtRW.jpg?name=orig",
+      "media_alt": "Attached post media"
     },
     {
-      "id": "2129015991430513122",
-      "text": "You will not have hyperinflation of a currency that has more external demand than internal domestic demand.  Which is why every other fiat currency will hyperinflate first. And that will cause a reset long before it happens to the USD.",
-      "author": "SantiagoAuFund",
-      "handle": "SantiagoAuFund",
-      "createdAt": "2026-12-05T00:52:22+00:00",
-      "createdAtMs": 1796431942000,
-      "likes": 691,
-      "retweets": 55,
-      "url": "https://x.com/SantiagoAuFund/status/2129015991430513122",
+      "id": "2129169546124693775",
+      "text": "Ursula von der Leyen will be remembered for having presided over Europe’s greatest relative peacetime decline since the Black Death.",
+      "author": "nntaleb",
+      "handle": "nntaleb",
+      "createdAt": "2026-12-05T11:02:32+00:00",
+      "createdAtMs": 1796468552000,
+      "likes": 5797,
+      "retweets": 715,
+      "url": "https://x.com/nntaleb/status/2129169546124693775",
       "avatar": null,
       "slot": "engagement",
       "slot_order": 3,
-      "engagementScore": 746,
-      "views": 51255
+      "engagementScore": 6512,
+      "views": 191600
     },
     {
-      "id": "2129266450510520615",
-      "text": "Rudy is a national treasure…🤣",
-      "author": "hkuppy",
-      "handle": "hkuppy",
-      "createdAt": "2026-12-05T17:27:36+00:00",
-      "createdAtMs": 1796491656000,
-      "likes": 211,
-      "retweets": 10,
-      "url": "https://x.com/hkuppy/status/2129266450510520615",
+      "id": "2129057289906634922",
+      "text": "The real glut is in news stories about potential future oil gluts",
+      "author": "JoshYoung",
+      "handle": "JoshYoung",
+      "createdAt": "2026-12-05T03:36:28+00:00",
+      "createdAtMs": 1796441788000,
+      "likes": 202,
+      "retweets": 13,
+      "url": "https://x.com/JoshYoung/status/2129057289906634922",
       "avatar": null,
       "slot": "engagement",
       "slot_order": 4,
-      "engagementScore": 221,
-      "views": 18202
+      "engagementScore": 215,
+      "views": 10806,
+      "media_url": "https://pbs.twimg.com/media/HYvuUkdX0AAlFST.jpg?name=orig",
+      "media_alt": "Attached post media"
     },
     {
       "id": "2129160480140800364",
@@ -210,49 +224,15 @@
       "handle": "wmiddelkoop",
       "createdAt": "2026-12-05T10:26:31+00:00",
       "createdAtMs": 1796466391000,
-      "likes": 118,
+      "likes": 123,
       "retweets": 11,
       "url": "https://x.com/wmiddelkoop/status/2129160480140800364",
       "avatar": null,
       "slot": "engagement",
       "slot_order": 5,
-      "engagementScore": 129,
-      "views": 19319,
+      "engagementScore": 134,
+      "views": 19822,
       "media_url": "https://pbs.twimg.com/media/HYujPfVX0AAzkUc?format=jpg&name=small",
-      "media_alt": "Attached post media"
-    },
-    {
-      "id": "2129246317813641349",
-      "text": "Great interview with my friend @Convertbond \n\nVery good take on the likelihood of interest rate cuts being sooner than the market thinks and metals / commodities taking off now.\n\nFed having to admit problems and breaking confidence… realization they are done fighting inflation and back to saving the ass of the leveraged amongst us.  \n\nI’m much stronger a believer in silvers performance vs gold thought.  Silver gold ratio gonna take off in silvers favour.  The supply demand situation and inventories give me this belief.  It’s also poor man’s gold.  Buying a few gold coins is tough for many people.  Buying silver coins will be preferred and with hacking crypto/banking, inflation, fiat currency macro really coming together to create a surge in demand\n\nAnother point.  Bitcoin can bounce along with other shitcoins. But Saylor and the entire ecosystem have lost all credibility.   The latest talk about freezing out dormant wallets is a harbinger of what’s to come.  The space is pure ponzi and the entire space is run by a combo of morons and crooks.    I wouldn’t recommend it to my enemies. It would be too cruel.  The anger and hate that will be coming from the millions of people getting burned is going to be shocking",
-      "author": "BambroughKevin",
-      "handle": "BambroughKevin",
-      "createdAt": "2026-12-05T16:07:36+00:00",
-      "createdAtMs": 1796486856000,
-      "likes": 71,
-      "retweets": 4,
-      "url": "https://x.com/BambroughKevin/status/2129246317813641349",
-      "avatar": null,
-      "slot": "engagement",
-      "slot_order": 6,
-      "engagementScore": 75,
-      "views": 5058
-    },
-    {
-      "id": "2129026492386689263",
-      "text": "Kiev metro is full..",
-      "author": "colonelhomsi",
-      "handle": "colonelhomsi",
-      "createdAt": "2026-12-05T01:34:05+00:00",
-      "createdAtMs": 1796434445000,
-      "likes": 56,
-      "retweets": 13,
-      "url": "https://x.com/colonelhomsi/status/2129026492386689263",
-      "avatar": null,
-      "slot": "engagement",
-      "slot_order": 7,
-      "engagementScore": 69,
-      "views": 2471,
-      "media_url": "https://pbs.twimg.com/media/HYvaReEXUAAjuV7.jpg",
       "media_alt": "Attached post media"
     },
     {
@@ -262,14 +242,14 @@
       "handle": "BarbarianCap",
       "createdAt": "2026-12-05T19:11:06+00:00",
       "createdAtMs": 1796497866000,
-      "likes": 30,
+      "likes": 38,
       "retweets": 4,
       "url": "https://x.com/BarbarianCap/status/2129292496044020069",
       "avatar": null,
       "slot": "engagement",
-      "slot_order": 8,
-      "engagementScore": 34,
-      "views": 2182,
+      "slot_order": 6,
+      "engagementScore": 42,
+      "views": 2833,
       "media_url": "https://pbs.twimg.com/media/HYyu6E3WYAEWywP?format=jpg&name=small",
       "media_alt": "Attached post media"
     }
