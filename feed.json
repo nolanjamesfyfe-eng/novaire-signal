@@ -2,46 +2,49 @@
   "ok": true,
   "status": "partial",
   "diagnostics": {
-    "attemptedAt": "2026-12-07T00:20:41.894394+00:00",
+    "attemptedAt": "2026-12-07T00:50:29.636928+00:00",
     "provider": "FxTwitter public (free)",
     "identity": null,
     "accountsRequested": 16,
-    "accountsSucceeded": 10,
+    "accountsSucceeded": 7,
     "sources": {
       "zerohedge": {
         "ok": false,
         "posts": 0,
-        "checkedAt": "2026-12-07T00:20:45.848563+00:00",
+        "checkedAt": "2026-12-07T00:50:33.464867+00:00",
         "error": {
           "code": "HTTPError",
           "detail": "Free provider unavailable"
         }
       },
       "KobeissiLetter": {
-        "ok": true,
-        "posts": 18,
-        "checkedAt": "2026-12-07T00:20:48.142153+00:00",
-        "error": null
-      },
-      "BambroughKevin": {
         "ok": false,
         "posts": 0,
-        "checkedAt": "2026-12-07T00:20:52.256295+00:00",
+        "checkedAt": "2026-12-07T00:50:37.596578+00:00",
         "error": {
           "code": "HTTPError",
           "detail": "Free provider unavailable"
         }
       },
-      "hkuppy": {
+      "BambroughKevin": {
         "ok": true,
-        "posts": 8,
-        "checkedAt": "2026-12-07T00:20:56.935173+00:00",
+        "posts": 16,
+        "checkedAt": "2026-12-07T00:50:38.805343+00:00",
         "error": null
+      },
+      "hkuppy": {
+        "ok": false,
+        "posts": 0,
+        "checkedAt": "2026-12-07T00:50:42.990270+00:00",
+        "error": {
+          "code": "HTTPError",
+          "detail": "Free provider unavailable"
+        }
       },
       "quakes99": {
         "ok": false,
         "posts": 0,
-        "checkedAt": "2026-12-07T00:21:01.062679+00:00",
+        "checkedAt": "2026-12-07T00:50:47.107749+00:00",
         "error": {
           "code": "HTTPError",
           "detail": "Free provider unavailable"
@@ -50,52 +53,55 @@
       "WatcherGuru": {
         "ok": true,
         "posts": 13,
-        "checkedAt": "2026-12-07T00:21:02.772555+00:00",
+        "checkedAt": "2026-12-07T00:50:49.484744+00:00",
         "error": null
       },
       "nntaleb": {
-        "ok": false,
-        "posts": 0,
-        "checkedAt": "2026-12-07T00:21:06.979096+00:00",
-        "error": {
-          "code": "HTTPError",
-          "detail": "Free provider unavailable"
-        }
+        "ok": true,
+        "posts": 12,
+        "checkedAt": "2026-12-07T00:50:52.576810+00:00",
+        "error": null
       },
       "tferriss": {
         "ok": true,
         "posts": 6,
-        "checkedAt": "2026-12-07T00:21:09.470158+00:00",
+        "checkedAt": "2026-12-07T00:50:54.884087+00:00",
         "error": null
       },
       "JohnPolomny": {
         "ok": true,
         "posts": 1,
-        "checkedAt": "2026-12-07T00:21:10.957732+00:00",
+        "checkedAt": "2026-12-07T00:50:57.876942+00:00",
         "error": null
       },
       "SantiagoAuFund": {
         "ok": true,
         "posts": 6,
-        "checkedAt": "2026-12-07T00:21:13.001863+00:00",
+        "checkedAt": "2026-12-07T00:50:59.747036+00:00",
         "error": null
       },
       "BarbarianCap": {
-        "ok": true,
-        "posts": 4,
-        "checkedAt": "2026-12-07T00:21:14.320571+00:00",
-        "error": null
+        "ok": false,
+        "posts": 0,
+        "checkedAt": "2026-12-07T00:51:03.947437+00:00",
+        "error": {
+          "code": "HTTPError",
+          "detail": "Free provider unavailable"
+        }
       },
       "JoshYoung": {
-        "ok": true,
-        "posts": 9,
-        "checkedAt": "2026-12-07T00:21:17.731189+00:00",
-        "error": null
+        "ok": false,
+        "posts": 0,
+        "checkedAt": "2026-12-07T00:51:08.188536+00:00",
+        "error": {
+          "code": "HTTPError",
+          "detail": "Free provider unavailable"
+        }
       },
       "wmiddelkoop": {
         "ok": false,
         "posts": 0,
-        "checkedAt": "2026-12-07T00:21:21.895122+00:00",
+        "checkedAt": "2026-12-07T00:51:12.364083+00:00",
         "error": {
           "code": "HTTPError",
           "detail": "Free provider unavailable"
@@ -104,7 +110,7 @@
       "White_Rabbit_OG": {
         "ok": false,
         "posts": 0,
-        "checkedAt": "2026-12-07T00:21:25.984157+00:00",
+        "checkedAt": "2026-12-07T00:51:16.497761+00:00",
         "error": {
           "code": "HTTPError",
           "detail": "Free provider unavailable"
@@ -113,38 +119,47 @@
       "colonelhomsi": {
         "ok": true,
         "posts": 14,
-        "checkedAt": "2026-12-07T00:21:27.223350+00:00",
+        "checkedAt": "2026-12-07T00:51:19.077771+00:00",
         "error": null
       },
       "HydroGraphInc": {
-        "ok": true,
-        "posts": 19,
-        "checkedAt": "2026-12-07T00:21:31.456501+00:00",
-        "error": null
+        "ok": false,
+        "posts": 0,
+        "checkedAt": "2026-12-07T00:51:23.163466+00:00",
+        "error": {
+          "code": "HTTPError",
+          "detail": "Free provider unavailable"
+        }
       }
     },
     "errors": [
       "zerohedge",
-      "BambroughKevin",
+      "KobeissiLetter",
+      "hkuppy",
       "quakes99",
-      "nntaleb",
+      "BarbarianCap",
+      "JoshYoung",
       "wmiddelkoop",
-      "White_Rabbit_OG"
+      "White_Rabbit_OG",
+      "HydroGraphInc"
     ],
     "status": "partial"
   },
-  "count": 8,
-  "accountsWithPosts": 8,
-  "fetchedAt": "2026-12-07T00:21:33.633805+00:00",
+  "count": 4,
+  "accountsWithPosts": 4,
+  "fetchedAt": "2026-12-07T00:51:24.342180+00:00",
   "windowHours": 24,
   "curation": "top12_engagement_no_economist",
   "errors": [
     "zerohedge",
-    "BambroughKevin",
+    "KobeissiLetter",
+    "hkuppy",
     "quakes99",
-    "nntaleb",
+    "BarbarianCap",
+    "JoshYoung",
     "wmiddelkoop",
-    "White_Rabbit_OG"
+    "White_Rabbit_OG",
+    "HydroGraphInc"
   ],
   "posts": [
     {
@@ -154,82 +169,14 @@
       "handle": "WatcherGuru",
       "createdAt": "2026-12-06T08:02:15+00:00",
       "createdAtMs": 1796544135000,
-      "likes": 14163,
-      "retweets": 1206,
+      "likes": 14273,
+      "retweets": 1216,
       "url": "https://x.com/WatcherGuru/status/2129486562828099982",
       "avatar": null,
       "slot": "engagement",
       "slot_order": 1,
-      "engagementScore": 15369,
-      "views": 674552
-    },
-    {
-      "id": "2129612832513953822",
-      "text": "BREAKING: Major US stock exchanges will officially begin 23-hour trading, 5 days a week, tonight at 9 PM ET.\n\nBoth the Nasdaq and NYSE Arca will transition to the new trading schedule.\n\nThis includes just a 1-hour daily pause from 8 PM to 9 PM ET during the trading week.",
-      "author": "KobeissiLetter",
-      "handle": "KobeissiLetter",
-      "createdAt": "2026-12-06T16:24:00+00:00",
-      "createdAtMs": 1796574240000,
-      "likes": 12401,
-      "retweets": 1275,
-      "url": "https://x.com/KobeissiLetter/status/2129612832513953822",
-      "avatar": null,
-      "slot": "engagement",
-      "slot_order": 2,
-      "engagementScore": 13676,
-      "views": 1328879,
-      "media_url": "https://pbs.twimg.com/media/HY3swAYWEAA1TUj.jpg",
-      "media_alt": "Attached post media"
-    },
-    {
-      "id": "2129599347499131180",
-      "text": "Trump: the Federal Reserve is begging for a deal 😂",
-      "author": "JoshYoung",
-      "handle": "JoshYoung",
-      "createdAt": "2026-12-06T15:30:25+00:00",
-      "createdAtMs": 1796571025000,
-      "likes": 217,
-      "retweets": 12,
-      "url": "https://x.com/JoshYoung/status/2129599347499131180",
-      "avatar": null,
-      "slot": "engagement",
-      "slot_order": 3,
-      "engagementScore": 229,
-      "views": 9810,
-      "media_url": "https://pbs.twimg.com/media/HY3bIEJW8AA6p-X?format=jpg&name=small",
-      "media_alt": "Attached post media"
-    },
-    {
-      "id": "2129620885724446984",
-      "text": "“SOFR is desperate to make a deal…”🤣",
-      "author": "hkuppy",
-      "handle": "hkuppy",
-      "createdAt": "2026-12-06T16:56:00+00:00",
-      "createdAtMs": 1796576160000,
-      "likes": 194,
-      "retweets": 4,
-      "url": "https://x.com/hkuppy/status/2129620885724446984",
-      "avatar": null,
-      "slot": "engagement",
-      "slot_order": 4,
-      "engagementScore": 198,
-      "views": 23550
-    },
-    {
-      "id": "2129681569803649475",
-      "text": "This is how Ukrainian war veteran Andriy Khomiak who lost both his legs climbs his way home after the power goes out. His child helps him!",
-      "author": "colonelhomsi",
-      "handle": "colonelhomsi",
-      "createdAt": "2026-12-06T20:57:08+00:00",
-      "createdAtMs": 1796590628000,
-      "likes": 32,
-      "retweets": 10,
-      "url": "https://x.com/colonelhomsi/status/2129681569803649475",
-      "avatar": null,
-      "slot": "engagement",
-      "slot_order": 5,
-      "engagementScore": 42,
-      "views": 1389
+      "engagementScore": 15489,
+      "views": 678255
     },
     {
       "id": "2129724644290605462",
@@ -238,16 +185,32 @@
       "handle": "SantiagoAuFund",
       "createdAt": "2026-12-06T23:48:18+00:00",
       "createdAtMs": 1796600898000,
-      "likes": 37,
-      "retweets": 1,
+      "likes": 65,
+      "retweets": 2,
       "url": "https://x.com/SantiagoAuFund/status/2129724644290605462",
       "avatar": null,
       "slot": "engagement",
-      "slot_order": 6,
-      "engagementScore": 38,
-      "views": 7895,
+      "slot_order": 2,
+      "engagementScore": 67,
+      "views": 13785,
       "media_url": "https://pbs.twimg.com/media/HY5NRt7WYAAOKWh.jpg?name=orig",
       "media_alt": "Attached post media"
+    },
+    {
+      "id": "2129681569803649475",
+      "text": "This is how Ukrainian war veteran Andriy Khomiak who lost both his legs climbs his way home after the power goes out. His child helps him!",
+      "author": "colonelhomsi",
+      "handle": "colonelhomsi",
+      "createdAt": "2026-12-06T20:57:08+00:00",
+      "createdAtMs": 1796590628000,
+      "likes": 33,
+      "retweets": 11,
+      "url": "https://x.com/colonelhomsi/status/2129681569803649475",
+      "avatar": null,
+      "slot": "engagement",
+      "slot_order": 3,
+      "engagementScore": 44,
+      "views": 1422
     },
     {
       "id": "2129716646830870684",
@@ -256,32 +219,16 @@
       "handle": "tferriss",
       "createdAt": "2026-12-06T23:16:31+00:00",
       "createdAtMs": 1796598991000,
-      "likes": 22,
-      "retweets": 2,
+      "likes": 27,
+      "retweets": 3,
       "url": "https://x.com/tferriss/status/2129716646830870684",
       "avatar": null,
       "slot": "engagement",
-      "slot_order": 7,
-      "engagementScore": 24,
-      "views": 7970,
+      "slot_order": 4,
+      "engagementScore": 30,
+      "views": 9019,
       "media_url": "https://pbs.twimg.com/media/HY5GMwdWsAARFPQ.jpg",
       "media_alt": "Attached post media"
-    },
-    {
-      "id": "2129589955768848859",
-      "text": "not unusual btw \nrecently was in a situation where a man screamed at an elderly Hassidic man \"I kill Jews\"",
-      "author": "BarbarianCap",
-      "handle": "BarbarianCap",
-      "createdAt": "2026-12-06T14:53:05+00:00",
-      "createdAtMs": 1796568785000,
-      "likes": 22,
-      "retweets": 0,
-      "url": "https://x.com/BarbarianCap/status/2129589955768848859",
-      "avatar": null,
-      "slot": "engagement",
-      "slot_order": 8,
-      "engagementScore": 22,
-      "views": 4059
     }
   ]
 }
