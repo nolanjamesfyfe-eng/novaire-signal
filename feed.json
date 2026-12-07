@@ -2,25 +2,22 @@
   "ok": true,
   "status": "partial",
   "diagnostics": {
-    "attemptedAt": "2026-12-07T00:50:29.636928+00:00",
+    "attemptedAt": "2026-12-07T02:00:53.971664+00:00",
     "provider": "FxTwitter public (free)",
     "identity": null,
     "accountsRequested": 16,
-    "accountsSucceeded": 7,
+    "accountsSucceeded": 12,
     "sources": {
       "zerohedge": {
-        "ok": false,
-        "posts": 0,
-        "checkedAt": "2026-12-07T00:50:33.464867+00:00",
-        "error": {
-          "code": "HTTPError",
-          "detail": "Free provider unavailable"
-        }
+        "ok": true,
+        "posts": 17,
+        "checkedAt": "2026-12-07T02:00:56.061118+00:00",
+        "error": null
       },
       "KobeissiLetter": {
         "ok": false,
         "posts": 0,
-        "checkedAt": "2026-12-07T00:50:37.596578+00:00",
+        "checkedAt": "2026-12-07T02:01:00.379323+00:00",
         "error": {
           "code": "HTTPError",
           "detail": "Free provider unavailable"
@@ -29,154 +26,166 @@
       "BambroughKevin": {
         "ok": true,
         "posts": 16,
-        "checkedAt": "2026-12-07T00:50:38.805343+00:00",
+        "checkedAt": "2026-12-07T02:01:02.774025+00:00",
         "error": null
       },
       "hkuppy": {
-        "ok": false,
-        "posts": 0,
-        "checkedAt": "2026-12-07T00:50:42.990270+00:00",
-        "error": {
-          "code": "HTTPError",
-          "detail": "Free provider unavailable"
-        }
+        "ok": true,
+        "posts": 8,
+        "checkedAt": "2026-12-07T02:01:04.463096+00:00",
+        "error": null
       },
       "quakes99": {
+        "ok": true,
+        "posts": 1,
+        "checkedAt": "2026-12-07T02:01:07.293625+00:00",
+        "error": null
+      },
+      "WatcherGuru": {
         "ok": false,
         "posts": 0,
-        "checkedAt": "2026-12-07T00:50:47.107749+00:00",
+        "checkedAt": "2026-12-07T02:01:11.611728+00:00",
         "error": {
           "code": "HTTPError",
           "detail": "Free provider unavailable"
         }
       },
-      "WatcherGuru": {
-        "ok": true,
-        "posts": 13,
-        "checkedAt": "2026-12-07T00:50:49.484744+00:00",
-        "error": null
-      },
       "nntaleb": {
-        "ok": true,
-        "posts": 12,
-        "checkedAt": "2026-12-07T00:50:52.576810+00:00",
-        "error": null
+        "ok": false,
+        "posts": 0,
+        "checkedAt": "2026-12-07T02:01:15.741956+00:00",
+        "error": {
+          "code": "HTTPError",
+          "detail": "Free provider unavailable"
+        }
       },
       "tferriss": {
         "ok": true,
         "posts": 6,
-        "checkedAt": "2026-12-07T00:50:54.884087+00:00",
+        "checkedAt": "2026-12-07T02:01:17.864914+00:00",
         "error": null
       },
       "JohnPolomny": {
         "ok": true,
         "posts": 1,
-        "checkedAt": "2026-12-07T00:50:57.876942+00:00",
+        "checkedAt": "2026-12-07T02:01:21.239607+00:00",
         "error": null
       },
       "SantiagoAuFund": {
         "ok": true,
         "posts": 6,
-        "checkedAt": "2026-12-07T00:50:59.747036+00:00",
+        "checkedAt": "2026-12-07T02:01:22.481414+00:00",
         "error": null
       },
       "BarbarianCap": {
-        "ok": false,
-        "posts": 0,
-        "checkedAt": "2026-12-07T00:51:03.947437+00:00",
-        "error": {
-          "code": "HTTPError",
-          "detail": "Free provider unavailable"
-        }
-      },
-      "JoshYoung": {
-        "ok": false,
-        "posts": 0,
-        "checkedAt": "2026-12-07T00:51:08.188536+00:00",
-        "error": {
-          "code": "HTTPError",
-          "detail": "Free provider unavailable"
-        }
-      },
-      "wmiddelkoop": {
-        "ok": false,
-        "posts": 0,
-        "checkedAt": "2026-12-07T00:51:12.364083+00:00",
-        "error": {
-          "code": "HTTPError",
-          "detail": "Free provider unavailable"
-        }
-      },
-      "White_Rabbit_OG": {
-        "ok": false,
-        "posts": 0,
-        "checkedAt": "2026-12-07T00:51:16.497761+00:00",
-        "error": {
-          "code": "HTTPError",
-          "detail": "Free provider unavailable"
-        }
-      },
-      "colonelhomsi": {
         "ok": true,
-        "posts": 14,
-        "checkedAt": "2026-12-07T00:51:19.077771+00:00",
+        "posts": 5,
+        "checkedAt": "2026-12-07T02:01:23.619425+00:00",
         "error": null
       },
-      "HydroGraphInc": {
+      "JoshYoung": {
+        "ok": true,
+        "posts": 9,
+        "checkedAt": "2026-12-07T02:01:27.204772+00:00",
+        "error": null
+      },
+      "wmiddelkoop": {
+        "ok": true,
+        "posts": 9,
+        "checkedAt": "2026-12-07T02:01:28.837644+00:00",
+        "error": null
+      },
+      "White_Rabbit_OG": {
+        "ok": true,
+        "posts": 13,
+        "checkedAt": "2026-12-07T02:01:31.524076+00:00",
+        "error": null
+      },
+      "colonelhomsi": {
         "ok": false,
         "posts": 0,
-        "checkedAt": "2026-12-07T00:51:23.163466+00:00",
+        "checkedAt": "2026-12-07T02:01:35.676658+00:00",
         "error": {
           "code": "HTTPError",
           "detail": "Free provider unavailable"
         }
+      },
+      "HydroGraphInc": {
+        "ok": true,
+        "posts": 19,
+        "checkedAt": "2026-12-07T02:01:37.618160+00:00",
+        "error": null
       }
     },
     "errors": [
-      "zerohedge",
       "KobeissiLetter",
-      "hkuppy",
-      "quakes99",
-      "BarbarianCap",
-      "JoshYoung",
-      "wmiddelkoop",
-      "White_Rabbit_OG",
-      "HydroGraphInc"
+      "WatcherGuru",
+      "nntaleb",
+      "colonelhomsi"
     ],
     "status": "partial"
   },
-  "count": 4,
-  "accountsWithPosts": 4,
-  "fetchedAt": "2026-12-07T00:51:24.342180+00:00",
+  "count": 8,
+  "accountsWithPosts": 8,
+  "fetchedAt": "2026-12-07T02:01:39.892914+00:00",
   "windowHours": 24,
   "curation": "top12_engagement_no_economist",
   "errors": [
-    "zerohedge",
     "KobeissiLetter",
-    "hkuppy",
-    "quakes99",
-    "BarbarianCap",
-    "JoshYoung",
-    "wmiddelkoop",
-    "White_Rabbit_OG",
-    "HydroGraphInc"
+    "WatcherGuru",
+    "nntaleb",
+    "colonelhomsi"
   ],
   "posts": [
     {
-      "id": "2129486562828099982",
-      "text": "JUST IN: Elon Musk agrees Bitcoin is \"extremely safe.\"",
-      "author": "WatcherGuru",
-      "handle": "WatcherGuru",
-      "createdAt": "2026-12-06T08:02:15+00:00",
-      "createdAtMs": 1796544135000,
-      "likes": 14273,
-      "retweets": 1216,
-      "url": "https://x.com/WatcherGuru/status/2129486562828099982",
+      "id": "2129704546830106655",
+      "text": "\"You Have 24 Hours\": Tech Founder Gives ABC An Ultimatum Over Murdered Brooklyn Chef https://www.zerohedge.com/political/10000-march-asian-lives-matter-after-12yo-thug-curb-stomps-brooklyn-chef-death-sparking?utm_source=x&utm_medium=social&utm_campaign=zerohedge&utm_content=auto-1135129",
+      "author": "zerohedge",
+      "handle": "zerohedge",
+      "createdAt": "2026-12-06T22:28:26+00:00",
+      "createdAtMs": 1796596106000,
+      "likes": 3001,
+      "retweets": 324,
+      "url": "https://x.com/zerohedge/status/2129704546830106655",
       "avatar": null,
       "slot": "engagement",
       "slot_order": 1,
-      "engagementScore": 15489,
-      "views": 678255
+      "engagementScore": 3325,
+      "views": 329518
+    },
+    {
+      "id": "2129599347499131180",
+      "text": "Trump: the Federal Reserve is begging for a deal 😂",
+      "author": "JoshYoung",
+      "handle": "JoshYoung",
+      "createdAt": "2026-12-06T15:30:25+00:00",
+      "createdAtMs": 1796571025000,
+      "likes": 219,
+      "retweets": 12,
+      "url": "https://x.com/JoshYoung/status/2129599347499131180",
+      "avatar": null,
+      "slot": "engagement",
+      "slot_order": 2,
+      "engagementScore": 231,
+      "views": 10114,
+      "media_url": "https://pbs.twimg.com/media/HY3bIEJW8AA6p-X?format=jpg&name=small",
+      "media_alt": "Attached post media"
+    },
+    {
+      "id": "2129620885724446984",
+      "text": "“SOFR is desperate to make a deal…”🤣",
+      "author": "hkuppy",
+      "handle": "hkuppy",
+      "createdAt": "2026-12-06T16:56:00+00:00",
+      "createdAtMs": 1796576160000,
+      "likes": 200,
+      "retweets": 5,
+      "url": "https://x.com/hkuppy/status/2129620885724446984",
+      "avatar": null,
+      "slot": "engagement",
+      "slot_order": 3,
+      "engagementScore": 205,
+      "views": 24940
     },
     {
       "id": "2129724644290605462",
@@ -185,32 +194,32 @@
       "handle": "SantiagoAuFund",
       "createdAt": "2026-12-06T23:48:18+00:00",
       "createdAtMs": 1796600898000,
-      "likes": 65,
-      "retweets": 2,
+      "likes": 107,
+      "retweets": 6,
       "url": "https://x.com/SantiagoAuFund/status/2129724644290605462",
       "avatar": null,
       "slot": "engagement",
-      "slot_order": 2,
-      "engagementScore": 67,
-      "views": 13785,
+      "slot_order": 4,
+      "engagementScore": 113,
+      "views": 22380,
       "media_url": "https://pbs.twimg.com/media/HY5NRt7WYAAOKWh.jpg?name=orig",
       "media_alt": "Attached post media"
     },
     {
-      "id": "2129681569803649475",
-      "text": "This is how Ukrainian war veteran Andriy Khomiak who lost both his legs climbs his way home after the power goes out. His child helps him!",
-      "author": "colonelhomsi",
-      "handle": "colonelhomsi",
-      "createdAt": "2026-12-06T20:57:08+00:00",
-      "createdAtMs": 1796590628000,
-      "likes": 33,
-      "retweets": 11,
-      "url": "https://x.com/colonelhomsi/status/2129681569803649475",
+      "id": "2129710625399996698",
+      "text": "Old Dad ...",
+      "author": "wmiddelkoop",
+      "handle": "wmiddelkoop",
+      "createdAt": "2026-12-06T22:52:35+00:00",
+      "createdAtMs": 1796597555000,
+      "likes": 83,
+      "retweets": 1,
+      "url": "https://x.com/wmiddelkoop/status/2129710625399996698",
       "avatar": null,
       "slot": "engagement",
-      "slot_order": 3,
-      "engagementScore": 44,
-      "views": 1422
+      "slot_order": 5,
+      "engagementScore": 84,
+      "views": 8416
     },
     {
       "id": "2129716646830870684",
@@ -219,16 +228,50 @@
       "handle": "tferriss",
       "createdAt": "2026-12-06T23:16:31+00:00",
       "createdAtMs": 1796598991000,
-      "likes": 27,
-      "retweets": 3,
+      "likes": 53,
+      "retweets": 5,
       "url": "https://x.com/tferriss/status/2129716646830870684",
       "avatar": null,
       "slot": "engagement",
-      "slot_order": 4,
-      "engagementScore": 30,
-      "views": 9019,
+      "slot_order": 6,
+      "engagementScore": 58,
+      "views": 12070,
       "media_url": "https://pbs.twimg.com/media/HY5GMwdWsAARFPQ.jpg",
       "media_alt": "Attached post media"
+    },
+    {
+      "id": "2129709983155818968",
+      "text": "🚨 #Uranium #mining #stocks & ETFs took a step back on Friday after a long overdue 7-day recovery rally📈⚛️⛏️ while last week the #Nuclear energy's bullish indicator went beyond EXTREME to its highest level in 40 years🌡️🥵 hitting BEST EVER bullish setup for Uranium in the 16 years I've been invested in the U sector!🌋🤠🐂  In last week's bullish news we've seen:\n\n⚛️🐂New Nuclear reactors are coming fast & furious in China as the 2nd of 6 x 1.2GW Hualong One reactors being built at the San'ao Nuclear Power Plant successfully completed its initial startup, going from first concrete pour to achieving first criticality in under 5 years!\n\n⚛️🐂Another new 700MW reactor in India successfully completed its initial start-up sequence as Rajasthan Nuclear power plant's unit 8 (RAPP-8) achieved first criticality!\n\n⚛️🐂Concreting of the foundation slab for the construction of the first new reactor unit at the Paks II Nuclear power plant in Hungary has been completed. There is now a 40-year record high of 82 new reactors under construction.\n\n⚛️🐂Another new US advanced reactor is on the cusp of making history as the US Dept of Energy has given its authorization for Radiant Nuclear to load Uranium fuel and start up its Kaleidos microreactor, putting Radiant on the path to achieving its goal of making mass produced, factory-built, transportable Nuclear power a commercial reality!\n\n⚛️🐂Uranium fuel is now loaded and final preparations are underway at Palisades in Michigan for the very first restart of a shuttered Nuclear power plant in US history, expected by the end of this year.\n\n⚛️🐂Taiwan's citizens voted 62% in favour of supporting Nuclear power and abandoning the nation's Nuclear-free policy which led to the final shutdown of all Taiwan's reactors in May 2025. 4 reactors at Maanshan & Kuosheng could be restarted, and construction resumed for 2 new builds that were suspended.\n\n⚛️🐂Voters in Spain elected a new government that will scrap the nation's plan to phase-out all its Nuclear power plants. At the same time, Spain's current government released a new electrical grid plan calling for 5 reactors to be kept fully operational beyond 2030 to ensure the safety of the electricity grid.\n\n⚛️🐂President Macron confirmed that an official announcement will be made on December 8th raising the number of gigantic new 1.65GW EPR2 Nuclear reactors France will build from 6 to 14, as well as advancing 3 new SMR projects!\n\n⚛️🐂The UK government announced that it is backing plans by X-energy and Centrica to build a new fleet of 12 advanced modular reactors (AMR) at Hartlepool to power 1.5 Million homes with carbon-free electricity!\n\n⚛️🐂Poland has gone all-in on Nuclear power with plans to build 32 BWRX-300 Small Modular Reactors (SMRs) that together will generate 9.6 Gigawatts of low-cost 24/7 reliable, clean carbon-free electricity to meet soaring demand.\n\n⚛️🐂The City of Łódź in Poland has signed on with ORLEN Synthos Green Energy to look at deploying up to 4 GE Vernoval Hitachi BWRX-300 small modular reactors.\n\n⚛️🐂Canada's Province of Ontario has secured agreements to operate 38 planned Darlington model BWRX-300 Nuclear SMRs in Europe - 24 in Poland & 14 in the UK - as the world is now turning to rapidly build new 24/7 clean, carbon-free power for energy security.\n\n⚛️🐂Northern States Power Company has applied to extend the operating licenses for Prairie Island Units 1 & 2 in Minnesota for another 20 years, extending their Uranium consumption out to 80 years!\n\n⚛️🐂Duke Energy has applied for a 20-year license renewal for its Brunswick Nuclear reactors 1 and 2 in North Carolina, to allow them to continue to power over 1.5 million homes with Uranium fueled 24/7 carbon-free electricity for up to 80 years!\n\n⚛️🐂Ontario's Bruce Power has submitted the Project Impact Statement and License to Prepare Site Application to advance its plans for building 4.8 Gigawatts of new 24/7 reliable carbon-free Nuclear power at Bruce C in Canada.\n\n⚛️🐂The Export-Import Bank of Korea will provide US$520 million in financing to Doosan Enerbility for its planned Nuclear small modular reactor production plant in Changwon, South Korea \n\n⚛️🐂New $1.2 Billion Nuclear Power Plant Proposed for Southern Clarion County in Pennsylvania. \n\n⚛️🐂In a clear demonstration of how floating Nuclear power plants are a game-changer for powering communities ashore, for first time ever a Nuclear-powered aircraft carrier powered up a US Navy base in Virginia \n\n⚛️🐂Florida-based 'ONE Nuclear' is advancing site selection activity for constructing a 1,000MW Nuclear power plant in Iowa, dubbed Project Northern Pike\n\n⛏️🐂The US NRC has issued the world's first ever license for a laser-based Uranium enrichment plant, approving Global Laser Enrichment's application to build and operate its planned Paducah PLEF facility in Kentucky, 51% owned by Australia's Silex and 49% by Canada's Cameco, which is the first new U.S. Uranium Enrichment facility approved in nearly 15 Years!\n\n⛏️🐂Antares Nuclear announced a new agreement with ConverDyn to acquire enough U.S.-origin natural uranium to fuel more than 20 reactors, alongside conversion services at Metropolis Works—the only conversion facility in the United States. The deal marks a major step in their efforts to secure the material and specialized production services needed to fuel its planned fleets of new reactors.\n\n⛏️🐂Nuclear fuel buyer dreams of massive new Uranium supply from Sweden were shattered last week as the government stated that it is apparently moving to give municipalities the power to veto local mining projects in spite of a lifting of the national Uranium mining ban in January.\n\n⛏️🐂Three management team members of the world's largest Uranium producer Kazatomprom abruptly left the company, with two being investigated for alleged corruption, creating uncertainty around future operations and production.\n\n⛏️🐂China's Uranium enrichment capacity continues to rapidly expand, with 3 more 1.6 Million SWU enrichment plants now set to come online by year-end, giving China 15.4 Million SWU capacity in total to support its surging rise in Nuclear fuel demand from 222 reactors (~260GW) now under construction, approved, planned & proposed.\n\n🚨Meanwhile, Uranium stocks continue to trade in the markets at share prices that assign market asset values at an extreme oversold level relative to their true intrinsic asset values set by the Long-term U3O8 price, which also rose yet again last week to a new nominal all-time record high!🌋💲🛢️☢️😎  \n\n↕️This value disconnect is still offering U the best generational investment opportunity of this decade!🎁💰  Good luck with your research and investments!☘️🤠🐂",
+      "author": "quakes99",
+      "handle": "quakes99",
+      "createdAt": "2026-12-06T22:50:02+00:00",
+      "createdAtMs": 1796597402000,
+      "likes": 30,
+      "retweets": 6,
+      "url": "https://x.com/quakes99/status/2129709983155818968",
+      "avatar": null,
+      "slot": "engagement",
+      "slot_order": 7,
+      "engagementScore": 36,
+      "views": 3282,
+      "media_url": "https://pbs.twimg.com/media/HY4s7h9aoAAl9iG.jpg?name=orig",
+      "media_alt": "Attached post media"
+    },
+    {
+      "id": "2129728579101434107",
+      "text": "Podcast round-up from this weekend \n1/n",
+      "author": "BarbarianCap",
+      "handle": "BarbarianCap",
+      "createdAt": "2026-12-07T00:03:56+00:00",
+      "createdAtMs": 1796601836000,
+      "likes": 10,
+      "retweets": 0,
+      "url": "https://x.com/BarbarianCap/status/2129728579101434107",
+      "avatar": null,
+      "slot": "engagement",
+      "slot_order": 8,
+      "engagementScore": 10,
+      "views": 2756
     }
   ]
 }
