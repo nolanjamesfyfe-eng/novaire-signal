@@ -143,22 +143,22 @@ class WeeklyIdeasFreshnessTests(unittest.TestCase):
         weekly = json.loads((root / "weekly_ideas.json").read_text(encoding="utf-8"))
         ledger = json.loads((root / "weekly_scan_ledger.json").read_text(encoding="utf-8"))
 
-        self.assertEqual(weekly["as_of"], "2026-11-30")
+        self.assertEqual(weekly["as_of"], "2026-12-07")
         self.assertEqual(weekly["scan_status"], "incomplete")
         self.assertIsNone(weekly["scan_completed_at"])
         self.assertIsNone(weekly["evidence"])
         self.assertEqual(weekly["ideas"], [])
         self.assertIn("not an empty opportunity set", weekly["portfolio_note"])
         self.assertEqual(ledger["scan_status"], "incomplete")
-        self.assertEqual(ledger["universe"], {"total": 20, "tokens": 10, "equities": 10})
+        self.assertEqual(ledger["universe"], {"total": 24, "tokens": 12, "equities": 12})
         self.assertEqual(ledger["outcomes"], {
             "qualified": 0,
-            "watch": 5,
-            "economic_rejection": 9,
+            "watch": 6,
+            "economic_rejection": 11,
             "portfolio_concentration": 1,
-            "evidence_blocked": 5,
+            "evidence_blocked": 6,
         })
-        self.assertEqual(len(ledger["candidates"]), 20)
+        self.assertEqual(len(ledger["candidates"]), 24)
         for status, expected in ledger["outcomes"].items():
             if status == "qualified":
                 continue
@@ -167,8 +167,8 @@ class WeeklyIdeasFreshnessTests(unittest.TestCase):
         self.assertIn("No trade was placed.", ledger["notes"])
 
         rendered = generate.weekly_scan_presentation(generate.load_weekly_ideas())
-        self.assertEqual(rendered["label"], "Incomplete · Nov 30")
-        self.assertIn("20 candidates were reviewed", rendered["empty_message"])
+        self.assertEqual(rendered["label"], "Incomplete · Dec 7")
+        self.assertIn("24 candidates were reviewed", rendered["empty_message"])
         self.assertNotEqual(
             rendered["empty_message"],
             "Nothing new. No verified scan is completed. No claim has been made.",
