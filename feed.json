@@ -2,139 +2,134 @@
   "ok": true,
   "status": "partial",
   "diagnostics": {
-    "attemptedAt": "2026-12-07T21:15:30.509804+00:00",
+    "attemptedAt": "2026-12-07T23:00:33.420567+00:00",
     "provider": "FxTwitter public (free)",
     "identity": null,
     "accountsRequested": 16,
-    "accountsSucceeded": 12,
+    "accountsSucceeded": 13,
     "sources": {
       "zerohedge": {
         "ok": true,
-        "posts": 14,
-        "checkedAt": "2026-12-07T21:15:32.634517+00:00",
+        "posts": 15,
+        "checkedAt": "2026-12-07T23:00:37.534040+00:00",
         "error": null
       },
       "KobeissiLetter": {
         "ok": true,
         "posts": 19,
-        "checkedAt": "2026-12-07T21:15:36.696928+00:00",
+        "checkedAt": "2026-12-07T23:00:39.085822+00:00",
         "error": null
       },
       "BambroughKevin": {
         "ok": true,
-        "posts": 15,
-        "checkedAt": "2026-12-07T21:15:38.281700+00:00",
+        "posts": 14,
+        "checkedAt": "2026-12-07T23:00:42.229624+00:00",
         "error": null
       },
       "hkuppy": {
         "ok": true,
         "posts": 9,
-        "checkedAt": "2026-12-07T21:15:42.650401+00:00",
+        "checkedAt": "2026-12-07T23:00:44.978268+00:00",
         "error": null
       },
       "quakes99": {
-        "ok": true,
-        "posts": 3,
-        "checkedAt": "2026-12-07T21:15:44.328900+00:00",
-        "error": null
+        "ok": false,
+        "posts": 0,
+        "checkedAt": "2026-12-07T23:00:49.482134+00:00",
+        "error": {
+          "code": "HTTPError",
+          "detail": "Free provider unavailable"
+        }
       },
       "WatcherGuru": {
         "ok": true,
-        "posts": 12,
-        "checkedAt": "2026-12-07T21:15:46.029649+00:00",
+        "posts": 13,
+        "checkedAt": "2026-12-07T23:00:52.318820+00:00",
         "error": null
       },
       "nntaleb": {
-        "ok": true,
-        "posts": 12,
-        "checkedAt": "2026-12-07T21:15:48.370121+00:00",
-        "error": null
+        "ok": false,
+        "posts": 0,
+        "checkedAt": "2026-12-07T23:00:56.324034+00:00",
+        "error": {
+          "code": "HTTPError",
+          "detail": "Free provider unavailable"
+        }
       },
       "tferriss": {
         "ok": true,
-        "posts": 9,
-        "checkedAt": "2026-12-07T21:15:49.766570+00:00",
+        "posts": 8,
+        "checkedAt": "2026-12-07T23:00:58.563760+00:00",
         "error": null
       },
       "JohnPolomny": {
         "ok": true,
         "posts": 1,
-        "checkedAt": "2026-12-07T21:15:51.464003+00:00",
+        "checkedAt": "2026-12-07T23:01:02.075667+00:00",
         "error": null
       },
       "SantiagoAuFund": {
-        "ok": false,
-        "posts": 0,
-        "checkedAt": "2026-12-07T21:15:55.945051+00:00",
-        "error": {
-          "code": "HTTPError",
-          "detail": "Free provider unavailable"
-        }
+        "ok": true,
+        "posts": 5,
+        "checkedAt": "2026-12-07T23:01:05.651956+00:00",
+        "error": null
       },
       "BarbarianCap": {
         "ok": true,
         "posts": 7,
-        "checkedAt": "2026-12-07T21:15:58.947244+00:00",
+        "checkedAt": "2026-12-07T23:01:07.090076+00:00",
         "error": null
       },
       "JoshYoung": {
-        "ok": false,
-        "posts": 0,
-        "checkedAt": "2026-12-07T21:16:03.418515+00:00",
-        "error": {
-          "code": "HTTPError",
-          "detail": "Free provider unavailable"
-        }
+        "ok": true,
+        "posts": 9,
+        "checkedAt": "2026-12-07T23:01:09.385065+00:00",
+        "error": null
       },
       "wmiddelkoop": {
         "ok": true,
         "posts": 12,
-        "checkedAt": "2026-12-07T21:16:05.352968+00:00",
+        "checkedAt": "2026-12-07T23:01:11.087037+00:00",
         "error": null
       },
       "White_Rabbit_OG": {
-        "ok": true,
-        "posts": 13,
-        "checkedAt": "2026-12-07T21:16:09.395727+00:00",
-        "error": null
+        "ok": false,
+        "posts": 0,
+        "checkedAt": "2026-12-07T23:01:15.668424+00:00",
+        "error": {
+          "code": "HTTPError",
+          "detail": "Free provider unavailable"
+        }
       },
       "colonelhomsi": {
-        "ok": false,
-        "posts": 0,
-        "checkedAt": "2026-12-07T21:16:13.501939+00:00",
-        "error": {
-          "code": "HTTPError",
-          "detail": "Free provider unavailable"
-        }
+        "ok": true,
+        "posts": 15,
+        "checkedAt": "2026-12-07T23:01:17.445412+00:00",
+        "error": null
       },
       "HydroGraphInc": {
-        "ok": false,
-        "posts": 0,
-        "checkedAt": "2026-12-07T21:16:17.970287+00:00",
-        "error": {
-          "code": "HTTPError",
-          "detail": "Free provider unavailable"
-        }
+        "ok": true,
+        "posts": 19,
+        "checkedAt": "2026-12-07T23:01:20.224927+00:00",
+        "error": null
       }
     },
     "errors": [
-      "SantiagoAuFund",
-      "JoshYoung",
-      "colonelhomsi",
-      "HydroGraphInc"
+      "quakes99",
+      "nntaleb",
+      "White_Rabbit_OG"
     ],
     "status": "partial"
   },
-  "count": 9,
-  "accountsWithPosts": 9,
-  "fetchedAt": "2026-12-07T21:16:20.544443+00:00",
+  "count": 10,
+  "accountsWithPosts": 10,
+  "fetchedAt": "2026-12-07T23:01:22.870014+00:00",
   "windowHours": 24,
   "curation": "top12_engagement_no_economist",
   "errors": [
-    "SantiagoAuFund",
-    "JoshYoung",
-    "colonelhomsi",
-    "HydroGraphInc"
+    "quakes99",
+    "nntaleb",
+    "White_Rabbit_OG"
   ],
   "posts": [
     {
@@ -144,14 +139,14 @@
       "handle": "WatcherGuru",
       "createdAt": "2026-12-07T15:15:29+00:00",
       "createdAtMs": 1796656529000,
-      "likes": 8347,
-      "retweets": 829,
+      "likes": 8801,
+      "retweets": 866,
       "url": "https://x.com/WatcherGuru/status/2129957977448972506",
       "avatar": null,
       "slot": "engagement",
       "slot_order": 1,
-      "engagementScore": 9176,
-      "views": 422913,
+      "engagementScore": 9667,
+      "views": 448866,
       "media_url": "https://pbs.twimg.com/media/HY8hk-4b0AA2koh.jpg",
       "media_alt": "Attached post media"
     },
@@ -162,64 +157,32 @@
       "handle": "KobeissiLetter",
       "createdAt": "2026-12-07T02:06:35+00:00",
       "createdAtMs": 1796609195000,
-      "likes": 6977,
-      "retweets": 620,
+      "likes": 7059,
+      "retweets": 624,
       "url": "https://x.com/KobeissiLetter/status/2129759444279963841",
       "avatar": null,
       "slot": "engagement",
       "slot_order": 2,
-      "engagementScore": 7597,
-      "views": 768835,
+      "engagementScore": 7683,
+      "views": 781425,
       "media_url": "https://pbs.twimg.com/media/HY5uM-dXIAAONsw.jpg",
       "media_alt": "Attached post media"
     },
     {
-      "id": "2129977180277125242",
-      "text": "Ursula von der Leyen will be remembered for having *bullshitted her way* through Europe’s greatest relative peacetime decline since the Black Death.\n[Revised]",
-      "author": "nntaleb",
-      "handle": "nntaleb",
-      "createdAt": "2026-12-07T16:31:47+00:00",
-      "createdAtMs": 1796661107000,
-      "likes": 1778,
-      "retweets": 174,
-      "url": "https://x.com/nntaleb/status/2129977180277125242",
+      "id": "2130061287023673427",
+      "text": "*CHICAGO'S CREDIT RATING IS CUT TO BRINK OF JUNK BY FITCH",
+      "author": "zerohedge",
+      "handle": "zerohedge",
+      "createdAt": "2026-12-07T22:06:00+00:00",
+      "createdAtMs": 1796681160000,
+      "likes": 737,
+      "retweets": 83,
+      "url": "https://x.com/zerohedge/status/2130061287023673427",
       "avatar": null,
       "slot": "engagement",
       "slot_order": 3,
-      "engagementScore": 1952,
-      "views": 55605
-    },
-    {
-      "id": "2130024662776058156",
-      "text": "\"Hiding Like A Rat\": Daniel Penny Torches AOC's Silence On Subway Stomping Death https://www.zerohedge.com/political/hiding-rat-daniel-penny-torches-aocs-silence-subway-stomping-death?utm_source=x&utm_medium=social&utm_campaign=zerohedge&utm_content=auto-1135313",
-      "author": "zerohedge",
-      "handle": "zerohedge",
-      "createdAt": "2026-12-07T19:40:28+00:00",
-      "createdAtMs": 1796672428000,
-      "likes": 1219,
-      "retweets": 100,
-      "url": "https://x.com/zerohedge/status/2130024662776058156",
-      "avatar": null,
-      "slot": "engagement",
-      "slot_order": 4,
-      "engagementScore": 1319,
-      "views": 63755
-    },
-    {
-      "id": "2129710625399996698",
-      "text": "Old Dad ...",
-      "author": "wmiddelkoop",
-      "handle": "wmiddelkoop",
-      "createdAt": "2026-12-06T22:52:35+00:00",
-      "createdAtMs": 1796597555000,
-      "likes": 271,
-      "retweets": 14,
-      "url": "https://x.com/wmiddelkoop/status/2129710625399996698",
-      "avatar": null,
-      "slot": "engagement",
-      "slot_order": 5,
-      "engagementScore": 285,
-      "views": 27999
+      "engagementScore": 820,
+      "views": 59641
     },
     {
       "id": "2129716646830870684",
@@ -228,15 +191,51 @@
       "handle": "tferriss",
       "createdAt": "2026-12-06T23:16:31+00:00",
       "createdAtMs": 1796598991000,
-      "likes": 260,
-      "retweets": 8,
+      "likes": 269,
+      "retweets": 10,
       "url": "https://x.com/tferriss/status/2129716646830870684",
       "avatar": null,
       "slot": "engagement",
-      "slot_order": 6,
-      "engagementScore": 268,
-      "views": 51172,
+      "slot_order": 4,
+      "engagementScore": 279,
+      "views": 55819,
       "media_url": "https://pbs.twimg.com/media/HY5GMwdWsAARFPQ.jpg",
+      "media_alt": "Attached post media"
+    },
+    {
+      "id": "2129724644290605462",
+      "text": "In your opinion, is this mostly right, half and half, or mostly wrong…?",
+      "author": "SantiagoAuFund",
+      "handle": "SantiagoAuFund",
+      "createdAt": "2026-12-06T23:48:18+00:00",
+      "createdAtMs": 1796600898000,
+      "likes": 223,
+      "retweets": 12,
+      "url": "https://x.com/SantiagoAuFund/status/2129724644290605462",
+      "avatar": null,
+      "slot": "engagement",
+      "slot_order": 5,
+      "engagementScore": 235,
+      "views": 65694,
+      "media_url": "https://pbs.twimg.com/media/HY5NRt7WYAAOKWh.jpg?name=orig",
+      "media_alt": "Attached post media"
+    },
+    {
+      "id": "2129713186169364991",
+      "text": "And the Winner is ...",
+      "author": "wmiddelkoop",
+      "handle": "wmiddelkoop",
+      "createdAt": "2026-12-06T23:02:46+00:00",
+      "createdAtMs": 1796598166000,
+      "likes": 198,
+      "retweets": 20,
+      "url": "https://x.com/wmiddelkoop/status/2129713186169364991",
+      "avatar": null,
+      "slot": "engagement",
+      "slot_order": 6,
+      "engagementScore": 218,
+      "views": 34578,
+      "media_url": "https://pbs.twimg.com/media/HY3sLlzWEAAoAgX?format=jpg&name=small",
       "media_alt": "Attached post media"
     },
     {
@@ -246,31 +245,49 @@
       "handle": "hkuppy",
       "createdAt": "2026-12-07T15:51:09+00:00",
       "createdAtMs": 1796658669000,
-      "likes": 104,
+      "likes": 106,
       "retweets": 2,
       "url": "https://x.com/hkuppy/status/2129966955784462770",
       "avatar": null,
       "slot": "engagement",
       "slot_order": 7,
-      "engagementScore": 106,
-      "views": 11122
+      "engagementScore": 108,
+      "views": 11871
     },
     {
-      "id": "2130026906913480821",
-      "text": "⚡️ #Uranium #mining #stocks continue to trade near deeply oversold 52-week lows, yet since they were trading at 52-week highs back in January the Long-term #U3O8 price has risen +$9.50 (+11%) to a new nominal all-time high of $98.50/lb, 8 new #Nuclear reactors have come online, 16 more have launched construction for a 40-year high of 82 now being built, 18 more have entered the planned construction pipeline while another 36 reactors have been proposed for construction globally.📈⚛️⛽️🤠🐂",
-      "author": "quakes99",
-      "handle": "quakes99",
-      "createdAt": "2026-12-07T19:49:23+00:00",
-      "createdAtMs": 1796672963000,
-      "likes": 34,
-      "retweets": 10,
-      "url": "https://x.com/quakes99/status/2130026906913480821",
+      "id": "2130041587057213471",
+      "text": "The hits keep coming",
+      "author": "JoshYoung",
+      "handle": "JoshYoung",
+      "createdAt": "2026-12-07T20:47:43+00:00",
+      "createdAtMs": 1796676463000,
+      "likes": 79,
+      "retweets": 3,
+      "url": "https://x.com/JoshYoung/status/2130041587057213471",
       "avatar": null,
       "slot": "engagement",
       "slot_order": 8,
-      "engagementScore": 44,
-      "views": 2325,
-      "media_url": "https://pbs.twimg.com/media/HY9d2evbkAAAT63.png?name=orig",
+      "engagementScore": 82,
+      "views": 4227,
+      "media_url": "https://pbs.twimg.com/media/HY9kzmyXQAAUGTt?format=png&name=small",
+      "media_alt": "Attached post media"
+    },
+    {
+      "id": "2129997844983799808",
+      "text": "The aftermath of Geran strike in Bila Tserkva, in Kiev region..",
+      "author": "colonelhomsi",
+      "handle": "colonelhomsi",
+      "createdAt": "2026-12-07T17:53:54+00:00",
+      "createdAtMs": 1796666034000,
+      "likes": 43,
+      "retweets": 9,
+      "url": "https://x.com/colonelhomsi/status/2129997844983799808",
+      "avatar": null,
+      "slot": "engagement",
+      "slot_order": 9,
+      "engagementScore": 52,
+      "views": 1173,
+      "media_url": "https://pbs.twimg.com/media/HY9FqkcW4AAjgcq.png?name=orig",
       "media_alt": "Attached post media"
     },
     {
@@ -280,14 +297,14 @@
       "handle": "BarbarianCap",
       "createdAt": "2026-12-07T00:03:56+00:00",
       "createdAtMs": 1796601836000,
-      "likes": 38,
+      "likes": 42,
       "retweets": 1,
       "url": "https://x.com/BarbarianCap/status/2129728579101434107",
       "avatar": null,
       "slot": "engagement",
-      "slot_order": 9,
-      "engagementScore": 39,
-      "views": 11317
+      "slot_order": 10,
+      "engagementScore": 43,
+      "views": 12103
     }
   ]
 }
