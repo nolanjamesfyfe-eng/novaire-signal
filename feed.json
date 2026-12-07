@@ -2,7 +2,7 @@
   "ok": true,
   "status": "partial",
   "diagnostics": {
-    "attemptedAt": "2026-12-06T00:50:27.825542+00:00",
+    "attemptedAt": "2026-12-07T00:20:41.894394+00:00",
     "provider": "FxTwitter public (free)",
     "identity": null,
     "accountsRequested": 16,
@@ -11,7 +11,7 @@
       "zerohedge": {
         "ok": false,
         "posts": 0,
-        "checkedAt": "2026-12-06T00:50:31.510462+00:00",
+        "checkedAt": "2026-12-07T00:20:45.848563+00:00",
         "error": {
           "code": "HTTPError",
           "detail": "Free provider unavailable"
@@ -19,239 +19,269 @@
       },
       "KobeissiLetter": {
         "ok": true,
-        "posts": 17,
-        "checkedAt": "2026-12-06T00:50:33.771903+00:00",
+        "posts": 18,
+        "checkedAt": "2026-12-07T00:20:48.142153+00:00",
         "error": null
       },
       "BambroughKevin": {
         "ok": false,
         "posts": 0,
-        "checkedAt": "2026-12-06T00:50:37.782424+00:00",
+        "checkedAt": "2026-12-07T00:20:52.256295+00:00",
         "error": {
           "code": "HTTPError",
           "detail": "Free provider unavailable"
         }
       },
       "hkuppy": {
+        "ok": true,
+        "posts": 8,
+        "checkedAt": "2026-12-07T00:20:56.935173+00:00",
+        "error": null
+      },
+      "quakes99": {
         "ok": false,
         "posts": 0,
-        "checkedAt": "2026-12-06T00:50:42.077454+00:00",
+        "checkedAt": "2026-12-07T00:21:01.062679+00:00",
         "error": {
           "code": "HTTPError",
           "detail": "Free provider unavailable"
         }
       },
-      "quakes99": {
-        "ok": true,
-        "posts": 2,
-        "checkedAt": "2026-12-06T00:50:44.426562+00:00",
-        "error": null
-      },
       "WatcherGuru": {
         "ok": true,
-        "posts": 12,
-        "checkedAt": "2026-12-06T00:50:45.967510+00:00",
+        "posts": 13,
+        "checkedAt": "2026-12-07T00:21:02.772555+00:00",
         "error": null
       },
       "nntaleb": {
-        "ok": true,
-        "posts": 12,
-        "checkedAt": "2026-12-06T00:50:50.360965+00:00",
-        "error": null
+        "ok": false,
+        "posts": 0,
+        "checkedAt": "2026-12-07T00:21:06.979096+00:00",
+        "error": {
+          "code": "HTTPError",
+          "detail": "Free provider unavailable"
+        }
       },
       "tferriss": {
         "ok": true,
         "posts": 6,
-        "checkedAt": "2026-12-06T00:50:52.489961+00:00",
+        "checkedAt": "2026-12-07T00:21:09.470158+00:00",
         "error": null
       },
       "JohnPolomny": {
         "ok": true,
         "posts": 1,
-        "checkedAt": "2026-12-06T00:50:54.344426+00:00",
+        "checkedAt": "2026-12-07T00:21:10.957732+00:00",
         "error": null
       },
       "SantiagoAuFund": {
-        "ok": false,
-        "posts": 0,
-        "checkedAt": "2026-12-06T00:50:58.406096+00:00",
-        "error": {
-          "code": "HTTPError",
-          "detail": "Free provider unavailable"
-        }
+        "ok": true,
+        "posts": 6,
+        "checkedAt": "2026-12-07T00:21:13.001863+00:00",
+        "error": null
       },
       "BarbarianCap": {
         "ok": true,
-        "posts": 14,
-        "checkedAt": "2026-12-06T00:50:59.684934+00:00",
+        "posts": 4,
+        "checkedAt": "2026-12-07T00:21:14.320571+00:00",
         "error": null
       },
       "JoshYoung": {
         "ok": true,
-        "posts": 6,
-        "checkedAt": "2026-12-06T00:51:02.776868+00:00",
+        "posts": 9,
+        "checkedAt": "2026-12-07T00:21:17.731189+00:00",
         "error": null
       },
       "wmiddelkoop": {
-        "ok": true,
-        "posts": 16,
-        "checkedAt": "2026-12-06T00:51:05.261789+00:00",
-        "error": null
+        "ok": false,
+        "posts": 0,
+        "checkedAt": "2026-12-07T00:21:21.895122+00:00",
+        "error": {
+          "code": "HTTPError",
+          "detail": "Free provider unavailable"
+        }
       },
       "White_Rabbit_OG": {
-        "ok": true,
-        "posts": 13,
-        "checkedAt": "2026-12-06T00:51:07.051887+00:00",
-        "error": null
+        "ok": false,
+        "posts": 0,
+        "checkedAt": "2026-12-07T00:21:25.984157+00:00",
+        "error": {
+          "code": "HTTPError",
+          "detail": "Free provider unavailable"
+        }
       },
       "colonelhomsi": {
-        "ok": false,
-        "posts": 0,
-        "checkedAt": "2026-12-06T00:51:11.138936+00:00",
-        "error": {
-          "code": "HTTPError",
-          "detail": "Free provider unavailable"
-        }
+        "ok": true,
+        "posts": 14,
+        "checkedAt": "2026-12-07T00:21:27.223350+00:00",
+        "error": null
       },
       "HydroGraphInc": {
-        "ok": false,
-        "posts": 0,
-        "checkedAt": "2026-12-06T00:51:15.249644+00:00",
-        "error": {
-          "code": "HTTPError",
-          "detail": "Free provider unavailable"
-        }
+        "ok": true,
+        "posts": 19,
+        "checkedAt": "2026-12-07T00:21:31.456501+00:00",
+        "error": null
       }
     },
     "errors": [
       "zerohedge",
       "BambroughKevin",
-      "hkuppy",
-      "SantiagoAuFund",
-      "colonelhomsi",
-      "HydroGraphInc"
+      "quakes99",
+      "nntaleb",
+      "wmiddelkoop",
+      "White_Rabbit_OG"
     ],
     "status": "partial"
   },
-  "count": 6,
-  "accountsWithPosts": 6,
-  "fetchedAt": "2026-12-06T00:51:16.566399+00:00",
+  "count": 8,
+  "accountsWithPosts": 8,
+  "fetchedAt": "2026-12-07T00:21:33.633805+00:00",
   "windowHours": 24,
   "curation": "top12_engagement_no_economist",
   "errors": [
     "zerohedge",
     "BambroughKevin",
-    "hkuppy",
-    "SantiagoAuFund",
-    "colonelhomsi",
-    "HydroGraphInc"
+    "quakes99",
+    "nntaleb",
+    "wmiddelkoop",
+    "White_Rabbit_OG"
   ],
   "posts": [
     {
-      "id": "2129044588325183870",
-      "text": "The prevailing narrative is now:\n\n1. Nvidia is an accounting fraud and \"the next Enron\"\n\n2. Crypto is going to zero because AI will render it useless\n\n3. US Congress is going to ban AI because it is so dangerous\n\n4. The entire AI industry is being propped up by circular financing\n\n5. The private credit market is a ticking time bomb\n\n6. AI will break modern encryption and compromise the global financial system\n\nThis is the definition of panic.\n\nRationality is alpha in this environment.",
-      "author": "KobeissiLetter",
-      "handle": "KobeissiLetter",
-      "createdAt": "2026-12-05T02:46:00+00:00",
-      "createdAtMs": 1796438760000,
-      "likes": 18432,
-      "retweets": 1845,
-      "url": "https://x.com/KobeissiLetter/status/2129044588325183870",
+      "id": "2129486562828099982",
+      "text": "JUST IN: Elon Musk agrees Bitcoin is \"extremely safe.\"",
+      "author": "WatcherGuru",
+      "handle": "WatcherGuru",
+      "createdAt": "2026-12-06T08:02:15+00:00",
+      "createdAtMs": 1796544135000,
+      "likes": 14163,
+      "retweets": 1206,
+      "url": "https://x.com/WatcherGuru/status/2129486562828099982",
       "avatar": null,
       "slot": "engagement",
       "slot_order": 1,
-      "engagementScore": 20277,
-      "views": 1397569,
-      "media_url": "https://pbs.twimg.com/media/HYvrbrDXgAANo-u.jpg",
-      "media_alt": "Attached post media"
+      "engagementScore": 15369,
+      "views": 674552
     },
     {
-      "id": "2129063282417742315",
-      "text": "JUST IN: Binance founder CZ says \"Bitcoin will stay.\"\n\n\"At the next ATH, people will say, oh that guy is so lucky to have gotten into crypto early.\"",
-      "author": "WatcherGuru",
-      "handle": "WatcherGuru",
-      "createdAt": "2026-12-05T04:00:17+00:00",
-      "createdAtMs": 1796443217000,
-      "likes": 6661,
-      "retweets": 519,
-      "url": "https://x.com/WatcherGuru/status/2129063282417742315",
+      "id": "2129612832513953822",
+      "text": "BREAKING: Major US stock exchanges will officially begin 23-hour trading, 5 days a week, tonight at 9 PM ET.\n\nBoth the Nasdaq and NYSE Arca will transition to the new trading schedule.\n\nThis includes just a 1-hour daily pause from 8 PM to 9 PM ET during the trading week.",
+      "author": "KobeissiLetter",
+      "handle": "KobeissiLetter",
+      "createdAt": "2026-12-06T16:24:00+00:00",
+      "createdAtMs": 1796574240000,
+      "likes": 12401,
+      "retweets": 1275,
+      "url": "https://x.com/KobeissiLetter/status/2129612832513953822",
       "avatar": null,
       "slot": "engagement",
       "slot_order": 2,
-      "engagementScore": 7180,
-      "views": 394172,
-      "media_url": "https://pbs.twimg.com/media/HYvzxa-WMAAgtRW.jpg?name=orig",
+      "engagementScore": 13676,
+      "views": 1328879,
+      "media_url": "https://pbs.twimg.com/media/HY3swAYWEAA1TUj.jpg",
       "media_alt": "Attached post media"
     },
     {
-      "id": "2129169546124693775",
-      "text": "Ursula von der Leyen will be remembered for having presided over Europe’s greatest relative peacetime decline since the Black Death.",
-      "author": "nntaleb",
-      "handle": "nntaleb",
-      "createdAt": "2026-12-05T11:02:32+00:00",
-      "createdAtMs": 1796468552000,
-      "likes": 5797,
-      "retweets": 715,
-      "url": "https://x.com/nntaleb/status/2129169546124693775",
+      "id": "2129599347499131180",
+      "text": "Trump: the Federal Reserve is begging for a deal 😂",
+      "author": "JoshYoung",
+      "handle": "JoshYoung",
+      "createdAt": "2026-12-06T15:30:25+00:00",
+      "createdAtMs": 1796571025000,
+      "likes": 217,
+      "retweets": 12,
+      "url": "https://x.com/JoshYoung/status/2129599347499131180",
       "avatar": null,
       "slot": "engagement",
       "slot_order": 3,
-      "engagementScore": 6512,
-      "views": 191600
+      "engagementScore": 229,
+      "views": 9810,
+      "media_url": "https://pbs.twimg.com/media/HY3bIEJW8AA6p-X?format=jpg&name=small",
+      "media_alt": "Attached post media"
     },
     {
-      "id": "2129057289906634922",
-      "text": "The real glut is in news stories about potential future oil gluts",
-      "author": "JoshYoung",
-      "handle": "JoshYoung",
-      "createdAt": "2026-12-05T03:36:28+00:00",
-      "createdAtMs": 1796441788000,
-      "likes": 202,
-      "retweets": 13,
-      "url": "https://x.com/JoshYoung/status/2129057289906634922",
+      "id": "2129620885724446984",
+      "text": "“SOFR is desperate to make a deal…”🤣",
+      "author": "hkuppy",
+      "handle": "hkuppy",
+      "createdAt": "2026-12-06T16:56:00+00:00",
+      "createdAtMs": 1796576160000,
+      "likes": 194,
+      "retweets": 4,
+      "url": "https://x.com/hkuppy/status/2129620885724446984",
       "avatar": null,
       "slot": "engagement",
       "slot_order": 4,
-      "engagementScore": 215,
-      "views": 10806,
-      "media_url": "https://pbs.twimg.com/media/HYvuUkdX0AAlFST.jpg?name=orig",
-      "media_alt": "Attached post media"
+      "engagementScore": 198,
+      "views": 23550
     },
     {
-      "id": "2129160480140800364",
-      "text": "Probably True ...",
-      "author": "wmiddelkoop",
-      "handle": "wmiddelkoop",
-      "createdAt": "2026-12-05T10:26:31+00:00",
-      "createdAtMs": 1796466391000,
-      "likes": 123,
-      "retweets": 11,
-      "url": "https://x.com/wmiddelkoop/status/2129160480140800364",
+      "id": "2129681569803649475",
+      "text": "This is how Ukrainian war veteran Andriy Khomiak who lost both his legs climbs his way home after the power goes out. His child helps him!",
+      "author": "colonelhomsi",
+      "handle": "colonelhomsi",
+      "createdAt": "2026-12-06T20:57:08+00:00",
+      "createdAtMs": 1796590628000,
+      "likes": 32,
+      "retweets": 10,
+      "url": "https://x.com/colonelhomsi/status/2129681569803649475",
       "avatar": null,
       "slot": "engagement",
       "slot_order": 5,
-      "engagementScore": 134,
-      "views": 19822,
-      "media_url": "https://pbs.twimg.com/media/HYujPfVX0AAzkUc?format=jpg&name=small",
-      "media_alt": "Attached post media"
+      "engagementScore": 42,
+      "views": 1389
     },
     {
-      "id": "2129292496044020069",
-      "text": "narrative violation",
-      "author": "BarbarianCap",
-      "handle": "BarbarianCap",
-      "createdAt": "2026-12-05T19:11:06+00:00",
-      "createdAtMs": 1796497866000,
-      "likes": 38,
-      "retweets": 4,
-      "url": "https://x.com/BarbarianCap/status/2129292496044020069",
+      "id": "2129724644290605462",
+      "text": "In your opinion, is this mostly right, half and half, or mostly wrong…?",
+      "author": "SantiagoAuFund",
+      "handle": "SantiagoAuFund",
+      "createdAt": "2026-12-06T23:48:18+00:00",
+      "createdAtMs": 1796600898000,
+      "likes": 37,
+      "retweets": 1,
+      "url": "https://x.com/SantiagoAuFund/status/2129724644290605462",
       "avatar": null,
       "slot": "engagement",
       "slot_order": 6,
-      "engagementScore": 42,
-      "views": 2833,
-      "media_url": "https://pbs.twimg.com/media/HYyu6E3WYAEWywP?format=jpg&name=small",
+      "engagementScore": 38,
+      "views": 7895,
+      "media_url": "https://pbs.twimg.com/media/HY5NRt7WYAAOKWh.jpg?name=orig",
       "media_alt": "Attached post media"
+    },
+    {
+      "id": "2129716646830870684",
+      "text": "Please enjoy my full conversation with @JasonFried. 🙌 \n\nJason is the co-founder and CEO of @37signals, makers of Basecamp and HEY.",
+      "author": "tferriss",
+      "handle": "tferriss",
+      "createdAt": "2026-12-06T23:16:31+00:00",
+      "createdAtMs": 1796598991000,
+      "likes": 22,
+      "retweets": 2,
+      "url": "https://x.com/tferriss/status/2129716646830870684",
+      "avatar": null,
+      "slot": "engagement",
+      "slot_order": 7,
+      "engagementScore": 24,
+      "views": 7970,
+      "media_url": "https://pbs.twimg.com/media/HY5GMwdWsAARFPQ.jpg",
+      "media_alt": "Attached post media"
+    },
+    {
+      "id": "2129589955768848859",
+      "text": "not unusual btw \nrecently was in a situation where a man screamed at an elderly Hassidic man \"I kill Jews\"",
+      "author": "BarbarianCap",
+      "handle": "BarbarianCap",
+      "createdAt": "2026-12-06T14:53:05+00:00",
+      "createdAtMs": 1796568785000,
+      "likes": 22,
+      "retweets": 0,
+      "url": "https://x.com/BarbarianCap/status/2129589955768848859",
+      "avatar": null,
+      "slot": "engagement",
+      "slot_order": 8,
+      "engagementScore": 22,
+      "views": 4059
     }
   ]
 }
