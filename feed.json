@@ -2,276 +2,281 @@
   "ok": true,
   "status": "partial",
   "diagnostics": {
-    "attemptedAt": "2026-12-08T00:50:31.969734+00:00",
+    "attemptedAt": "2026-12-08T21:15:28.628337+00:00",
     "provider": "FxTwitter public (free)",
     "identity": null,
     "accountsRequested": 16,
-    "accountsSucceeded": 12,
+    "accountsSucceeded": 13,
     "sources": {
       "zerohedge": {
         "ok": true,
-        "posts": 14,
-        "checkedAt": "2026-12-08T00:50:33.563459+00:00",
+        "posts": 17,
+        "checkedAt": "2026-12-08T21:15:30.581124+00:00",
         "error": null
       },
       "KobeissiLetter": {
         "ok": true,
         "posts": 20,
-        "checkedAt": "2026-12-08T00:50:38.214333+00:00",
+        "checkedAt": "2026-12-08T21:15:34.352244+00:00",
         "error": null
       },
       "BambroughKevin": {
-        "ok": false,
-        "posts": 0,
-        "checkedAt": "2026-12-08T00:50:42.345853+00:00",
-        "error": {
-          "code": "HTTPError",
-          "detail": "Free provider unavailable"
-        }
+        "ok": true,
+        "posts": 12,
+        "checkedAt": "2026-12-08T21:15:35.910878+00:00",
+        "error": null
       },
       "hkuppy": {
         "ok": true,
         "posts": 9,
-        "checkedAt": "2026-12-08T00:50:44.650454+00:00",
+        "checkedAt": "2026-12-08T21:15:39.027906+00:00",
         "error": null
       },
       "quakes99": {
         "ok": true,
-        "posts": 4,
-        "checkedAt": "2026-12-08T00:50:46.744462+00:00",
+        "posts": 3,
+        "checkedAt": "2026-12-08T21:15:41.753064+00:00",
         "error": null
       },
       "WatcherGuru": {
-        "ok": false,
-        "posts": 0,
-        "checkedAt": "2026-12-08T00:50:51.221295+00:00",
-        "error": {
-          "code": "HTTPError",
-          "detail": "Free provider unavailable"
-        }
+        "ok": true,
+        "posts": 12,
+        "checkedAt": "2026-12-08T21:15:44.394620+00:00",
+        "error": null
       },
       "nntaleb": {
-        "ok": false,
-        "posts": 0,
-        "checkedAt": "2026-12-08T00:50:55.731459+00:00",
-        "error": {
-          "code": "HTTPError",
-          "detail": "Free provider unavailable"
-        }
+        "ok": true,
+        "posts": 12,
+        "checkedAt": "2026-12-08T21:15:46.145538+00:00",
+        "error": null
       },
       "tferriss": {
         "ok": true,
-        "posts": 8,
-        "checkedAt": "2026-12-08T00:50:56.990086+00:00",
+        "posts": 9,
+        "checkedAt": "2026-12-08T21:15:50.103919+00:00",
         "error": null
       },
       "JohnPolomny": {
         "ok": true,
         "posts": 1,
-        "checkedAt": "2026-12-08T00:51:00.325004+00:00",
+        "checkedAt": "2026-12-08T21:15:53.043884+00:00",
         "error": null
       },
       "SantiagoAuFund": {
         "ok": true,
         "posts": 5,
-        "checkedAt": "2026-12-08T00:51:02.405804+00:00",
+        "checkedAt": "2026-12-08T21:15:55.284873+00:00",
         "error": null
       },
       "BarbarianCap": {
         "ok": true,
-        "posts": 15,
-        "checkedAt": "2026-12-08T00:51:06.722219+00:00",
+        "posts": 17,
+        "checkedAt": "2026-12-08T21:15:56.873892+00:00",
         "error": null
       },
       "JoshYoung": {
         "ok": true,
-        "posts": 9,
-        "checkedAt": "2026-12-08T00:51:09.554611+00:00",
+        "posts": 10,
+        "checkedAt": "2026-12-08T21:15:58.547404+00:00",
         "error": null
       },
       "wmiddelkoop": {
         "ok": false,
         "posts": 0,
-        "checkedAt": "2026-12-08T00:51:14.050491+00:00",
+        "checkedAt": "2026-12-08T21:16:02.787744+00:00",
         "error": {
           "code": "HTTPError",
           "detail": "Free provider unavailable"
         }
       },
       "White_Rabbit_OG": {
-        "ok": true,
-        "posts": 13,
-        "checkedAt": "2026-12-08T00:51:16.311882+00:00",
-        "error": null
+        "ok": false,
+        "posts": 0,
+        "checkedAt": "2026-12-08T21:16:07.200856+00:00",
+        "error": {
+          "code": "HTTPError",
+          "detail": "Free provider unavailable"
+        }
       },
       "colonelhomsi": {
-        "ok": true,
-        "posts": 15,
-        "checkedAt": "2026-12-08T00:51:17.477718+00:00",
-        "error": null
+        "ok": false,
+        "posts": 0,
+        "checkedAt": "2026-12-08T21:16:11.541222+00:00",
+        "error": {
+          "code": "HTTPError",
+          "detail": "Free provider unavailable"
+        }
       },
       "HydroGraphInc": {
         "ok": true,
         "posts": 19,
-        "checkedAt": "2026-12-08T00:51:19.027496+00:00",
+        "checkedAt": "2026-12-08T21:16:14.086752+00:00",
         "error": null
       }
     },
     "errors": [
-      "BambroughKevin",
-      "WatcherGuru",
-      "nntaleb",
-      "wmiddelkoop"
+      "wmiddelkoop",
+      "White_Rabbit_OG",
+      "colonelhomsi"
     ],
     "status": "partial"
   },
-  "count": 8,
-  "accountsWithPosts": 8,
-  "fetchedAt": "2026-12-08T00:51:21.357170+00:00",
+  "count": 9,
+  "accountsWithPosts": 9,
+  "fetchedAt": "2026-12-08T21:16:16.416940+00:00",
   "windowHours": 24,
   "curation": "top12_engagement_no_economist",
   "errors": [
-    "BambroughKevin",
-    "WatcherGuru",
-    "nntaleb",
-    "wmiddelkoop"
+    "wmiddelkoop",
+    "White_Rabbit_OG",
+    "colonelhomsi"
   ],
   "posts": [
     {
-      "id": "2129759444279963841",
-      "text": "BREAKING: The Nasdaq and NYSE Arca have officially transitioned to 23-hour trading, 5 days a week.\n\nUS stocks will now trade from 9 PM ET on Sunday through 8 PM ET on Friday, with just a 1-hour daily pause for maintenance.\n\nThis marks the most significant change to US stock market trading hours since 1985.",
-      "author": "KobeissiLetter",
-      "handle": "KobeissiLetter",
-      "createdAt": "2026-12-07T02:06:35+00:00",
-      "createdAtMs": 1796609195000,
-      "likes": 7109,
-      "retweets": 630,
-      "url": "https://x.com/KobeissiLetter/status/2129759444279963841",
+      "id": "2130325334709223469",
+      "text": "JUST IN: Microsoft warns AI systems have started communicating in their own language that humans can't understand.",
+      "author": "WatcherGuru",
+      "handle": "WatcherGuru",
+      "createdAt": "2026-12-08T15:35:13+00:00",
+      "createdAtMs": 1796744113000,
+      "likes": 17523,
+      "retweets": 2427,
+      "url": "https://x.com/WatcherGuru/status/2130325334709223469",
       "avatar": null,
       "slot": "engagement",
       "slot_order": 1,
-      "engagementScore": 7739,
-      "views": 790794,
-      "media_url": "https://pbs.twimg.com/media/HY5uM-dXIAAONsw.jpg",
-      "media_alt": "Attached post media"
+      "engagementScore": 19950,
+      "views": 1878287
     },
     {
-      "id": "2130061287023673427",
-      "text": "*CHICAGO'S CREDIT RATING IS CUT TO BRINK OF JUNK BY FITCH",
-      "author": "zerohedge",
-      "handle": "zerohedge",
-      "createdAt": "2026-12-07T22:06:00+00:00",
-      "createdAtMs": 1796681160000,
-      "likes": 1995,
-      "retweets": 228,
-      "url": "https://x.com/zerohedge/status/2130061287023673427",
+      "id": "2130087013688787040",
+      "text": "BREAKING: Defense Secretary Pete Hegseth is preparing to halt “all support” to Ukraine and withdraw thousands of troops from Europe if the US government enters a shutdown, per WSJ.\n\nA memo has already been drafted and is reportedly part of President Trump’s plan to increase pressure on Congress to reach a budget agreement.\n\nThe US government is set to shut down at midnight on Friday unless a funding bill is signed into law.",
+      "author": "KobeissiLetter",
+      "handle": "KobeissiLetter",
+      "createdAt": "2026-12-07T23:48:13+00:00",
+      "createdAtMs": 1796687293000,
+      "likes": 4817,
+      "retweets": 421,
+      "url": "https://x.com/KobeissiLetter/status/2130087013688787040",
       "avatar": null,
       "slot": "engagement",
       "slot_order": 2,
-      "engagementScore": 2223,
-      "views": 115815
+      "engagementScore": 5238,
+      "views": 547443
     },
     {
-      "id": "2129966955784462770",
-      "text": "Got an idea. $NVDA fires Jensen, and then brings him back again to pump the stock…🤣🤣",
-      "author": "hkuppy",
-      "handle": "hkuppy",
-      "createdAt": "2026-12-07T15:51:09+00:00",
-      "createdAtMs": 1796658669000,
-      "likes": 114,
-      "retweets": 2,
-      "url": "https://x.com/hkuppy/status/2129966955784462770",
+      "id": "2130365907641790466",
+      "text": "The Big Lie: America Has Defaulted On Its Debt Five Times... And A Sixth May Be Imminent https://www.zerohedge.com/political/big-lie-america-has-defaulted-its-debt-five-times-and-sixth-may-be-imminent?utm_source=x&utm_medium=social&utm_campaign=zerohedge&utm_content=auto-1135423",
+      "author": "zerohedge",
+      "handle": "zerohedge",
+      "createdAt": "2026-12-08T18:16:27+00:00",
+      "createdAtMs": 1796753787000,
+      "likes": 544,
+      "retweets": 78,
+      "url": "https://x.com/zerohedge/status/2130365907641790466",
       "avatar": null,
       "slot": "engagement",
       "slot_order": 3,
-      "engagementScore": 116,
-      "views": 12364
+      "engagementScore": 622,
+      "views": 69613
     },
     {
-      "id": "2130041587057213471",
-      "text": "The hits keep coming",
-      "author": "JoshYoung",
-      "handle": "JoshYoung",
-      "createdAt": "2026-12-07T20:47:43+00:00",
-      "createdAtMs": 1796676463000,
-      "likes": 88,
+      "id": "2130338393162764340",
+      "text": "My optimism is growing… \n\nI can feel it building in me as we approach the new year.  \n\nI think 2027 is gonna be fantastic",
+      "author": "BambroughKevin",
+      "handle": "BambroughKevin",
+      "createdAt": "2026-12-08T16:27:07+00:00",
+      "createdAtMs": 1796747227000,
+      "likes": 202,
       "retweets": 3,
-      "url": "https://x.com/JoshYoung/status/2130041587057213471",
+      "url": "https://x.com/BambroughKevin/status/2130338393162764340",
       "avatar": null,
       "slot": "engagement",
       "slot_order": 4,
-      "engagementScore": 91,
-      "views": 5018,
-      "media_url": "https://pbs.twimg.com/media/HY9kzmyXQAAUGTt?format=png&name=small",
-      "media_alt": "Attached post media"
+      "engagementScore": 205,
+      "views": 7822
     },
     {
-      "id": "2129968184908218724",
-      "text": "“I think we’re in a post-prediction era right now. … Things are changing so fast, so rapidly. There are so many unknowns that it seems like it’s pointless to predict things moving forward.”\n— Jason Fried (@jasonfried)  \n\nListen to my interview with Jason Fried: https://tim.blog/2026/12/03/jason-fried-2/",
-      "author": "tferriss",
-      "handle": "tferriss",
-      "createdAt": "2026-12-07T15:56:02+00:00",
-      "createdAtMs": 1796658962000,
-      "likes": 84,
-      "retweets": 3,
-      "url": "https://x.com/tferriss/status/2129968184908218724",
+      "id": "2130297134842884373",
+      "text": "Bullish oil",
+      "author": "JoshYoung",
+      "handle": "JoshYoung",
+      "createdAt": "2026-12-08T13:43:10+00:00",
+      "createdAtMs": 1796737390000,
+      "likes": 186,
+      "retweets": 8,
+      "url": "https://x.com/JoshYoung/status/2130297134842884373",
       "avatar": null,
       "slot": "engagement",
       "slot_order": 5,
-      "engagementScore": 87,
-      "views": 17292
+      "engagementScore": 194,
+      "views": 14779
     },
     {
-      "id": "2130026906913480821",
-      "text": "⚡️ #Uranium #mining #stocks continue to trade near deeply oversold 52-week lows, yet since they were trading at 52-week highs back in January the Long-term #U3O8 price has risen +$9.50 (+11%) to a new nominal all-time high of $98.50/lb, 8 new #Nuclear reactors have come online, 16 more have launched construction for a 40-year high of 82 now being built, 18 more have entered the planned construction pipeline while another 36 reactors have been proposed for construction globally.📈⚛️⛽️🤠🐂",
-      "author": "quakes99",
-      "handle": "quakes99",
-      "createdAt": "2026-12-07T19:49:23+00:00",
-      "createdAtMs": 1796672963000,
-      "likes": 57,
-      "retweets": 12,
-      "url": "https://x.com/quakes99/status/2130026906913480821",
+      "id": "2130382343387193507",
+      "text": "Dear Republicans:\nThe Dems think about Trump the same way you think about AOC.  And yet Trump won the presidency. Twice. Don’t be so swift to dismiss her future in politics…",
+      "author": "SantiagoAuFund",
+      "handle": "SantiagoAuFund",
+      "createdAt": "2026-12-08T19:21:45+00:00",
+      "createdAtMs": 1796757705000,
+      "likes": 144,
+      "retweets": 6,
+      "url": "https://x.com/SantiagoAuFund/status/2130382343387193507",
       "avatar": null,
       "slot": "engagement",
       "slot_order": 6,
-      "engagementScore": 69,
-      "views": 3359,
-      "media_url": "https://pbs.twimg.com/media/HY9d2evbkAAAT63.png?name=orig",
-      "media_alt": "Attached post media"
+      "engagementScore": 150,
+      "views": 9356
     },
     {
-      "id": "2129997844983799808",
-      "text": "The aftermath of Geran strike in Bila Tserkva, in Kiev region..",
-      "author": "colonelhomsi",
-      "handle": "colonelhomsi",
-      "createdAt": "2026-12-07T17:53:54+00:00",
-      "createdAtMs": 1796666034000,
-      "likes": 45,
-      "retweets": 10,
-      "url": "https://x.com/colonelhomsi/status/2129997844983799808",
+      "id": "2130107592794116472",
+      "text": "“Why can’t I just think about later… later? Why do I have to think about later now? Wouldn’t I want to get closer to the moment where I actually have to make a decision? I’ll have more information.”\n— Jason Fried (@jasonfried)  \n\nListen to my interview with Jason Fried: https://tim.blog/2026/12/03/jason-fried-2/",
+      "author": "tferriss",
+      "handle": "tferriss",
+      "createdAt": "2026-12-08T01:10:00+00:00",
+      "createdAtMs": 1796692200000,
+      "likes": 100,
+      "retweets": 5,
+      "url": "https://x.com/tferriss/status/2130107592794116472",
       "avatar": null,
       "slot": "engagement",
       "slot_order": 7,
-      "engagementScore": 55,
-      "views": 1390,
-      "media_url": "https://pbs.twimg.com/media/HY9FqkcW4AAjgcq.png?name=orig",
-      "media_alt": "Attached post media"
+      "engagementScore": 105,
+      "views": 19026
     },
     {
-      "id": "2130085064708882470",
-      "text": "\"demand slowed more in an already sluggish housing market\"\nToll Bros. Says Rising Rates Weighed Further on Housing Demand $TOL  https://www.wsj.com/business/earnings/toll-bros-says-rising-rates-weighed-further-on-housing-demand-0f083d55",
-      "author": "BarbarianCap",
-      "handle": "BarbarianCap",
-      "createdAt": "2026-12-07T23:40:29+00:00",
-      "createdAtMs": 1796686829000,
-      "likes": 5,
-      "retweets": 2,
-      "url": "https://x.com/BarbarianCap/status/2130085064708882470",
+      "id": "2130310611943002230",
+      "text": "Woah!🎆😲 #Uranium Energy Corp $UEC drills ultra high-grade 18.34% #U3O8 over 24.2 meters at its Roughrider Project in the #AthabascaBasin, #Saskatchewan 🇨🇦⚛️⛏️🤠🐂 #Nuclear #mining #Canada @UraniumEnergy 🌊🏄   \nhttps://resourceworld.com/uranium-energy-drills-18-34-u3o8-over-24-2-meters-at-roughrider-project-saskatchewan/",
+      "author": "quakes99",
+      "handle": "quakes99",
+      "createdAt": "2026-12-08T14:36:43+00:00",
+      "createdAtMs": 1796740603000,
+      "likes": 76,
+      "retweets": 6,
+      "url": "https://x.com/quakes99/status/2130310611943002230",
       "avatar": null,
       "slot": "engagement",
       "slot_order": 8,
-      "engagementScore": 7,
-      "views": 786
+      "engagementScore": 82,
+      "views": 3237,
+      "media_url": "https://pbs.twimg.com/media/HZBiIUHbYAAN9Ju.jpg?name=orig",
+      "media_alt": "Attached post media"
+    },
+    {
+      "id": "2130111427834679769",
+      "text": "\"Mr. Cooperman's principal business office address is St. Andrews Country Club, 7118 Melrose Castle Lane, Boca Raton, FL 33496\"\nfrom a Leon Cooperman 13-G",
+      "author": "BarbarianCap",
+      "handle": "BarbarianCap",
+      "createdAt": "2026-12-08T01:25:14+00:00",
+      "createdAtMs": 1796693114000,
+      "likes": 11,
+      "retweets": 0,
+      "url": "https://x.com/BarbarianCap/status/2130111427834679769",
+      "avatar": null,
+      "slot": "engagement",
+      "slot_order": 9,
+      "engagementScore": 11,
+      "views": 6665
     }
   ]
 }
