@@ -2,152 +2,141 @@
   "ok": true,
   "status": "partial",
   "diagnostics": {
-    "attemptedAt": "2026-12-08T21:15:28.628337+00:00",
+    "attemptedAt": "2026-12-08T23:00:39.552646+00:00",
     "provider": "FxTwitter public (free)",
     "identity": null,
     "accountsRequested": 16,
-    "accountsSucceeded": 13,
+    "accountsSucceeded": 12,
     "sources": {
       "zerohedge": {
         "ok": true,
-        "posts": 17,
-        "checkedAt": "2026-12-08T21:15:30.581124+00:00",
+        "posts": 14,
+        "checkedAt": "2026-12-08T23:00:41.769932+00:00",
         "error": null
       },
       "KobeissiLetter": {
         "ok": true,
         "posts": 20,
-        "checkedAt": "2026-12-08T21:15:34.352244+00:00",
+        "checkedAt": "2026-12-08T23:00:44.949105+00:00",
         "error": null
       },
       "BambroughKevin": {
         "ok": true,
         "posts": 12,
-        "checkedAt": "2026-12-08T21:15:35.910878+00:00",
+        "checkedAt": "2026-12-08T23:00:48.357907+00:00",
         "error": null
       },
       "hkuppy": {
         "ok": true,
         "posts": 9,
-        "checkedAt": "2026-12-08T21:15:39.027906+00:00",
+        "checkedAt": "2026-12-08T23:00:51.856927+00:00",
         "error": null
       },
       "quakes99": {
         "ok": true,
         "posts": 3,
-        "checkedAt": "2026-12-08T21:15:41.753064+00:00",
+        "checkedAt": "2026-12-08T23:00:54.863460+00:00",
         "error": null
       },
       "WatcherGuru": {
-        "ok": true,
-        "posts": 12,
-        "checkedAt": "2026-12-08T21:15:44.394620+00:00",
-        "error": null
+        "ok": false,
+        "posts": 0,
+        "checkedAt": "2026-12-08T23:01:02.831413+00:00",
+        "error": {
+          "code": "HTTPError",
+          "detail": "Free provider unavailable"
+        }
       },
       "nntaleb": {
-        "ok": true,
-        "posts": 12,
-        "checkedAt": "2026-12-08T21:15:46.145538+00:00",
-        "error": null
+        "ok": false,
+        "posts": 0,
+        "checkedAt": "2026-12-08T23:01:07.228450+00:00",
+        "error": {
+          "code": "HTTPError",
+          "detail": "Free provider unavailable"
+        }
       },
       "tferriss": {
         "ok": true,
         "posts": 9,
-        "checkedAt": "2026-12-08T21:15:50.103919+00:00",
+        "checkedAt": "2026-12-08T23:01:11.396004+00:00",
         "error": null
       },
       "JohnPolomny": {
         "ok": true,
         "posts": 1,
-        "checkedAt": "2026-12-08T21:15:53.043884+00:00",
+        "checkedAt": "2026-12-08T23:01:13.931689+00:00",
         "error": null
       },
       "SantiagoAuFund": {
-        "ok": true,
-        "posts": 5,
-        "checkedAt": "2026-12-08T21:15:55.284873+00:00",
-        "error": null
+        "ok": false,
+        "posts": 0,
+        "checkedAt": "2026-12-08T23:01:18.277477+00:00",
+        "error": {
+          "code": "HTTPError",
+          "detail": "Free provider unavailable"
+        }
       },
       "BarbarianCap": {
         "ok": true,
         "posts": 17,
-        "checkedAt": "2026-12-08T21:15:56.873892+00:00",
+        "checkedAt": "2026-12-08T23:01:20.045571+00:00",
         "error": null
       },
       "JoshYoung": {
-        "ok": true,
-        "posts": 10,
-        "checkedAt": "2026-12-08T21:15:58.547404+00:00",
-        "error": null
+        "ok": false,
+        "posts": 0,
+        "checkedAt": "2026-12-08T23:01:24.307518+00:00",
+        "error": {
+          "code": "HTTPError",
+          "detail": "Free provider unavailable"
+        }
       },
       "wmiddelkoop": {
-        "ok": false,
-        "posts": 0,
-        "checkedAt": "2026-12-08T21:16:02.787744+00:00",
-        "error": {
-          "code": "HTTPError",
-          "detail": "Free provider unavailable"
-        }
+        "ok": true,
+        "posts": 6,
+        "checkedAt": "2026-12-08T23:01:27.068168+00:00",
+        "error": null
       },
       "White_Rabbit_OG": {
-        "ok": false,
-        "posts": 0,
-        "checkedAt": "2026-12-08T21:16:07.200856+00:00",
-        "error": {
-          "code": "HTTPError",
-          "detail": "Free provider unavailable"
-        }
+        "ok": true,
+        "posts": 13,
+        "checkedAt": "2026-12-08T23:01:28.301136+00:00",
+        "error": null
       },
       "colonelhomsi": {
-        "ok": false,
-        "posts": 0,
-        "checkedAt": "2026-12-08T21:16:11.541222+00:00",
-        "error": {
-          "code": "HTTPError",
-          "detail": "Free provider unavailable"
-        }
+        "ok": true,
+        "posts": 15,
+        "checkedAt": "2026-12-08T23:01:29.470567+00:00",
+        "error": null
       },
       "HydroGraphInc": {
         "ok": true,
         "posts": 19,
-        "checkedAt": "2026-12-08T21:16:14.086752+00:00",
+        "checkedAt": "2026-12-08T23:01:32.230926+00:00",
         "error": null
       }
     },
     "errors": [
-      "wmiddelkoop",
-      "White_Rabbit_OG",
-      "colonelhomsi"
+      "WatcherGuru",
+      "nntaleb",
+      "SantiagoAuFund",
+      "JoshYoung"
     ],
     "status": "partial"
   },
-  "count": 9,
-  "accountsWithPosts": 9,
-  "fetchedAt": "2026-12-08T21:16:16.416940+00:00",
+  "count": 7,
+  "accountsWithPosts": 7,
+  "fetchedAt": "2026-12-08T23:01:34.446569+00:00",
   "windowHours": 24,
   "curation": "top12_engagement_no_economist",
   "errors": [
-    "wmiddelkoop",
-    "White_Rabbit_OG",
-    "colonelhomsi"
+    "WatcherGuru",
+    "nntaleb",
+    "SantiagoAuFund",
+    "JoshYoung"
   ],
   "posts": [
-    {
-      "id": "2130325334709223469",
-      "text": "JUST IN: Microsoft warns AI systems have started communicating in their own language that humans can't understand.",
-      "author": "WatcherGuru",
-      "handle": "WatcherGuru",
-      "createdAt": "2026-12-08T15:35:13+00:00",
-      "createdAtMs": 1796744113000,
-      "likes": 17523,
-      "retweets": 2427,
-      "url": "https://x.com/WatcherGuru/status/2130325334709223469",
-      "avatar": null,
-      "slot": "engagement",
-      "slot_order": 1,
-      "engagementScore": 19950,
-      "views": 1878287
-    },
     {
       "id": "2130087013688787040",
       "text": "BREAKING: Defense Secretary Pete Hegseth is preparing to halt “all support” to Ukraine and withdraw thousands of troops from Europe if the US government enters a shutdown, per WSJ.\n\nA memo has already been drafted and is reportedly part of President Trump’s plan to increase pressure on Congress to reach a budget agreement.\n\nThe US government is set to shut down at midnight on Friday unless a funding bill is signed into law.",
@@ -155,30 +144,30 @@
       "handle": "KobeissiLetter",
       "createdAt": "2026-12-07T23:48:13+00:00",
       "createdAtMs": 1796687293000,
-      "likes": 4817,
-      "retweets": 421,
+      "likes": 4863,
+      "retweets": 422,
       "url": "https://x.com/KobeissiLetter/status/2130087013688787040",
       "avatar": null,
       "slot": "engagement",
-      "slot_order": 2,
-      "engagementScore": 5238,
-      "views": 547443
+      "slot_order": 1,
+      "engagementScore": 5285,
+      "views": 555617
     },
     {
-      "id": "2130365907641790466",
-      "text": "The Big Lie: America Has Defaulted On Its Debt Five Times... And A Sixth May Be Imminent https://www.zerohedge.com/political/big-lie-america-has-defaulted-its-debt-five-times-and-sixth-may-be-imminent?utm_source=x&utm_medium=social&utm_campaign=zerohedge&utm_content=auto-1135423",
+      "id": "2130424435429474465",
+      "text": "Bitcoin crashes and burns on orchestrated cryptography panic: crickets\n\nJPM stock dumps on fears banks will also be hit by hacks: Anthropic immediately bans Claude from work on breaking cryptography",
       "author": "zerohedge",
       "handle": "zerohedge",
-      "createdAt": "2026-12-08T18:16:27+00:00",
-      "createdAtMs": 1796753787000,
-      "likes": 544,
-      "retweets": 78,
-      "url": "https://x.com/zerohedge/status/2130365907641790466",
+      "createdAt": "2026-12-08T22:09:01+00:00",
+      "createdAtMs": 1796767741000,
+      "likes": 1386,
+      "retweets": 108,
+      "url": "https://x.com/zerohedge/status/2130424435429474465",
       "avatar": null,
       "slot": "engagement",
-      "slot_order": 3,
-      "engagementScore": 622,
-      "views": 69613
+      "slot_order": 2,
+      "engagementScore": 1494,
+      "views": 84230
     },
     {
       "id": "2130338393162764340",
@@ -187,46 +176,14 @@
       "handle": "BambroughKevin",
       "createdAt": "2026-12-08T16:27:07+00:00",
       "createdAtMs": 1796747227000,
-      "likes": 202,
-      "retweets": 3,
+      "likes": 250,
+      "retweets": 4,
       "url": "https://x.com/BambroughKevin/status/2130338393162764340",
       "avatar": null,
       "slot": "engagement",
-      "slot_order": 4,
-      "engagementScore": 205,
-      "views": 7822
-    },
-    {
-      "id": "2130297134842884373",
-      "text": "Bullish oil",
-      "author": "JoshYoung",
-      "handle": "JoshYoung",
-      "createdAt": "2026-12-08T13:43:10+00:00",
-      "createdAtMs": 1796737390000,
-      "likes": 186,
-      "retweets": 8,
-      "url": "https://x.com/JoshYoung/status/2130297134842884373",
-      "avatar": null,
-      "slot": "engagement",
-      "slot_order": 5,
-      "engagementScore": 194,
-      "views": 14779
-    },
-    {
-      "id": "2130382343387193507",
-      "text": "Dear Republicans:\nThe Dems think about Trump the same way you think about AOC.  And yet Trump won the presidency. Twice. Don’t be so swift to dismiss her future in politics…",
-      "author": "SantiagoAuFund",
-      "handle": "SantiagoAuFund",
-      "createdAt": "2026-12-08T19:21:45+00:00",
-      "createdAtMs": 1796757705000,
-      "likes": 144,
-      "retweets": 6,
-      "url": "https://x.com/SantiagoAuFund/status/2130382343387193507",
-      "avatar": null,
-      "slot": "engagement",
-      "slot_order": 6,
-      "engagementScore": 150,
-      "views": 9356
+      "slot_order": 3,
+      "engagementScore": 254,
+      "views": 10598
     },
     {
       "id": "2130107592794116472",
@@ -240,26 +197,42 @@
       "url": "https://x.com/tferriss/status/2130107592794116472",
       "avatar": null,
       "slot": "engagement",
-      "slot_order": 7,
+      "slot_order": 4,
       "engagementScore": 105,
-      "views": 19026
+      "views": 19509
     },
     {
-      "id": "2130310611943002230",
-      "text": "Woah!🎆😲 #Uranium Energy Corp $UEC drills ultra high-grade 18.34% #U3O8 over 24.2 meters at its Roughrider Project in the #AthabascaBasin, #Saskatchewan 🇨🇦⚛️⛏️🤠🐂 #Nuclear #mining #Canada @UraniumEnergy 🌊🏄   \nhttps://resourceworld.com/uranium-energy-drills-18-34-u3o8-over-24-2-meters-at-roughrider-project-saskatchewan/",
-      "author": "quakes99",
-      "handle": "quakes99",
-      "createdAt": "2026-12-08T14:36:43+00:00",
-      "createdAtMs": 1796740603000,
-      "likes": 76,
-      "retweets": 6,
-      "url": "https://x.com/quakes99/status/2130310611943002230",
+      "id": "2130180135579959660",
+      "text": "‘PwC - Nvidia's auditors - are now in a tight spot. They must investigate and report on Nvidia's procedures and controls based on their review of the facts. But just as important - or even more so - their report will be written with their own survival and self-interest front and center. As I said, no one wants to be the next Arthur Anderson. \n\nSo expect their review of Nvidia's procedures and controls to be especially withering and damaging.\n\nIn that vein, their report won’t be a series of suggested improvements politely phrased for the board and management to implement. My guess is it will read almost like an indictment’",
+      "author": "wmiddelkoop",
+      "handle": "wmiddelkoop",
+      "createdAt": "2026-12-08T05:58:15+00:00",
+      "createdAtMs": 1796709495000,
+      "likes": 88,
+      "retweets": 10,
+      "url": "https://x.com/wmiddelkoop/status/2130180135579959660",
       "avatar": null,
       "slot": "engagement",
-      "slot_order": 8,
-      "engagementScore": 82,
-      "views": 3237,
-      "media_url": "https://pbs.twimg.com/media/HZBiIUHbYAAN9Ju.jpg?name=orig",
+      "slot_order": 5,
+      "engagementScore": 98,
+      "views": 13603
+    },
+    {
+      "id": "2130395951374450896",
+      "text": "Boom!💥📰 Board of Directors of Canadian-owned Westinghouse (Cameco/Brookfield🇨🇦) approves submission of offer to build 2 x AP1000® reactors in #SaudiArabia for a 2.3GW inauguration of the Kingdom's #Nuclear Power Plant Program🇸🇦🇨🇦🇺🇸⚛️🏗️👷🤠🐂 #Uranium 🏄 https://info.westinghousenuclear.com/news/westinghouse-board-of-directors-approves-ap1000-indicative-offer-for-saudi-arabia",
+      "author": "quakes99",
+      "handle": "quakes99",
+      "createdAt": "2026-12-08T20:15:50+00:00",
+      "createdAtMs": 1796760950000,
+      "likes": 60,
+      "retweets": 5,
+      "url": "https://x.com/quakes99/status/2130395951374450896",
+      "avatar": null,
+      "slot": "engagement",
+      "slot_order": 6,
+      "engagementScore": 65,
+      "views": 3289,
+      "media_url": "https://pbs.twimg.com/media/HZCu7AUa0AA_MiX.jpg?name=orig",
       "media_alt": "Attached post media"
     },
     {
@@ -274,9 +247,9 @@
       "url": "https://x.com/BarbarianCap/status/2130111427834679769",
       "avatar": null,
       "slot": "engagement",
-      "slot_order": 9,
+      "slot_order": 7,
       "engagementScore": 11,
-      "views": 6665
+      "views": 6714
     }
   ]
 }
