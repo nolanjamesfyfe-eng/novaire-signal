@@ -1,167 +1,173 @@
 {
   "ok": true,
-  "status": "partial",
+  "status": "ok",
   "diagnostics": {
-    "attemptedAt": "2026-12-09T21:15:30.900794+00:00",
+    "attemptedAt": "2026-12-09T23:00:38.013325+00:00",
     "provider": "FxTwitter public (free)",
     "identity": null,
     "accountsRequested": 16,
-    "accountsSucceeded": 10,
+    "accountsSucceeded": 16,
     "sources": {
       "zerohedge": {
-        "ok": false,
-        "posts": 0,
-        "checkedAt": "2026-12-09T21:15:34.613011+00:00",
-        "error": {
-          "code": "HTTPError",
-          "detail": "Free provider unavailable"
-        }
+        "ok": true,
+        "posts": 18,
+        "checkedAt": "2026-12-09T23:00:40.380582+00:00",
+        "error": null
       },
       "KobeissiLetter": {
         "ok": true,
         "posts": 19,
-        "checkedAt": "2026-12-09T21:15:37.229618+00:00",
+        "checkedAt": "2026-12-09T23:00:41.885837+00:00",
         "error": null
       },
       "BambroughKevin": {
         "ok": true,
-        "posts": 13,
-        "checkedAt": "2026-12-09T21:15:40.873819+00:00",
+        "posts": 12,
+        "checkedAt": "2026-12-09T23:00:43.272284+00:00",
         "error": null
       },
       "hkuppy": {
-        "ok": false,
-        "posts": 0,
-        "checkedAt": "2026-12-09T21:15:45.036025+00:00",
-        "error": {
-          "code": "HTTPError",
-          "detail": "Free provider unavailable"
-        }
+        "ok": true,
+        "posts": 8,
+        "checkedAt": "2026-12-09T23:00:45.364683+00:00",
+        "error": null
       },
       "quakes99": {
         "ok": true,
-        "posts": 5,
-        "checkedAt": "2026-12-09T21:15:48.760046+00:00",
+        "posts": 6,
+        "checkedAt": "2026-12-09T23:00:48.760686+00:00",
         "error": null
       },
       "WatcherGuru": {
-        "ok": false,
-        "posts": 0,
-        "checkedAt": "2026-12-09T21:15:52.995161+00:00",
-        "error": {
-          "code": "HTTPError",
-          "detail": "Free provider unavailable"
-        }
+        "ok": true,
+        "posts": 15,
+        "checkedAt": "2026-12-09T23:00:53.573986+00:00",
+        "error": null
       },
       "nntaleb": {
-        "ok": false,
-        "posts": 0,
-        "checkedAt": "2026-12-09T21:15:57.067604+00:00",
-        "error": {
-          "code": "HTTPError",
-          "detail": "Free provider unavailable"
-        }
+        "ok": true,
+        "posts": 13,
+        "checkedAt": "2026-12-09T23:00:55.595961+00:00",
+        "error": null
       },
       "tferriss": {
         "ok": true,
         "posts": 9,
-        "checkedAt": "2026-12-09T21:15:59.581047+00:00",
+        "checkedAt": "2026-12-09T23:00:59.051182+00:00",
         "error": null
       },
       "JohnPolomny": {
         "ok": true,
         "posts": 1,
-        "checkedAt": "2026-12-09T21:16:01.353466+00:00",
+        "checkedAt": "2026-12-09T23:01:00.567234+00:00",
         "error": null
       },
       "SantiagoAuFund": {
         "ok": true,
         "posts": 12,
-        "checkedAt": "2026-12-09T21:16:03.219271+00:00",
+        "checkedAt": "2026-12-09T23:01:02.148835+00:00",
         "error": null
       },
       "BarbarianCap": {
         "ok": true,
         "posts": 18,
-        "checkedAt": "2026-12-09T21:16:05.390775+00:00",
+        "checkedAt": "2026-12-09T23:01:04.848581+00:00",
         "error": null
       },
       "JoshYoung": {
-        "ok": false,
-        "posts": 0,
-        "checkedAt": "2026-12-09T21:16:09.785593+00:00",
-        "error": {
-          "code": "HTTPError",
-          "detail": "Free provider unavailable"
-        }
+        "ok": true,
+        "posts": 10,
+        "checkedAt": "2026-12-09T23:01:09.518608+00:00",
+        "error": null
       },
       "wmiddelkoop": {
-        "ok": false,
-        "posts": 0,
-        "checkedAt": "2026-12-09T21:16:14.055700+00:00",
-        "error": {
-          "code": "HTTPError",
-          "detail": "Free provider unavailable"
-        }
+        "ok": true,
+        "posts": 9,
+        "checkedAt": "2026-12-09T23:01:12.319538+00:00",
+        "error": null
       },
       "White_Rabbit_OG": {
         "ok": true,
         "posts": 13,
-        "checkedAt": "2026-12-09T21:16:15.244048+00:00",
+        "checkedAt": "2026-12-09T23:01:13.629230+00:00",
         "error": null
       },
       "colonelhomsi": {
         "ok": true,
         "posts": 15,
-        "checkedAt": "2026-12-09T21:16:17.230106+00:00",
+        "checkedAt": "2026-12-09T23:01:16.332433+00:00",
         "error": null
       },
       "HydroGraphInc": {
         "ok": true,
         "posts": 19,
-        "checkedAt": "2026-12-09T21:16:18.739274+00:00",
+        "checkedAt": "2026-12-09T23:01:17.473908+00:00",
         "error": null
       }
     },
-    "errors": [
-      "zerohedge",
-      "hkuppy",
-      "WatcherGuru",
-      "nntaleb",
-      "JoshYoung",
-      "wmiddelkoop"
-    ],
-    "status": "partial"
+    "errors": [],
+    "status": "ok"
   },
-  "count": 7,
-  "accountsWithPosts": 7,
-  "fetchedAt": "2026-12-09T21:16:20.635639+00:00",
+  "count": 12,
+  "accountsWithPosts": 12,
+  "fetchedAt": "2026-12-09T23:01:21.617680+00:00",
   "windowHours": 24,
   "curation": "top12_engagement_no_economist",
-  "errors": [
-    "zerohedge",
-    "hkuppy",
-    "WatcherGuru",
-    "nntaleb",
-    "JoshYoung",
-    "wmiddelkoop"
-  ],
+  "errors": [],
   "posts": [
     {
-      "id": "2130497685920546990",
-      "text": "BREAKING: President Trump’s aide, Natalie Harp, emailed members of the Federal Reserve’s Board of Governors over the weekend, conveying a message from Trump demanding they lower interest rates, per CNBC.\n\nWhen asked about the email, a White House official responded: \"The Fed is totally political. They should know the facts.\"\n\nThis comes less than 24 hours before the Fed is expected to raise rates by 25 basis points.",
-      "author": "KobeissiLetter",
-      "handle": "KobeissiLetter",
-      "createdAt": "2026-12-09T03:00:05+00:00",
-      "createdAtMs": 1796785205000,
-      "likes": 5301,
-      "retweets": 522,
-      "url": "https://x.com/KobeissiLetter/status/2130497685920546990",
+      "id": "2130739275889287343",
+      "text": "BREAKING: 🇺🇸 Federal Reserve raises interest rates by 25bps.",
+      "author": "WatcherGuru",
+      "handle": "WatcherGuru",
+      "createdAt": "2026-12-09T19:00:05+00:00",
+      "createdAtMs": 1796842805000,
+      "likes": 7586,
+      "retweets": 807,
+      "url": "https://x.com/WatcherGuru/status/2130739275889287343",
       "avatar": null,
       "slot": "engagement",
       "slot_order": 1,
-      "engagementScore": 5823,
-      "views": 1108791
+      "engagementScore": 8393,
+      "views": 746141,
+      "media_url": "https://pbs.twimg.com/media/HZHpoqnWEAAEh5x.jpg",
+      "media_alt": "Attached post media"
+    },
+    {
+      "id": "2130785187923390976",
+      "text": "You can't make this up:\n\nAt 4:40 PM ET, Nvidia, $NVDA, published its widely anticipated, delayed 10-Q filing.\n\nSeconds later, Bloomberg published a headline stating \"Jensen Huang resigns as President and CEO on November 11, 2026.\"\n\nThe headline was summarizing a section of the 10-Q which detailed the situation over the last few weeks.\n\nHowever, traders initially interpreted the headline to mean that Jensen Huang had resigned AGAIN.\n\nThis sent $NVDA down -7%, erasing -$225 billion in market cap, before surging +11% from its low 3 minutes later, adding back +$340 billion in market cap.\n\nThat's a $565 billion swing in a matter of minutes because of a misinterpreted headline.\n\nAbsolutely insane.",
+      "author": "KobeissiLetter",
+      "handle": "KobeissiLetter",
+      "createdAt": "2026-12-09T22:02:31+00:00",
+      "createdAtMs": 1796853751000,
+      "likes": 5226,
+      "retweets": 528,
+      "url": "https://x.com/KobeissiLetter/status/2130785187923390976",
+      "avatar": null,
+      "slot": "engagement",
+      "slot_order": 2,
+      "engagementScore": 5754,
+      "views": 453701,
+      "media_url": "https://pbs.twimg.com/media/HZIQkCiWIAAcZxG.jpg?name=orig",
+      "media_alt": "Attached post media"
+    },
+    {
+      "id": "2130780119945855438",
+      "text": "NVIDIA FILES 10-Q",
+      "author": "zerohedge",
+      "handle": "zerohedge",
+      "createdAt": "2026-12-09T21:42:23+00:00",
+      "createdAtMs": 1796852543000,
+      "likes": 1028,
+      "retweets": 80,
+      "url": "https://x.com/zerohedge/status/2130780119945855438",
+      "avatar": null,
+      "slot": "engagement",
+      "slot_order": 3,
+      "engagementScore": 1108,
+      "views": 167031,
+      "media_url": "https://pbs.twimg.com/media/HZINx7UboAAeyeX.png",
+      "media_alt": "Attached post media"
     },
     {
       "id": "2130485627414327538",
@@ -170,14 +176,32 @@
       "handle": "SantiagoAuFund",
       "createdAt": "2026-12-09T02:12:10+00:00",
       "createdAtMs": 1796782330000,
-      "likes": 584,
-      "retweets": 20,
+      "likes": 600,
+      "retweets": 22,
       "url": "https://x.com/SantiagoAuFund/status/2130485627414327538",
       "avatar": null,
       "slot": "engagement",
-      "slot_order": 2,
-      "engagementScore": 604,
-      "views": 43924
+      "slot_order": 4,
+      "engagementScore": 622,
+      "views": 45055
+    },
+    {
+      "id": "2130516946756030838",
+      "text": "That's odd. \n\nWe were told there were substantial flows of oil out of the Strait of Hormuz.\n\nSo what is this?",
+      "author": "JoshYoung",
+      "handle": "JoshYoung",
+      "createdAt": "2026-12-09T04:16:37+00:00",
+      "createdAtMs": 1796789797000,
+      "likes": 394,
+      "retweets": 25,
+      "url": "https://x.com/JoshYoung/status/2130516946756030838",
+      "avatar": null,
+      "slot": "engagement",
+      "slot_order": 5,
+      "engagementScore": 419,
+      "views": 20372,
+      "media_url": "https://pbs.twimg.com/media/HY944mpWoAEIdeL.jpg",
+      "media_alt": "Attached post media"
     },
     {
       "id": "2130683101135470848",
@@ -186,14 +210,30 @@
       "handle": "BambroughKevin",
       "createdAt": "2026-12-09T15:16:52+00:00",
       "createdAtMs": 1796829412000,
-      "likes": 228,
-      "retweets": 20,
+      "likes": 247,
+      "retweets": 23,
       "url": "https://x.com/BambroughKevin/status/2130683101135470848",
       "avatar": null,
       "slot": "engagement",
-      "slot_order": 3,
-      "engagementScore": 248,
-      "views": 11231
+      "slot_order": 6,
+      "engagementScore": 270,
+      "views": 12387
+    },
+    {
+      "id": "2130636761185571153",
+      "text": "We expect the next short (COMEX/CRIMEX) Squeeze to happen in Platinum ..\n\nRelative record short position in paper-platinum-futures",
+      "author": "wmiddelkoop",
+      "handle": "wmiddelkoop",
+      "createdAt": "2026-12-09T12:12:43+00:00",
+      "createdAtMs": 1796818363000,
+      "likes": 245,
+      "retweets": 20,
+      "url": "https://x.com/wmiddelkoop/status/2130636761185571153",
+      "avatar": null,
+      "slot": "engagement",
+      "slot_order": 7,
+      "engagementScore": 265,
+      "views": 18883
     },
     {
       "id": "2130733383680397554",
@@ -202,14 +242,32 @@
       "handle": "tferriss",
       "createdAt": "2026-12-09T18:36:40+00:00",
       "createdAtMs": 1796841400000,
-      "likes": 171,
-      "retweets": 9,
+      "likes": 233,
+      "retweets": 15,
       "url": "https://x.com/tferriss/status/2130733383680397554",
       "avatar": null,
       "slot": "engagement",
-      "slot_order": 4,
-      "engagementScore": 180,
-      "views": 21784
+      "slot_order": 8,
+      "engagementScore": 248,
+      "views": 29622
+    },
+    {
+      "id": "2130592423931715623",
+      "text": "The event is postponed officially because of the riots (I suspect that it could also be because some people were shocked to discover that I wrote the introduction).",
+      "author": "nntaleb",
+      "handle": "nntaleb",
+      "createdAt": "2026-12-09T09:16:33+00:00",
+      "createdAtMs": 1796807793000,
+      "likes": 227,
+      "retweets": 15,
+      "url": "https://x.com/nntaleb/status/2130592423931715623",
+      "avatar": null,
+      "slot": "engagement",
+      "slot_order": 9,
+      "engagementScore": 242,
+      "views": 39854,
+      "media_url": "https://pbs.twimg.com/media/HYn03msWsAAi9RD?format=jpg&name=small",
+      "media_alt": "Attached post media"
     },
     {
       "id": "2130738228705763691",
@@ -218,14 +276,14 @@
       "handle": "quakes99",
       "createdAt": "2026-12-09T18:55:55+00:00",
       "createdAtMs": 1796842555000,
-      "likes": 63,
-      "retweets": 8,
+      "likes": 103,
+      "retweets": 20,
       "url": "https://x.com/quakes99/status/2130738228705763691",
       "avatar": null,
       "slot": "engagement",
-      "slot_order": 5,
-      "engagementScore": 71,
-      "views": 2764,
+      "slot_order": 10,
+      "engagementScore": 123,
+      "views": 3914,
       "media_url": "https://pbs.twimg.com/media/HZHnIGZb0AALpXv.jpg?name=orig",
       "media_alt": "Attached post media"
     },
@@ -236,14 +294,14 @@
       "handle": "colonelhomsi",
       "createdAt": "2026-12-09T00:33:07+00:00",
       "createdAtMs": 1796776387000,
-      "likes": 12,
+      "likes": 13,
       "retweets": 3,
       "url": "https://x.com/colonelhomsi/status/2130460701735154115",
       "avatar": null,
       "slot": "engagement",
-      "slot_order": 6,
-      "engagementScore": 15,
-      "views": 2730
+      "slot_order": 11,
+      "engagementScore": 16,
+      "views": 2784
     },
     {
       "id": "2130468420093374548",
@@ -257,9 +315,9 @@
       "url": "https://x.com/BarbarianCap/status/2130468420093374548",
       "avatar": null,
       "slot": "engagement",
-      "slot_order": 7,
+      "slot_order": 12,
       "engagementScore": 13,
-      "views": 2080,
+      "views": 2109,
       "media_url": "https://pbs.twimg.com/media/HZDxsYRWgAAHdle.png?name=orig",
       "media_alt": "Attached post media"
     }
