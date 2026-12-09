@@ -2,256 +2,266 @@
   "ok": true,
   "status": "partial",
   "diagnostics": {
-    "attemptedAt": "2026-12-09T00:50:29.229691+00:00",
+    "attemptedAt": "2026-12-09T21:15:30.900794+00:00",
     "provider": "FxTwitter public (free)",
     "identity": null,
     "accountsRequested": 16,
-    "accountsSucceeded": 12,
+    "accountsSucceeded": 10,
     "sources": {
       "zerohedge": {
-        "ok": true,
-        "posts": 13,
-        "checkedAt": "2026-12-09T00:50:35.708938+00:00",
-        "error": null
+        "ok": false,
+        "posts": 0,
+        "checkedAt": "2026-12-09T21:15:34.613011+00:00",
+        "error": {
+          "code": "HTTPError",
+          "detail": "Free provider unavailable"
+        }
       },
       "KobeissiLetter": {
-        "ok": false,
-        "posts": 0,
-        "checkedAt": "2026-12-09T00:50:41.116541+00:00",
-        "error": {
-          "code": "HTTPError",
-          "detail": "Free provider unavailable"
-        }
+        "ok": true,
+        "posts": 19,
+        "checkedAt": "2026-12-09T21:15:37.229618+00:00",
+        "error": null
       },
       "BambroughKevin": {
+        "ok": true,
+        "posts": 13,
+        "checkedAt": "2026-12-09T21:15:40.873819+00:00",
+        "error": null
+      },
+      "hkuppy": {
         "ok": false,
         "posts": 0,
-        "checkedAt": "2026-12-09T00:50:45.496226+00:00",
+        "checkedAt": "2026-12-09T21:15:45.036025+00:00",
         "error": {
           "code": "HTTPError",
           "detail": "Free provider unavailable"
         }
-      },
-      "hkuppy": {
-        "ok": true,
-        "posts": 9,
-        "checkedAt": "2026-12-09T00:50:48.163253+00:00",
-        "error": null
       },
       "quakes99": {
         "ok": true,
-        "posts": 3,
-        "checkedAt": "2026-12-09T00:50:50.584603+00:00",
+        "posts": 5,
+        "checkedAt": "2026-12-09T21:15:48.760046+00:00",
         "error": null
       },
       "WatcherGuru": {
-        "ok": true,
-        "posts": 12,
-        "checkedAt": "2026-12-09T00:50:52.914279+00:00",
-        "error": null
-      },
-      "nntaleb": {
-        "ok": true,
-        "posts": 12,
-        "checkedAt": "2026-12-09T00:50:56.259106+00:00",
-        "error": null
-      },
-      "tferriss": {
         "ok": false,
         "posts": 0,
-        "checkedAt": "2026-12-09T00:51:00.700766+00:00",
+        "checkedAt": "2026-12-09T21:15:52.995161+00:00",
         "error": {
           "code": "HTTPError",
           "detail": "Free provider unavailable"
         }
+      },
+      "nntaleb": {
+        "ok": false,
+        "posts": 0,
+        "checkedAt": "2026-12-09T21:15:57.067604+00:00",
+        "error": {
+          "code": "HTTPError",
+          "detail": "Free provider unavailable"
+        }
+      },
+      "tferriss": {
+        "ok": true,
+        "posts": 9,
+        "checkedAt": "2026-12-09T21:15:59.581047+00:00",
+        "error": null
       },
       "JohnPolomny": {
         "ok": true,
         "posts": 1,
-        "checkedAt": "2026-12-09T00:51:05.802582+00:00",
+        "checkedAt": "2026-12-09T21:16:01.353466+00:00",
         "error": null
       },
       "SantiagoAuFund": {
         "ok": true,
-        "posts": 5,
-        "checkedAt": "2026-12-09T00:51:09.709599+00:00",
+        "posts": 12,
+        "checkedAt": "2026-12-09T21:16:03.219271+00:00",
         "error": null
       },
       "BarbarianCap": {
         "ok": true,
-        "posts": 17,
-        "checkedAt": "2026-12-09T00:51:17.606639+00:00",
+        "posts": 18,
+        "checkedAt": "2026-12-09T21:16:05.390775+00:00",
         "error": null
       },
       "JoshYoung": {
-        "ok": true,
-        "posts": 10,
-        "checkedAt": "2026-12-09T00:51:19.085844+00:00",
-        "error": null
-      },
-      "wmiddelkoop": {
-        "ok": true,
-        "posts": 6,
-        "checkedAt": "2026-12-09T00:51:21.195295+00:00",
-        "error": null
-      },
-      "White_Rabbit_OG": {
-        "ok": true,
-        "posts": 13,
-        "checkedAt": "2026-12-09T00:51:24.101439+00:00",
-        "error": null
-      },
-      "colonelhomsi": {
         "ok": false,
         "posts": 0,
-        "checkedAt": "2026-12-09T00:51:28.523052+00:00",
+        "checkedAt": "2026-12-09T21:16:09.785593+00:00",
         "error": {
           "code": "HTTPError",
           "detail": "Free provider unavailable"
         }
       },
+      "wmiddelkoop": {
+        "ok": false,
+        "posts": 0,
+        "checkedAt": "2026-12-09T21:16:14.055700+00:00",
+        "error": {
+          "code": "HTTPError",
+          "detail": "Free provider unavailable"
+        }
+      },
+      "White_Rabbit_OG": {
+        "ok": true,
+        "posts": 13,
+        "checkedAt": "2026-12-09T21:16:15.244048+00:00",
+        "error": null
+      },
+      "colonelhomsi": {
+        "ok": true,
+        "posts": 15,
+        "checkedAt": "2026-12-09T21:16:17.230106+00:00",
+        "error": null
+      },
       "HydroGraphInc": {
         "ok": true,
         "posts": 19,
-        "checkedAt": "2026-12-09T00:51:30.070517+00:00",
+        "checkedAt": "2026-12-09T21:16:18.739274+00:00",
         "error": null
       }
     },
     "errors": [
-      "KobeissiLetter",
-      "BambroughKevin",
-      "tferriss",
-      "colonelhomsi"
+      "zerohedge",
+      "hkuppy",
+      "WatcherGuru",
+      "nntaleb",
+      "JoshYoung",
+      "wmiddelkoop"
     ],
     "status": "partial"
   },
   "count": 7,
   "accountsWithPosts": 7,
-  "fetchedAt": "2026-12-09T00:51:32.503986+00:00",
+  "fetchedAt": "2026-12-09T21:16:20.635639+00:00",
   "windowHours": 24,
   "curation": "top12_engagement_no_economist",
   "errors": [
-    "KobeissiLetter",
-    "BambroughKevin",
-    "tferriss",
-    "colonelhomsi"
+    "zerohedge",
+    "hkuppy",
+    "WatcherGuru",
+    "nntaleb",
+    "JoshYoung",
+    "wmiddelkoop"
   ],
   "posts": [
     {
-      "id": "2130325334709223469",
-      "text": "JUST IN: Microsoft warns AI systems have started communicating in their own language that humans can't understand.",
-      "author": "WatcherGuru",
-      "handle": "WatcherGuru",
-      "createdAt": "2026-12-08T15:35:13+00:00",
-      "createdAtMs": 1796744113000,
-      "likes": 20382,
-      "retweets": 2856,
-      "url": "https://x.com/WatcherGuru/status/2130325334709223469",
+      "id": "2130497685920546990",
+      "text": "BREAKING: President Trump’s aide, Natalie Harp, emailed members of the Federal Reserve’s Board of Governors over the weekend, conveying a message from Trump demanding they lower interest rates, per CNBC.\n\nWhen asked about the email, a White House official responded: \"The Fed is totally political. They should know the facts.\"\n\nThis comes less than 24 hours before the Fed is expected to raise rates by 25 basis points.",
+      "author": "KobeissiLetter",
+      "handle": "KobeissiLetter",
+      "createdAt": "2026-12-09T03:00:05+00:00",
+      "createdAtMs": 1796785205000,
+      "likes": 5301,
+      "retweets": 522,
+      "url": "https://x.com/KobeissiLetter/status/2130497685920546990",
       "avatar": null,
       "slot": "engagement",
       "slot_order": 1,
-      "engagementScore": 23238,
-      "views": 2421832
+      "engagementScore": 5823,
+      "views": 1108791
     },
     {
-      "id": "2130448222870962551",
-      "text": "Reap the whirlwind:\n\nSocial media postings about Cloudflare. surged in the past half hour. The number of financially oriented social media postings rose to 89, compared with the average of 17 during half hour periods in recent days: BBG",
-      "author": "zerohedge",
-      "handle": "zerohedge",
-      "createdAt": "2026-12-08T23:43:32+00:00",
-      "createdAtMs": 1796773412000,
-      "likes": 607,
-      "retweets": 45,
-      "url": "https://x.com/zerohedge/status/2130448222870962551",
+      "id": "2130485627414327538",
+      "text": "What are the chances Bessent and Warsh are actually already cooperating behind the scenes but are just disagreeing publicly bc Bessent cannot be seen to disagree with Trump?",
+      "author": "SantiagoAuFund",
+      "handle": "SantiagoAuFund",
+      "createdAt": "2026-12-09T02:12:10+00:00",
+      "createdAtMs": 1796782330000,
+      "likes": 584,
+      "retweets": 20,
+      "url": "https://x.com/SantiagoAuFund/status/2130485627414327538",
       "avatar": null,
       "slot": "engagement",
       "slot_order": 2,
-      "engagementScore": 652,
-      "views": 82740,
-      "media_url": "https://pbs.twimg.com/media/HZDgFS_XMAAAQq-.jpg",
-      "media_alt": "Attached post media"
+      "engagementScore": 604,
+      "views": 43924
     },
     {
-      "id": "2130382343387193507",
-      "text": "Dear Republicans:\nThe Dems think about Trump the same way you think about AOC.  And yet Trump won the presidency. Twice. Don’t be so swift to dismiss her future in politics…",
-      "author": "SantiagoAuFund",
-      "handle": "SantiagoAuFund",
-      "createdAt": "2026-12-08T19:21:45+00:00",
-      "createdAtMs": 1796757705000,
-      "likes": 231,
-      "retweets": 9,
-      "url": "https://x.com/SantiagoAuFund/status/2130382343387193507",
+      "id": "2130683101135470848",
+      "text": "I simply can’t get over how good the macro is for uranium as we enter 2027.  \n\nWe’ve flipped bullish switch back on and the market hasn’t even begun to take note.  \n\nTax loss selling will be replaced with dip buying. IMHO",
+      "author": "BambroughKevin",
+      "handle": "BambroughKevin",
+      "createdAt": "2026-12-09T15:16:52+00:00",
+      "createdAtMs": 1796829412000,
+      "likes": 228,
+      "retweets": 20,
+      "url": "https://x.com/BambroughKevin/status/2130683101135470848",
       "avatar": null,
       "slot": "engagement",
       "slot_order": 3,
-      "engagementScore": 240,
-      "views": 14237
+      "engagementScore": 248,
+      "views": 11231
     },
     {
-      "id": "2130297134842884373",
-      "text": "Bullish oil",
-      "author": "JoshYoung",
-      "handle": "JoshYoung",
-      "createdAt": "2026-12-08T13:43:10+00:00",
-      "createdAtMs": 1796737390000,
-      "likes": 209,
-      "retweets": 10,
-      "url": "https://x.com/JoshYoung/status/2130297134842884373",
+      "id": "2130733383680397554",
+      "text": "“I spent the first 10 years of my career almost exclusively focused on trying to motivate problem employees to be better, like the weeds. What I learned was that our employees are like sunflowers. They will turn wherever the sun is. If I’m spending all of my attention on the weeds, I’m actually pulling the gravitational force that way. My grandmother’s lesson was right: If I water the flowers and spend more time with the people who maybe I’ve taken for granted because they’re doing such a great job, they actually crowd out the weeds and the weeds take care of themselves.”\n— Danny Meyer (@dhmeyer)  \n\nListen to my interview with Danny Meyer: https://tim.blog/2023/04/06/danny-meyer/",
+      "author": "tferriss",
+      "handle": "tferriss",
+      "createdAt": "2026-12-09T18:36:40+00:00",
+      "createdAtMs": 1796841400000,
+      "likes": 171,
+      "retweets": 9,
+      "url": "https://x.com/tferriss/status/2130733383680397554",
       "avatar": null,
       "slot": "engagement",
       "slot_order": 4,
-      "engagementScore": 219,
-      "views": 16343
+      "engagementScore": 180,
+      "views": 21784
     },
     {
-      "id": "2130180135579959660",
-      "text": "‘PwC - Nvidia's auditors - are now in a tight spot. They must investigate and report on Nvidia's procedures and controls based on their review of the facts. But just as important - or even more so - their report will be written with their own survival and self-interest front and center. As I said, no one wants to be the next Arthur Anderson. \n\nSo expect their review of Nvidia's procedures and controls to be especially withering and damaging.\n\nIn that vein, their report won’t be a series of suggested improvements politely phrased for the board and management to implement. My guess is it will read almost like an indictment’",
-      "author": "wmiddelkoop",
-      "handle": "wmiddelkoop",
-      "createdAt": "2026-12-08T05:58:15+00:00",
-      "createdAtMs": 1796709495000,
-      "likes": 89,
-      "retweets": 10,
-      "url": "https://x.com/wmiddelkoop/status/2130180135579959660",
+      "id": "2130738228705763691",
+      "text": "Boom!💥⚡ #Nuclear construction has now reached a new 35-year high🌋⚛️🏗️👷🌏😎 with 82 reactor builds of nearly 90 Gigawatts currently underway in 17 countries.🌏 39 nations have pledged to Triple global Nuclear capacity by 20503️⃣✖️⚛️✋ sending #Uranium demand soaring!🛢️☢️🛒🤠🐂",
+      "author": "quakes99",
+      "handle": "quakes99",
+      "createdAt": "2026-12-09T18:55:55+00:00",
+      "createdAtMs": 1796842555000,
+      "likes": 63,
+      "retweets": 8,
+      "url": "https://x.com/quakes99/status/2130738228705763691",
       "avatar": null,
       "slot": "engagement",
       "slot_order": 5,
-      "engagementScore": 99,
-      "views": 13786
-    },
-    {
-      "id": "2130395951374450896",
-      "text": "Boom!💥📰 Board of Directors of Canadian-owned Westinghouse (Cameco/Brookfield🇨🇦) approves submission of offer to build 2 x AP1000® reactors in #SaudiArabia for a 2.3GW inauguration of the Kingdom's #Nuclear Power Plant Program🇸🇦🇨🇦🇺🇸⚛️🏗️👷🤠🐂 #Uranium 🏄 https://info.westinghousenuclear.com/news/westinghouse-board-of-directors-approves-ap1000-indicative-offer-for-saudi-arabia",
-      "author": "quakes99",
-      "handle": "quakes99",
-      "createdAt": "2026-12-08T20:15:50+00:00",
-      "createdAtMs": 1796760950000,
-      "likes": 63,
-      "retweets": 6,
-      "url": "https://x.com/quakes99/status/2130395951374450896",
-      "avatar": null,
-      "slot": "engagement",
-      "slot_order": 6,
-      "engagementScore": 69,
-      "views": 4166,
-      "media_url": "https://pbs.twimg.com/media/HZCu7AUa0AA_MiX.jpg?name=orig",
+      "engagementScore": 71,
+      "views": 2764,
+      "media_url": "https://pbs.twimg.com/media/HZHnIGZb0AALpXv.jpg?name=orig",
       "media_alt": "Attached post media"
     },
     {
-      "id": "2130111427834679769",
-      "text": "\"Mr. Cooperman's principal business office address is St. Andrews Country Club, 7118 Melrose Castle Lane, Boca Raton, FL 33496\"\nfrom a Leon Cooperman 13-G",
+      "id": "2130460701735154115",
+      "text": "A war between Russia and Europe will begin in 2028, says the Estonian Defense Minister..",
+      "author": "colonelhomsi",
+      "handle": "colonelhomsi",
+      "createdAt": "2026-12-09T00:33:07+00:00",
+      "createdAtMs": 1796776387000,
+      "likes": 12,
+      "retweets": 3,
+      "url": "https://x.com/colonelhomsi/status/2130460701735154115",
+      "avatar": null,
+      "slot": "engagement",
+      "slot_order": 6,
+      "engagementScore": 15,
+      "views": 2730
+    },
+    {
+      "id": "2130468420093374548",
+      "text": "Not today, Satan.",
       "author": "BarbarianCap",
       "handle": "BarbarianCap",
-      "createdAt": "2026-12-08T01:25:14+00:00",
-      "createdAtMs": 1796693114000,
+      "createdAt": "2026-12-09T01:03:48+00:00",
+      "createdAtMs": 1796778228000,
       "likes": 11,
-      "retweets": 0,
-      "url": "https://x.com/BarbarianCap/status/2130111427834679769",
+      "retweets": 2,
+      "url": "https://x.com/BarbarianCap/status/2130468420093374548",
       "avatar": null,
       "slot": "engagement",
       "slot_order": 7,
-      "engagementScore": 11,
-      "views": 6750
+      "engagementScore": 13,
+      "views": 2080,
+      "media_url": "https://pbs.twimg.com/media/HZDxsYRWgAAHdle.png?name=orig",
+      "media_alt": "Attached post media"
     }
   ]
 }
