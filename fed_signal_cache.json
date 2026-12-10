@@ -10,9 +10,9 @@
     },
     "meeting_date": "2026-12-09",
     "quotes": [
-      "Inflation, meanwhile, has remained too high.",
-      "The trends going into today\u2019s meeting showed that further action was needed.",
-      "So, by unanimous vote just earlier today, we removed a second dose of accommodation."
+      "Thanks so much, Elizabeth Schulze, with ABC News, just to follow up on that, Chairman Warsh, this is the second time since you became chairman that the Fed hiked rates, even as President Trump is demanding a rate cut.",
+      "Is it at least a partial reversal of that by way of a decline in equity prices or a further tightening of financial conditions, a necessary adjustment in order for the Fed to achieve the 2 percent inflation target.",
+      "So first of all, I've got to correct you, you cut and pasted quite well from things that I said, but I did say by unanimous vote today we removed a second dose of accommodation."
     ],
     "source": "https://www.federalreserve.gov/mediacenter/files/FOMCpresconf20261209.pdf",
     "speaker": "Chair Warsh"
@@ -25,5 +25,5 @@
   "next_decision": "January 27, 2027",
   "next_meeting_date": "2027-01-27",
   "previous_rate": "3.75\u20134.00%",
-  "verified_at": "2026-12-10T03:21:10.734214Z"
+  "verified_at": "2026-12-10T20:04:54.050529Z"
 }
