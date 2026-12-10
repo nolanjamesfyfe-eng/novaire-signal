@@ -40,7 +40,7 @@ from portfolio_tracker import (
 )
 from daily_brief import write_daily
 from signal_brand import signal_brand_css, signal_brand_markup, sync_static_brand_page
-from fed_signal import get_fed_data
+from fed_signal import get_fed_data, fetch_next_meeting_odds
 from social_discovery import CHANNELS as SOCIAL_CHANNELS, discover_all as discover_social
 from google_tasks import refresh_daily_tasks
 import warnings
@@ -689,16 +689,20 @@ def fetch_fed_signal():
     """Official Fed meeting facts plus separately maintained FedWatch values."""
     today = datetime.now(timezone.utc).date()
     official = get_fed_data(today=today)
-    next_meeting_date = "2026-12-09"
-    fomc_date = datetime.fromisoformat(next_meeting_date).date()
-    days_until = (fomc_date - today).days
+    fomc_date = datetime.fromisoformat(official["next_meeting_date"]).date()
+    last_date = datetime.fromisoformat(official["last_meeting_date"]).date()
+    # Decisions land 14:00 ET = ~03:00 Bangkok the next day, so the decision "day" spans both dates.
+    bkk_today = datetime.now(ZoneInfo("Asia/Bangkok")).date()
+    meeting_day = (0 <= (bkk_today - last_date).days <= 1) or fomc_date in (today, bkk_today)
+    try:
+        odds = fetch_next_meeting_odds(fomc_date)
+    except Exception as error:
+        print(f"    ⚠️ Fed odds unavailable: {error}")
+        odds = None
     return official | {
-        "fed_funds_rate": "3.75–4.00%",
-        "next_meeting_date": next_meeting_date,
-        "next_decision": "December 9, 2026",
-        "days_until": days_until,
-        "hold_pct": 20,
-        "cut_25bps_pct": 0,
+        "days_until": (fomc_date - today).days,
+        "meeting_day": meeting_day,
+        "odds": odds,
     }
 
 
@@ -3966,20 +3970,58 @@ def render_html(weather, bangkok_news, zh_news, portfolio_data, catalysts,
     <div class="market-futures" aria-label="Live US index futures">{futures_html}</div>
     <div class="market-calendar">NYSE {next_nyse_str} <span>·</span> TSX {next_tsx_str}</div>
   </div>"""
+    star = '<sup class="fed-star" title="FOMC decision day">*</sup>' if fed.get("meeting_day") else ""
+    prev = fed.get("previous_rate")
+    action = fed.get("last_action", "")
+    move_cls = "up" if action.startswith("Raised") else "down" if action.startswith("Lowered") else "flat"
+    arrow = {"up": "▲", "down": "▼", "flat": "■"}[move_cls]
+    bps = re.search(r"([\d.]+) percentage", action)
+    bps_txt = f"{'+' if move_cls == 'up' else '−'}{round(float(bps.group(1)) * 100)}bp" if bps else "Held"
+    rate_em = (f'<em class="fed-move fed-move-{move_cls}">{arrow} {bps_txt}<br>from {prev}</em>' if prev and move_cls != "flat"
+               else f'<em class="fed-move fed-move-flat">{arrow} unchanged</em>' if prev else "")
+    if fed.get("stale"):
+        rate_em += '<em class="fed-stale">⚠ stale: latest decision unread</em>'
+    odds = fed.get("odds") or {}
+    next_month = datetime.fromisoformat(fed["next_meeting_date"]).strftime("%b")
+    if odds:
+        ranked = sorted((("Hike", odds.get("hike", 0)), ("Hold", odds.get("hold", 0)), ("Cut", odds.get("cut", 0))), key=lambda x: -x[1])
+        top_label, top_pct = ranked[0]
+        odds_cells = "".join(f'<i class="fed-odds-{k.lower()}">{k} {v}%</i>' for k, v in ranked[:2])
+        odds_html = f'<div class="fed-stat fed-prob"><span>Market odds · {next_month}</span><b>{odds_cells}</b><em><a href="{escape(odds["source"], quote=True)}" target="_blank" rel="noopener">Polymarket ↗</a></em></div>'
+        summary_odds = f'<span class="fed-summary-sentiment fed-odds-{top_label.lower()}">{top_label} {top_pct}%</span>'
+    else:
+        odds_html = f'<div class="fed-stat fed-prob"><span>Market odds · {next_month}</span><b><i>—</i></b><em>unavailable</em></div>'
+        summary_odds = ""
+    summary_move = f'<span class="fed-summary-move fed-move-{move_cls}" title="from {prev}">{arrow} {bps_txt}</span>' if fed.get("meeting_day") and prev and move_cls != "flat" else ""
+    commentary = fed.get("commentary") or {}
+    voice_html = ""
+    if commentary.get("meeting_date") == fed.get("last_meeting_date") and (commentary.get("quotes") or commentary.get("dots")):
+        quotes = "".join(f"<li>“{escape(q)}”</li>" for q in commentary.get("quotes", []))
+        dots = commentary.get("dots")
+        dots_html = (f'<p class="fed-dots">Dot plot: median {escape(dots["year"])} year-end rate <b>{escape(dots["median"])}%</b>'
+                     f' vs {escape(dots["prior"])}% in the {escape(dots["prior_label"].replace(" projection", ""))} projection'
+                     f' · <a href="{escape(dots["source"], quote=True)}" target="_blank" rel="noopener">SEP ↗</a></p>') if dots else ""
+        src = f' · <a href="{escape(commentary["source"], quote=True)}" target="_blank" rel="noopener">transcript ↗</a>' if commentary.get("source") else ""
+        tag = "* Decision day" if fed.get("meeting_day") else "Latest FOMC"
+        voice_html = f"""
+      <div class="fed-voice">
+        <div class="fed-voice-head"><span>{tag} · {escape(fed['last_decision'])}</span><span>{escape(commentary.get('speaker', 'Fed Chair'))} on the rate cycle{src}</span></div>
+        <ul>{quotes}</ul>{dots_html}
+      </div>"""
     fed_html = f"""
-  <details class="card fed-card signal-accordion compact-market-accordion" id="fed-signal-card">
+  <details class="card fed-card signal-accordion compact-market-accordion{' fed-meeting-day' if fed.get('meeting_day') else ''}" id="fed-signal-card">
     <summary>
       <div class="fed-title card-title"><span class="compact-peer-icon">🏛️</span> <span class="compact-peer-label">Fed Signal</span></div>
-      <span class="fed-summary-rate">{fed['fed_funds_rate']}</span>
-      <span class="fed-summary-sentiment">Hold {fed['hold_pct']}%</span>
+      <span class="fed-summary-rate">{fed['fed_funds_rate']}{star}</span>
+      {summary_move}{summary_odds}
     </summary>
     <div class="signal-accordion-body fed-compact">
       <div class="fed-stats">
-        <div class="fed-stat"><span>Rate</span><b class="fed-rate">{fed['fed_funds_rate']}</b></div>
-        <div class="fed-stat fed-last"><span>Last meeting</span><b>{fed['last_decision']}</b><em>{fed['last_action']}</em></div>
+        <div class="fed-stat"><span>Rate</span><b class="fed-rate">{fed['fed_funds_rate']}{star}</b>{rate_em}</div>
+        <div class="fed-stat fed-last"><span>Last meeting</span><b>{fed['last_decision']}{star}</b><em>{fed['last_action']}</em></div>
         <div class="fed-stat fed-fomc"><span>Next FOMC</span><b>{fed['next_decision']}</b><em>{days_label}</em></div>
-        <div class="fed-stat fed-prob"><span>CME FedWatch</span><b><i>Hold {fed['hold_pct']}%</i><i>Cut {fed['cut_25bps_pct']}%</i></b></div>
-      </div>
+        {odds_html}
+      </div>{voice_html}
     </div>
   </details>"""
     # ── Top 5 Economies HTML: show only every two weeks on Monday ──
@@ -4641,6 +4683,18 @@ def render_html(weather, bangkok_news, zh_news, portfolio_data, catalysts,
     .fed-prob i{{font-style:normal}}
     .fed-prob i:first-child{{color:var(--green)}}
     .fed-prob i:last-child{{color:var(--blue)}}
+    .fed-prob i.fed-odds-hike,.fed-summary-sentiment.fed-odds-hike{{color:var(--red)}}.fed-prob i.fed-odds-hold{{color:var(--green)}}.fed-prob i.fed-odds-cut{{color:var(--blue)}}
+    .fed-prob em a,.fed-voice a{{color:var(--mute);text-decoration:none}}.fed-prob em a:hover,.fed-voice a:hover{{color:var(--gold)}}
+    .fed-star{{color:var(--gold);font-family:var(--sans,inherit);font-size:.7em;margin-left:2px;vertical-align:super;line-height:0}}
+    .fed-move{{font-weight:600}}.fed-move-up{{color:var(--red)!important}}.fed-move-down{{color:var(--green)!important}}.fed-stale{{color:var(--red)!important}}
+    .fed-summary-move{{font-size:.68rem;line-height:1.2;font-weight:600;white-space:nowrap}}
+    .fed-voice{{margin:18px 24px 0;padding-top:14px;border-top:1px solid var(--border)}}
+    .fed-voice-head{{display:flex;justify-content:space-between;gap:12px;flex-wrap:wrap;font-size:.53rem;text-transform:uppercase;letter-spacing:.1em;color:var(--dim);margin-bottom:8px}}
+    .fed-meeting-day .fed-voice-head span:first-child{{color:var(--gold)}}
+    .fed-voice ul{{margin:0;padding:0;list-style:none;display:grid;gap:6px}}
+    .fed-voice li{{font-family:var(--serif);font-size:.86rem;line-height:1.4;color:var(--text);padding-left:10px;border-left:2px solid var(--gold-dim,var(--border))}}
+    .fed-dots{{margin:10px 0 0;font-size:.62rem;color:var(--mute)}}.fed-dots b{{color:var(--gold);font-weight:600}}
+    @media(max-width:620px){{.fed-voice{{margin:14px 14px 0}}}}
     @media(max-width:620px){{.market-future{{padding:9px 8px}}.market-calendar{{white-space:normal;text-align:center;line-height:1.45;width:100%}}.fed-title{{margin-left:14px}}.fed-stat{{padding:0 14px}}}}
     @media(max-width:400px){{.market-futures{{gap:7px}}.market-future{{padding:10px 6px}}.market-title .wall-time{{font-size:.92rem}}}}
 

@@ -36,7 +36,7 @@ class FedSignalTests(unittest.TestCase):
         self.assertEqual(data["last_action"], "Raised 0.25 percentage points")
         self.assertEqual(data["fed_funds_rate"], "3.75–4.00%")
         self.assertEqual(data["next_decision"], "October 28, 2026")
-        self.assertEqual(session.get.call_count, 2)
+        self.assertGreaterEqual(session.get.call_count, 2)  # calendar + statement (+ optional commentary)
 
     def test_failed_fetch_retains_valid_last_good_cache_byte_for_byte(self):
         with TemporaryDirectory() as directory:
@@ -61,6 +61,33 @@ class FedSignalTests(unittest.TestCase):
             failing.get.side_effect = RuntimeError("offline")
             with self.assertRaisesRegex(RuntimeError, "no valid last-good cache"):
                 fed_signal.get_fed_data(cache_path=cache, session=failing, today=date(2026, 9, 18))
+
+    def test_unicode_statement_and_previous_range(self):
+        html = "<p>The Committee decided to raise the target range for the federal funds rate by 1/4\u202fpercentage point to 4 to 4\u00bc percent.</p>"
+        data = fed_signal._parse_statement(html, "https://www.federalreserve.gov/newsevents/pressreleases/monetary20261209a.htm")
+        self.assertEqual(data["fed_funds_rate"], "4.00–4.25%")
+        self.assertEqual(data["previous_rate"], "3.75–4.00%")
+        self.assertEqual(data["last_action"], "Raised 0.25 percentage points")
+
+    def test_cycle_quotes_skip_boilerplate(self):
+        text = ("CHAIRMAN WARSH. Good day. Welcome, everyone. Inflation, meanwhile, has remained too high. "
+                "The trends going into today's meeting showed that further action was needed. Spreads widened on some bonds today.")
+        quotes = fed_signal.pick_cycle_quotes(text)
+        self.assertIn("Inflation, meanwhile, has remained too high.", quotes)
+        self.assertFalse(any("Good day" in q for q in quotes))
+
+    def test_passed_meeting_with_unreadable_statement_is_flagged_stale(self):
+        with TemporaryDirectory() as directory:
+            cache = Path(directory) / "fed.json"
+            cache.write_text(json.dumps({
+                "last_decision": "October 28, 2026", "last_meeting_date": "2026-10-28", "last_action": "Held steady",
+                "last_action_source": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20261028a.htm",
+                "fed_funds_rate": "3.75–4.00%", "next_decision": "December 9, 2026", "next_meeting_date": "2026-12-09",
+                "calendar_source": fed_signal.CALENDAR_URL, "verified_at": "2026-12-01T00:00:00Z"}))
+            failing = Mock(); failing.get.side_effect = RuntimeError("down")
+            import os; os.environ["FED_SIGNAL_NO_ALERT"] = "1"
+            data = fed_signal.get_fed_data(cache_path=cache, session=failing, today=date(2026, 12, 10))
+            self.assertTrue(data["stale"])
 
     def test_validator_rejects_non_fed_provenance_and_bad_range(self):
         valid = {

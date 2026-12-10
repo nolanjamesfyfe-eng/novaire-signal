@@ -35,10 +35,14 @@ for marker in (
     '<span>Rate</span>',
     '<span>Last meeting</span>',
     '<span>Next FOMC</span>',
-    '<span>CME FedWatch</span>',
+    '<span>Market odds · ',
 ):
     if marker not in html:
         failures.append(f"approved Fed layout marker missing: {marker}")
+from datetime import date, datetime, timezone
+if date.fromisoformat(cache["next_meeting_date"]) < datetime.now(timezone.utc).date():
+    # Don't block the whole site; fed_signal already alerted Telegram and the card shows a stale badge.
+    print(f"WARNING Fed facts are stale: {cache['next_decision']} meeting passed but cache still shows {cache['last_decision']}")
 if failures:
     print("REFRESH BLOCKED — Fed data/layout validation failed")
     print("\n".join(f"- {failure}" for failure in failures))
