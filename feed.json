@@ -1,119 +1,141 @@
 {
   "ok": true,
-  "status": "ok",
+  "status": "partial",
   "diagnostics": {
-    "attemptedAt": "2026-12-09T23:00:38.013325+00:00",
+    "attemptedAt": "2026-12-10T00:50:32.545406+00:00",
     "provider": "FxTwitter public (free)",
     "identity": null,
     "accountsRequested": 16,
-    "accountsSucceeded": 16,
+    "accountsSucceeded": 12,
     "sources": {
       "zerohedge": {
         "ok": true,
-        "posts": 18,
-        "checkedAt": "2026-12-09T23:00:40.380582+00:00",
+        "posts": 15,
+        "checkedAt": "2026-12-10T00:50:35.074122+00:00",
         "error": null
       },
       "KobeissiLetter": {
-        "ok": true,
-        "posts": 19,
-        "checkedAt": "2026-12-09T23:00:41.885837+00:00",
-        "error": null
+        "ok": false,
+        "posts": 0,
+        "checkedAt": "2026-12-10T00:50:39.244625+00:00",
+        "error": {
+          "code": "HTTPError",
+          "detail": "Free provider unavailable"
+        }
       },
       "BambroughKevin": {
         "ok": true,
         "posts": 12,
-        "checkedAt": "2026-12-09T23:00:43.272284+00:00",
+        "checkedAt": "2026-12-10T00:50:41.250054+00:00",
         "error": null
       },
       "hkuppy": {
         "ok": true,
         "posts": 8,
-        "checkedAt": "2026-12-09T23:00:45.364683+00:00",
+        "checkedAt": "2026-12-10T00:50:44.379794+00:00",
         "error": null
       },
       "quakes99": {
-        "ok": true,
-        "posts": 6,
-        "checkedAt": "2026-12-09T23:00:48.760686+00:00",
-        "error": null
+        "ok": false,
+        "posts": 0,
+        "checkedAt": "2026-12-10T00:50:48.532550+00:00",
+        "error": {
+          "code": "HTTPError",
+          "detail": "Free provider unavailable"
+        }
       },
       "WatcherGuru": {
         "ok": true,
-        "posts": 15,
-        "checkedAt": "2026-12-09T23:00:53.573986+00:00",
+        "posts": 13,
+        "checkedAt": "2026-12-10T00:50:51.844997+00:00",
         "error": null
       },
       "nntaleb": {
         "ok": true,
         "posts": 13,
-        "checkedAt": "2026-12-09T23:00:55.595961+00:00",
+        "checkedAt": "2026-12-10T00:50:54.399038+00:00",
         "error": null
       },
       "tferriss": {
         "ok": true,
         "posts": 9,
-        "checkedAt": "2026-12-09T23:00:59.051182+00:00",
+        "checkedAt": "2026-12-10T00:50:56.137392+00:00",
         "error": null
       },
       "JohnPolomny": {
-        "ok": true,
-        "posts": 1,
-        "checkedAt": "2026-12-09T23:01:00.567234+00:00",
-        "error": null
+        "ok": false,
+        "posts": 0,
+        "checkedAt": "2026-12-10T00:51:00.262679+00:00",
+        "error": {
+          "code": "HTTPError",
+          "detail": "Free provider unavailable"
+        }
       },
       "SantiagoAuFund": {
         "ok": true,
         "posts": 12,
-        "checkedAt": "2026-12-09T23:01:02.148835+00:00",
+        "checkedAt": "2026-12-10T00:51:02.914134+00:00",
         "error": null
       },
       "BarbarianCap": {
         "ok": true,
         "posts": 18,
-        "checkedAt": "2026-12-09T23:01:04.848581+00:00",
+        "checkedAt": "2026-12-10T00:51:05.734452+00:00",
         "error": null
       },
       "JoshYoung": {
         "ok": true,
-        "posts": 10,
-        "checkedAt": "2026-12-09T23:01:09.518608+00:00",
+        "posts": 11,
+        "checkedAt": "2026-12-10T00:51:07.024853+00:00",
         "error": null
       },
       "wmiddelkoop": {
         "ok": true,
         "posts": 9,
-        "checkedAt": "2026-12-09T23:01:12.319538+00:00",
+        "checkedAt": "2026-12-10T00:51:08.291747+00:00",
         "error": null
       },
       "White_Rabbit_OG": {
-        "ok": true,
-        "posts": 13,
-        "checkedAt": "2026-12-09T23:01:13.629230+00:00",
-        "error": null
+        "ok": false,
+        "posts": 0,
+        "checkedAt": "2026-12-10T00:51:12.323589+00:00",
+        "error": {
+          "code": "HTTPError",
+          "detail": "Free provider unavailable"
+        }
       },
       "colonelhomsi": {
         "ok": true,
         "posts": 15,
-        "checkedAt": "2026-12-09T23:01:16.332433+00:00",
+        "checkedAt": "2026-12-10T00:51:13.965109+00:00",
         "error": null
       },
       "HydroGraphInc": {
         "ok": true,
         "posts": 19,
-        "checkedAt": "2026-12-09T23:01:17.473908+00:00",
+        "checkedAt": "2026-12-10T00:51:16.525246+00:00",
         "error": null
       }
     },
-    "errors": [],
-    "status": "ok"
+    "errors": [
+      "KobeissiLetter",
+      "quakes99",
+      "JohnPolomny",
+      "White_Rabbit_OG"
+    ],
+    "status": "partial"
   },
-  "count": 12,
-  "accountsWithPosts": 12,
-  "fetchedAt": "2026-12-09T23:01:21.617680+00:00",
+  "count": 10,
+  "accountsWithPosts": 10,
+  "fetchedAt": "2026-12-10T00:51:18.700007+00:00",
   "windowHours": 24,
   "curation": "top12_engagement_no_economist",
-  "errors": [],
+  "errors": [
+    "KobeissiLetter",
+    "quakes99",
+    "JohnPolomny",
+    "White_Rabbit_OG"
+  ],
   "posts": [
     {
       "id": "2130739275889287343",
@@ -122,52 +144,32 @@
       "handle": "WatcherGuru",
       "createdAt": "2026-12-09T19:00:05+00:00",
       "createdAtMs": 1796842805000,
-      "likes": 7586,
-      "retweets": 807,
+      "likes": 8115,
+      "retweets": 851,
       "url": "https://x.com/WatcherGuru/status/2130739275889287343",
       "avatar": null,
       "slot": "engagement",
       "slot_order": 1,
-      "engagementScore": 8393,
-      "views": 746141,
+      "engagementScore": 8966,
+      "views": 817220,
       "media_url": "https://pbs.twimg.com/media/HZHpoqnWEAAEh5x.jpg",
       "media_alt": "Attached post media"
     },
     {
-      "id": "2130785187923390976",
-      "text": "You can't make this up:\n\nAt 4:40 PM ET, Nvidia, $NVDA, published its widely anticipated, delayed 10-Q filing.\n\nSeconds later, Bloomberg published a headline stating \"Jensen Huang resigns as President and CEO on November 11, 2026.\"\n\nThe headline was summarizing a section of the 10-Q which detailed the situation over the last few weeks.\n\nHowever, traders initially interpreted the headline to mean that Jensen Huang had resigned AGAIN.\n\nThis sent $NVDA down -7%, erasing -$225 billion in market cap, before surging +11% from its low 3 minutes later, adding back +$340 billion in market cap.\n\nThat's a $565 billion swing in a matter of minutes because of a misinterpreted headline.\n\nAbsolutely insane.",
-      "author": "KobeissiLetter",
-      "handle": "KobeissiLetter",
-      "createdAt": "2026-12-09T22:02:31+00:00",
-      "createdAtMs": 1796853751000,
-      "likes": 5226,
-      "retweets": 528,
-      "url": "https://x.com/KobeissiLetter/status/2130785187923390976",
+      "id": "2130792135704355035",
+      "text": "*ANTHROPIC PUBLISHES NEW ALIGNMENT SCIENCE BLOG POST\n\n*ANTHROPIC: RECOMMENDS HIGH-RISK DATA REMOVED FROM PRETRAINING\n\nHey guys, maybe stop telling everyone else what to do and just focus on your own models?",
+      "author": "zerohedge",
+      "handle": "zerohedge",
+      "createdAt": "2026-12-09T22:30:08+00:00",
+      "createdAtMs": 1796855408000,
+      "likes": 782,
+      "retweets": 47,
+      "url": "https://x.com/zerohedge/status/2130792135704355035",
       "avatar": null,
       "slot": "engagement",
       "slot_order": 2,
-      "engagementScore": 5754,
-      "views": 453701,
-      "media_url": "https://pbs.twimg.com/media/HZIQkCiWIAAcZxG.jpg?name=orig",
-      "media_alt": "Attached post media"
-    },
-    {
-      "id": "2130780119945855438",
-      "text": "NVIDIA FILES 10-Q",
-      "author": "zerohedge",
-      "handle": "zerohedge",
-      "createdAt": "2026-12-09T21:42:23+00:00",
-      "createdAtMs": 1796852543000,
-      "likes": 1028,
-      "retweets": 80,
-      "url": "https://x.com/zerohedge/status/2130780119945855438",
-      "avatar": null,
-      "slot": "engagement",
-      "slot_order": 3,
-      "engagementScore": 1108,
-      "views": 167031,
-      "media_url": "https://pbs.twimg.com/media/HZINx7UboAAeyeX.png",
-      "media_alt": "Attached post media"
+      "engagementScore": 829,
+      "views": 73863
     },
     {
       "id": "2130485627414327538",
@@ -176,14 +178,14 @@
       "handle": "SantiagoAuFund",
       "createdAt": "2026-12-09T02:12:10+00:00",
       "createdAtMs": 1796782330000,
-      "likes": 600,
-      "retweets": 22,
+      "likes": 611,
+      "retweets": 23,
       "url": "https://x.com/SantiagoAuFund/status/2130485627414327538",
       "avatar": null,
       "slot": "engagement",
-      "slot_order": 4,
-      "engagementScore": 622,
-      "views": 45055
+      "slot_order": 3,
+      "engagementScore": 634,
+      "views": 45929
     },
     {
       "id": "2130516946756030838",
@@ -192,48 +194,16 @@
       "handle": "JoshYoung",
       "createdAt": "2026-12-09T04:16:37+00:00",
       "createdAtMs": 1796789797000,
-      "likes": 394,
+      "likes": 400,
       "retweets": 25,
       "url": "https://x.com/JoshYoung/status/2130516946756030838",
       "avatar": null,
       "slot": "engagement",
-      "slot_order": 5,
-      "engagementScore": 419,
-      "views": 20372,
+      "slot_order": 4,
+      "engagementScore": 425,
+      "views": 20643,
       "media_url": "https://pbs.twimg.com/media/HY944mpWoAEIdeL.jpg",
       "media_alt": "Attached post media"
-    },
-    {
-      "id": "2130683101135470848",
-      "text": "I simply can’t get over how good the macro is for uranium as we enter 2027.  \n\nWe’ve flipped bullish switch back on and the market hasn’t even begun to take note.  \n\nTax loss selling will be replaced with dip buying. IMHO",
-      "author": "BambroughKevin",
-      "handle": "BambroughKevin",
-      "createdAt": "2026-12-09T15:16:52+00:00",
-      "createdAtMs": 1796829412000,
-      "likes": 247,
-      "retweets": 23,
-      "url": "https://x.com/BambroughKevin/status/2130683101135470848",
-      "avatar": null,
-      "slot": "engagement",
-      "slot_order": 6,
-      "engagementScore": 270,
-      "views": 12387
-    },
-    {
-      "id": "2130636761185571153",
-      "text": "We expect the next short (COMEX/CRIMEX) Squeeze to happen in Platinum ..\n\nRelative record short position in paper-platinum-futures",
-      "author": "wmiddelkoop",
-      "handle": "wmiddelkoop",
-      "createdAt": "2026-12-09T12:12:43+00:00",
-      "createdAtMs": 1796818363000,
-      "likes": 245,
-      "retweets": 20,
-      "url": "https://x.com/wmiddelkoop/status/2130636761185571153",
-      "avatar": null,
-      "slot": "engagement",
-      "slot_order": 7,
-      "engagementScore": 265,
-      "views": 18883
     },
     {
       "id": "2130733383680397554",
@@ -242,14 +212,46 @@
       "handle": "tferriss",
       "createdAt": "2026-12-09T18:36:40+00:00",
       "createdAtMs": 1796841400000,
-      "likes": 233,
-      "retweets": 15,
+      "likes": 283,
+      "retweets": 17,
       "url": "https://x.com/tferriss/status/2130733383680397554",
       "avatar": null,
       "slot": "engagement",
-      "slot_order": 8,
-      "engagementScore": 248,
-      "views": 29622
+      "slot_order": 5,
+      "engagementScore": 300,
+      "views": 35589
+    },
+    {
+      "id": "2130683101135470848",
+      "text": "I simply can’t get over how good the macro is for uranium as we enter 2027.  \n\nWe’ve flipped bullish switch back on and the market hasn’t even begun to take note.  \n\nTax loss selling will be replaced with dip buying. IMHO",
+      "author": "BambroughKevin",
+      "handle": "BambroughKevin",
+      "createdAt": "2026-12-09T15:16:52+00:00",
+      "createdAtMs": 1796829412000,
+      "likes": 260,
+      "retweets": 23,
+      "url": "https://x.com/BambroughKevin/status/2130683101135470848",
+      "avatar": null,
+      "slot": "engagement",
+      "slot_order": 6,
+      "engagementScore": 283,
+      "views": 13110
+    },
+    {
+      "id": "2130636761185571153",
+      "text": "We expect the next short (COMEX/CRIMEX) Squeeze to happen in Platinum ..\n\nRelative record short position in paper-platinum-futures",
+      "author": "wmiddelkoop",
+      "handle": "wmiddelkoop",
+      "createdAt": "2026-12-09T12:12:43+00:00",
+      "createdAtMs": 1796818363000,
+      "likes": 257,
+      "retweets": 20,
+      "url": "https://x.com/wmiddelkoop/status/2130636761185571153",
+      "avatar": null,
+      "slot": "engagement",
+      "slot_order": 7,
+      "engagementScore": 277,
+      "views": 20141
     },
     {
       "id": "2130592423931715623",
@@ -258,50 +260,34 @@
       "handle": "nntaleb",
       "createdAt": "2026-12-09T09:16:33+00:00",
       "createdAtMs": 1796807793000,
-      "likes": 227,
+      "likes": 239,
       "retweets": 15,
       "url": "https://x.com/nntaleb/status/2130592423931715623",
       "avatar": null,
       "slot": "engagement",
-      "slot_order": 9,
-      "engagementScore": 242,
-      "views": 39854,
+      "slot_order": 8,
+      "engagementScore": 254,
+      "views": 41073,
       "media_url": "https://pbs.twimg.com/media/HYn03msWsAAi9RD?format=jpg&name=small",
       "media_alt": "Attached post media"
     },
     {
-      "id": "2130738228705763691",
-      "text": "Boom!💥⚡ #Nuclear construction has now reached a new 35-year high🌋⚛️🏗️👷🌏😎 with 82 reactor builds of nearly 90 Gigawatts currently underway in 17 countries.🌏 39 nations have pledged to Triple global Nuclear capacity by 20503️⃣✖️⚛️✋ sending #Uranium demand soaring!🛢️☢️🛒🤠🐂",
-      "author": "quakes99",
-      "handle": "quakes99",
-      "createdAt": "2026-12-09T18:55:55+00:00",
-      "createdAtMs": 1796842555000,
-      "likes": 103,
-      "retweets": 20,
-      "url": "https://x.com/quakes99/status/2130738228705763691",
-      "avatar": null,
-      "slot": "engagement",
-      "slot_order": 10,
-      "engagementScore": 123,
-      "views": 3914,
-      "media_url": "https://pbs.twimg.com/media/HZHnIGZb0AALpXv.jpg?name=orig",
-      "media_alt": "Attached post media"
-    },
-    {
-      "id": "2130460701735154115",
-      "text": "A war between Russia and Europe will begin in 2028, says the Estonian Defense Minister..",
+      "id": "2130789215885533350",
+      "text": "Russian army has liberated Blakytne and Odarivka in Zaporozhye region..",
       "author": "colonelhomsi",
       "handle": "colonelhomsi",
-      "createdAt": "2026-12-09T00:33:07+00:00",
-      "createdAtMs": 1796776387000,
-      "likes": 13,
-      "retweets": 3,
-      "url": "https://x.com/colonelhomsi/status/2130460701735154115",
+      "createdAt": "2026-12-09T22:18:31+00:00",
+      "createdAtMs": 1796854711000,
+      "likes": 39,
+      "retweets": 2,
+      "url": "https://x.com/colonelhomsi/status/2130789215885533350",
       "avatar": null,
       "slot": "engagement",
-      "slot_order": 11,
-      "engagementScore": 16,
-      "views": 2784
+      "slot_order": 9,
+      "engagementScore": 41,
+      "views": 1090,
+      "media_url": "https://pbs.twimg.com/media/HZIVfYaWgAAzNwo.jpg?name=orig",
+      "media_alt": "Attached post media"
     },
     {
       "id": "2130468420093374548",
@@ -315,9 +301,9 @@
       "url": "https://x.com/BarbarianCap/status/2130468420093374548",
       "avatar": null,
       "slot": "engagement",
-      "slot_order": 12,
+      "slot_order": 10,
       "engagementScore": 13,
-      "views": 2109,
+      "views": 2119,
       "media_url": "https://pbs.twimg.com/media/HZDxsYRWgAAHdle.png?name=orig",
       "media_alt": "Attached post media"
     }
