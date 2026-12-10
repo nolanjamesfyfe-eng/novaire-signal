@@ -2,141 +2,144 @@
   "ok": true,
   "status": "partial",
   "diagnostics": {
-    "attemptedAt": "2026-12-10T02:02:50.715783+00:00",
+    "attemptedAt": "2026-12-10T03:08:55.335074+00:00",
     "provider": "FxTwitter public (free)",
     "identity": null,
     "accountsRequested": 16,
-    "accountsSucceeded": 12,
+    "accountsSucceeded": 15,
     "sources": {
       "zerohedge": {
         "ok": true,
         "posts": 16,
-        "checkedAt": "2026-12-10T02:02:51.764427+00:00",
+        "checkedAt": "2026-12-10T03:08:56.494768+00:00",
         "error": null
       },
       "KobeissiLetter": {
-        "ok": false,
-        "posts": 0,
-        "checkedAt": "2026-12-10T02:02:55.890178+00:00",
-        "error": {
-          "code": "HTTPError",
-          "detail": "Free provider unavailable"
-        }
+        "ok": true,
+        "posts": 18,
+        "checkedAt": "2026-12-10T03:08:57.618956+00:00",
+        "error": null
       },
       "BambroughKevin": {
         "ok": true,
         "posts": 12,
-        "checkedAt": "2026-12-10T02:02:58.366374+00:00",
+        "checkedAt": "2026-12-10T03:08:59.205488+00:00",
         "error": null
       },
       "hkuppy": {
-        "ok": false,
-        "posts": 0,
-        "checkedAt": "2026-12-10T02:03:02.679546+00:00",
-        "error": {
-          "code": "HTTPError",
-          "detail": "Free provider unavailable"
-        }
+        "ok": true,
+        "posts": 8,
+        "checkedAt": "2026-12-10T03:09:04.156817+00:00",
+        "error": null
       },
       "quakes99": {
-        "ok": false,
-        "posts": 0,
-        "checkedAt": "2026-12-10T02:03:06.697912+00:00",
-        "error": {
-          "code": "HTTPError",
-          "detail": "Free provider unavailable"
-        }
+        "ok": true,
+        "posts": 5,
+        "checkedAt": "2026-12-10T03:09:05.427842+00:00",
+        "error": null
       },
       "WatcherGuru": {
         "ok": true,
         "posts": 12,
-        "checkedAt": "2026-12-10T02:03:12.695993+00:00",
+        "checkedAt": "2026-12-10T03:09:14.642446+00:00",
         "error": null
       },
       "nntaleb": {
         "ok": true,
         "posts": 13,
-        "checkedAt": "2026-12-10T02:03:17.397617+00:00",
+        "checkedAt": "2026-12-10T03:09:17.280223+00:00",
         "error": null
       },
       "tferriss": {
         "ok": true,
         "posts": 9,
-        "checkedAt": "2026-12-10T02:03:19.944966+00:00",
+        "checkedAt": "2026-12-10T03:09:18.866010+00:00",
         "error": null
       },
       "JohnPolomny": {
         "ok": true,
         "posts": 1,
-        "checkedAt": "2026-12-10T02:03:24.112086+00:00",
+        "checkedAt": "2026-12-10T03:09:23.690239+00:00",
         "error": null
       },
       "SantiagoAuFund": {
-        "ok": true,
-        "posts": 11,
-        "checkedAt": "2026-12-10T02:03:25.776907+00:00",
-        "error": null
-      },
-      "BarbarianCap": {
-        "ok": true,
-        "posts": 18,
-        "checkedAt": "2026-12-10T02:03:27.757375+00:00",
-        "error": null
-      },
-      "JoshYoung": {
-        "ok": true,
-        "posts": 11,
-        "checkedAt": "2026-12-10T02:03:32.113857+00:00",
-        "error": null
-      },
-      "wmiddelkoop": {
-        "ok": true,
-        "posts": 9,
-        "checkedAt": "2026-12-10T02:03:33.411543+00:00",
-        "error": null
-      },
-      "White_Rabbit_OG": {
-        "ok": true,
-        "posts": 13,
-        "checkedAt": "2026-12-10T02:03:34.820767+00:00",
-        "error": null
-      },
-      "colonelhomsi": {
         "ok": false,
         "posts": 0,
-        "checkedAt": "2026-12-10T02:03:38.950919+00:00",
+        "checkedAt": "2026-12-10T03:09:27.907495+00:00",
         "error": {
           "code": "HTTPError",
           "detail": "Free provider unavailable"
         }
       },
+      "BarbarianCap": {
+        "ok": true,
+        "posts": 17,
+        "checkedAt": "2026-12-10T03:09:31.262995+00:00",
+        "error": null
+      },
+      "JoshYoung": {
+        "ok": true,
+        "posts": 11,
+        "checkedAt": "2026-12-10T03:09:32.998607+00:00",
+        "error": null
+      },
+      "wmiddelkoop": {
+        "ok": true,
+        "posts": 9,
+        "checkedAt": "2026-12-10T03:09:34.740204+00:00",
+        "error": null
+      },
+      "White_Rabbit_OG": {
+        "ok": true,
+        "posts": 13,
+        "checkedAt": "2026-12-10T03:09:36.842078+00:00",
+        "error": null
+      },
+      "colonelhomsi": {
+        "ok": true,
+        "posts": 15,
+        "checkedAt": "2026-12-10T03:09:38.402550+00:00",
+        "error": null
+      },
       "HydroGraphInc": {
         "ok": true,
         "posts": 19,
-        "checkedAt": "2026-12-10T02:03:42.652504+00:00",
+        "checkedAt": "2026-12-10T03:09:39.937507+00:00",
         "error": null
       }
     },
     "errors": [
-      "KobeissiLetter",
-      "hkuppy",
-      "quakes99",
-      "colonelhomsi"
+      "SantiagoAuFund"
     ],
     "status": "partial"
   },
-  "count": 9,
-  "accountsWithPosts": 9,
-  "fetchedAt": "2026-12-10T02:03:45.575651+00:00",
+  "count": 11,
+  "accountsWithPosts": 11,
+  "fetchedAt": "2026-12-10T03:09:42.140889+00:00",
   "windowHours": 24,
   "curation": "top12_engagement_no_economist",
   "errors": [
-    "KobeissiLetter",
-    "hkuppy",
-    "quakes99",
-    "colonelhomsi"
+    "SantiagoAuFund"
   ],
   "posts": [
+    {
+      "id": "2130785187923390976",
+      "text": "You can't make this up:\n\nAt 4:40 PM ET, Nvidia, $NVDA, published its widely anticipated, delayed 10-Q filing.\n\nSeconds later, Bloomberg published a headline stating \"Jensen Huang resigns as President and CEO on November 11, 2026.\"\n\nThe headline was summarizing a section of the 10-Q which detailed the situation over the last few weeks.\n\nHowever, traders initially interpreted the headline to mean that Jensen Huang had resigned AGAIN.\n\nThis sent $NVDA down -7%, erasing -$225 billion in market cap, before surging +11% from its low 3 minutes later, adding back +$340 billion in market cap.\n\nThat's a $565 billion swing in a matter of minutes because of a misinterpreted headline.\n\nAbsolutely insane.",
+      "author": "KobeissiLetter",
+      "handle": "KobeissiLetter",
+      "createdAt": "2026-12-09T22:02:31+00:00",
+      "createdAtMs": 1796853751000,
+      "likes": 11408,
+      "retweets": 1115,
+      "url": "https://x.com/KobeissiLetter/status/2130785187923390976",
+      "avatar": null,
+      "slot": "engagement",
+      "slot_order": 1,
+      "engagementScore": 12523,
+      "views": 1342767,
+      "media_url": "https://pbs.twimg.com/media/HZIQkCiWIAAcZxG.jpg?name=orig",
+      "media_alt": "Attached post media"
+    },
     {
       "id": "2130739275889287343",
       "text": "BREAKING: 🇺🇸 Federal Reserve raises interest rates by 25bps.",
@@ -144,14 +147,14 @@
       "handle": "WatcherGuru",
       "createdAt": "2026-12-09T19:00:05+00:00",
       "createdAtMs": 1796842805000,
-      "likes": 8381,
-      "retweets": 873,
+      "likes": 8564,
+      "retweets": 884,
       "url": "https://x.com/WatcherGuru/status/2130739275889287343",
       "avatar": null,
       "slot": "engagement",
-      "slot_order": 1,
-      "engagementScore": 9254,
-      "views": 857022,
+      "slot_order": 2,
+      "engagementScore": 9448,
+      "views": 884608,
       "media_url": "https://pbs.twimg.com/media/HZHpoqnWEAAEh5x.jpg",
       "media_alt": "Attached post media"
     },
@@ -162,30 +165,14 @@
       "handle": "zerohedge",
       "createdAt": "2026-12-10T00:08:23+00:00",
       "createdAtMs": 1796861303000,
-      "likes": 1051,
-      "retweets": 191,
+      "likes": 1458,
+      "retweets": 247,
       "url": "https://x.com/zerohedge/status/2130816862477054016",
       "avatar": null,
       "slot": "engagement",
-      "slot_order": 2,
-      "engagementScore": 1242,
-      "views": 72195
-    },
-    {
-      "id": "2130485627414327538",
-      "text": "What are the chances Bessent and Warsh are actually already cooperating behind the scenes but are just disagreeing publicly bc Bessent cannot be seen to disagree with Trump?",
-      "author": "SantiagoAuFund",
-      "handle": "SantiagoAuFund",
-      "createdAt": "2026-12-09T02:12:10+00:00",
-      "createdAtMs": 1796782330000,
-      "likes": 618,
-      "retweets": 23,
-      "url": "https://x.com/SantiagoAuFund/status/2130485627414327538",
-      "avatar": null,
-      "slot": "engagement",
       "slot_order": 3,
-      "engagementScore": 641,
-      "views": 46589
+      "engagementScore": 1705,
+      "views": 86222
     },
     {
       "id": "2130516946756030838",
@@ -194,14 +181,14 @@
       "handle": "JoshYoung",
       "createdAt": "2026-12-09T04:16:37+00:00",
       "createdAtMs": 1796789797000,
-      "likes": 401,
+      "likes": 403,
       "retweets": 25,
       "url": "https://x.com/JoshYoung/status/2130516946756030838",
       "avatar": null,
       "slot": "engagement",
       "slot_order": 4,
-      "engagementScore": 426,
-      "views": 20792,
+      "engagementScore": 428,
+      "views": 20935,
       "media_url": "https://pbs.twimg.com/media/HY944mpWoAEIdeL.jpg",
       "media_alt": "Attached post media"
     },
@@ -212,14 +199,14 @@
       "handle": "tferriss",
       "createdAt": "2026-12-09T18:36:40+00:00",
       "createdAtMs": 1796841400000,
-      "likes": 312,
+      "likes": 350,
       "retweets": 22,
       "url": "https://x.com/tferriss/status/2130733383680397554",
       "avatar": null,
       "slot": "engagement",
       "slot_order": 5,
-      "engagementScore": 334,
-      "views": 39783
+      "engagementScore": 372,
+      "views": 43457
     },
     {
       "id": "2130683101135470848",
@@ -228,14 +215,14 @@
       "handle": "BambroughKevin",
       "createdAt": "2026-12-09T15:16:52+00:00",
       "createdAtMs": 1796829412000,
-      "likes": 268,
+      "likes": 282,
       "retweets": 23,
       "url": "https://x.com/BambroughKevin/status/2130683101135470848",
       "avatar": null,
       "slot": "engagement",
       "slot_order": 6,
-      "engagementScore": 291,
-      "views": 13515
+      "engagementScore": 305,
+      "views": 13925
     },
     {
       "id": "2130636761185571153",
@@ -244,14 +231,14 @@
       "handle": "wmiddelkoop",
       "createdAt": "2026-12-09T12:12:43+00:00",
       "createdAtMs": 1796818363000,
-      "likes": 264,
+      "likes": 265,
       "retweets": 20,
       "url": "https://x.com/wmiddelkoop/status/2130636761185571153",
       "avatar": null,
       "slot": "engagement",
       "slot_order": 7,
-      "engagementScore": 284,
-      "views": 20641
+      "engagementScore": 285,
+      "views": 21003
     },
     {
       "id": "2130592423931715623",
@@ -260,32 +247,70 @@
       "handle": "nntaleb",
       "createdAt": "2026-12-09T09:16:33+00:00",
       "createdAtMs": 1796807793000,
-      "likes": 242,
+      "likes": 246,
       "retweets": 17,
       "url": "https://x.com/nntaleb/status/2130592423931715623",
       "avatar": null,
       "slot": "engagement",
       "slot_order": 8,
-      "engagementScore": 259,
-      "views": 41805,
+      "engagementScore": 263,
+      "views": 42535,
       "media_url": "https://pbs.twimg.com/media/HYn03msWsAAi9RD?format=jpg&name=small",
       "media_alt": "Attached post media"
     },
     {
-      "id": "2130484379831136434",
-      "text": "'bout time\nSEC charges brokers with fraud linked to alleged China ‘pump and dump’ schemes https://www.ft.com/content/908eaa19-36c4-443a-9bbb-63083a7e97bf?syn-25a6b1a6=1",
-      "author": "BarbarianCap",
-      "handle": "BarbarianCap",
-      "createdAt": "2026-12-09T02:07:13+00:00",
-      "createdAtMs": 1796782033000,
-      "likes": 8,
-      "retweets": 0,
-      "url": "https://x.com/BarbarianCap/status/2130484379831136434",
+      "id": "2130738228705763691",
+      "text": "Boom!💥⚡ #Nuclear construction has now reached a new 35-year high🌋⚛️🏗️👷🌏😎 with 82 reactor builds of nearly 90 Gigawatts currently underway in 17 countries.🌏 39 nations have pledged to Triple global Nuclear capacity by 20503️⃣✖️⚛️✋ sending #Uranium demand soaring!🛢️☢️🛒🤠🐂",
+      "author": "quakes99",
+      "handle": "quakes99",
+      "createdAt": "2026-12-09T18:55:55+00:00",
+      "createdAtMs": 1796842555000,
+      "likes": 145,
+      "retweets": 28,
+      "url": "https://x.com/quakes99/status/2130738228705763691",
       "avatar": null,
       "slot": "engagement",
       "slot_order": 9,
-      "engagementScore": 8,
-      "views": 1410
+      "engagementScore": 173,
+      "views": 6039,
+      "media_url": "https://pbs.twimg.com/media/HZHnIGZb0AALpXv.jpg?name=orig",
+      "media_alt": "Attached post media"
+    },
+    {
+      "id": "2130789215885533350",
+      "text": "Russian army has liberated Blakytne and Odarivka in Zaporozhye region..",
+      "author": "colonelhomsi",
+      "handle": "colonelhomsi",
+      "createdAt": "2026-12-09T22:18:31+00:00",
+      "createdAtMs": 1796854711000,
+      "likes": 60,
+      "retweets": 3,
+      "url": "https://x.com/colonelhomsi/status/2130789215885533350",
+      "avatar": null,
+      "slot": "engagement",
+      "slot_order": 10,
+      "engagementScore": 63,
+      "views": 1311,
+      "media_url": "https://pbs.twimg.com/media/HZIVfYaWgAAzNwo.jpg?name=orig",
+      "media_alt": "Attached post media"
+    },
+    {
+      "id": "2130848305873654069",
+      "text": "This just feels like the canary...",
+      "author": "BarbarianCap",
+      "handle": "BarbarianCap",
+      "createdAt": "2026-12-10T02:13:20+00:00",
+      "createdAtMs": 1796868800000,
+      "likes": 6,
+      "retweets": 1,
+      "url": "https://x.com/BarbarianCap/status/2130848305873654069",
+      "avatar": null,
+      "slot": "engagement",
+      "slot_order": 11,
+      "engagementScore": 7,
+      "views": 897,
+      "media_url": "https://pbs.twimg.com/media/HZJLOJdWYAAeFv0.png?name=orig",
+      "media_alt": "Attached post media"
     }
   ]
 }
