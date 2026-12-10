@@ -2,124 +2,129 @@
   "ok": true,
   "status": "partial",
   "diagnostics": {
-    "attemptedAt": "2026-12-10T03:08:55.335074+00:00",
+    "attemptedAt": "2026-12-10T03:20:18.262792+00:00",
     "provider": "FxTwitter public (free)",
     "identity": null,
     "accountsRequested": 16,
-    "accountsSucceeded": 15,
+    "accountsSucceeded": 14,
     "sources": {
       "zerohedge": {
         "ok": true,
         "posts": 16,
-        "checkedAt": "2026-12-10T03:08:56.494768+00:00",
+        "checkedAt": "2026-12-10T03:20:20.566169+00:00",
         "error": null
       },
       "KobeissiLetter": {
         "ok": true,
         "posts": 18,
-        "checkedAt": "2026-12-10T03:08:57.618956+00:00",
+        "checkedAt": "2026-12-10T03:20:22.232163+00:00",
         "error": null
       },
       "BambroughKevin": {
         "ok": true,
         "posts": 12,
-        "checkedAt": "2026-12-10T03:08:59.205488+00:00",
+        "checkedAt": "2026-12-10T03:20:26.604744+00:00",
         "error": null
       },
       "hkuppy": {
         "ok": true,
         "posts": 8,
-        "checkedAt": "2026-12-10T03:09:04.156817+00:00",
+        "checkedAt": "2026-12-10T03:20:28.496762+00:00",
         "error": null
       },
       "quakes99": {
         "ok": true,
         "posts": 5,
-        "checkedAt": "2026-12-10T03:09:05.427842+00:00",
+        "checkedAt": "2026-12-10T03:20:33.633019+00:00",
         "error": null
       },
       "WatcherGuru": {
         "ok": true,
         "posts": 12,
-        "checkedAt": "2026-12-10T03:09:14.642446+00:00",
+        "checkedAt": "2026-12-10T03:20:39.242834+00:00",
         "error": null
       },
       "nntaleb": {
         "ok": true,
         "posts": 13,
-        "checkedAt": "2026-12-10T03:09:17.280223+00:00",
+        "checkedAt": "2026-12-10T03:20:42.129619+00:00",
         "error": null
       },
       "tferriss": {
         "ok": true,
         "posts": 9,
-        "checkedAt": "2026-12-10T03:09:18.866010+00:00",
+        "checkedAt": "2026-12-10T03:20:43.916949+00:00",
         "error": null
       },
       "JohnPolomny": {
         "ok": true,
         "posts": 1,
-        "checkedAt": "2026-12-10T03:09:23.690239+00:00",
+        "checkedAt": "2026-12-10T03:20:46.630480+00:00",
         "error": null
       },
       "SantiagoAuFund": {
-        "ok": false,
-        "posts": 0,
-        "checkedAt": "2026-12-10T03:09:27.907495+00:00",
-        "error": {
-          "code": "HTTPError",
-          "detail": "Free provider unavailable"
-        }
+        "ok": true,
+        "posts": 11,
+        "checkedAt": "2026-12-10T03:20:48.495093+00:00",
+        "error": null
       },
       "BarbarianCap": {
         "ok": true,
         "posts": 17,
-        "checkedAt": "2026-12-10T03:09:31.262995+00:00",
+        "checkedAt": "2026-12-10T03:20:53.318454+00:00",
         "error": null
       },
       "JoshYoung": {
         "ok": true,
         "posts": 11,
-        "checkedAt": "2026-12-10T03:09:32.998607+00:00",
+        "checkedAt": "2026-12-10T03:20:55.521525+00:00",
         "error": null
       },
       "wmiddelkoop": {
         "ok": true,
         "posts": 9,
-        "checkedAt": "2026-12-10T03:09:34.740204+00:00",
+        "checkedAt": "2026-12-10T03:20:56.983130+00:00",
         "error": null
       },
       "White_Rabbit_OG": {
         "ok": true,
         "posts": 13,
-        "checkedAt": "2026-12-10T03:09:36.842078+00:00",
+        "checkedAt": "2026-12-10T03:20:58.368340+00:00",
         "error": null
       },
       "colonelhomsi": {
-        "ok": true,
-        "posts": 15,
-        "checkedAt": "2026-12-10T03:09:38.402550+00:00",
-        "error": null
+        "ok": false,
+        "posts": 0,
+        "checkedAt": "2026-12-10T03:21:02.414416+00:00",
+        "error": {
+          "code": "HTTPError",
+          "detail": "Free provider unavailable"
+        }
       },
       "HydroGraphInc": {
-        "ok": true,
-        "posts": 19,
-        "checkedAt": "2026-12-10T03:09:39.937507+00:00",
-        "error": null
+        "ok": false,
+        "posts": 0,
+        "checkedAt": "2026-12-10T03:21:06.571584+00:00",
+        "error": {
+          "code": "HTTPError",
+          "detail": "Free provider unavailable"
+        }
       }
     },
     "errors": [
-      "SantiagoAuFund"
+      "colonelhomsi",
+      "HydroGraphInc"
     ],
     "status": "partial"
   },
   "count": 11,
   "accountsWithPosts": 11,
-  "fetchedAt": "2026-12-10T03:09:42.140889+00:00",
+  "fetchedAt": "2026-12-10T03:21:08.961124+00:00",
   "windowHours": 24,
   "curation": "top12_engagement_no_economist",
   "errors": [
-    "SantiagoAuFund"
+    "colonelhomsi",
+    "HydroGraphInc"
   ],
   "posts": [
     {
@@ -129,14 +134,14 @@
       "handle": "KobeissiLetter",
       "createdAt": "2026-12-09T22:02:31+00:00",
       "createdAtMs": 1796853751000,
-      "likes": 11408,
-      "retweets": 1115,
+      "likes": 11535,
+      "retweets": 1126,
       "url": "https://x.com/KobeissiLetter/status/2130785187923390976",
       "avatar": null,
       "slot": "engagement",
       "slot_order": 1,
-      "engagementScore": 12523,
-      "views": 1342767,
+      "engagementScore": 12661,
+      "views": 1370183,
       "media_url": "https://pbs.twimg.com/media/HZIQkCiWIAAcZxG.jpg?name=orig",
       "media_alt": "Attached post media"
     },
@@ -147,14 +152,14 @@
       "handle": "WatcherGuru",
       "createdAt": "2026-12-09T19:00:05+00:00",
       "createdAtMs": 1796842805000,
-      "likes": 8564,
-      "retweets": 884,
+      "likes": 8585,
+      "retweets": 886,
       "url": "https://x.com/WatcherGuru/status/2130739275889287343",
       "avatar": null,
       "slot": "engagement",
       "slot_order": 2,
-      "engagementScore": 9448,
-      "views": 884608,
+      "engagementScore": 9471,
+      "views": 888849,
       "media_url": "https://pbs.twimg.com/media/HZHpoqnWEAAEh5x.jpg",
       "media_alt": "Attached post media"
     },
@@ -165,14 +170,30 @@
       "handle": "zerohedge",
       "createdAt": "2026-12-10T00:08:23+00:00",
       "createdAtMs": 1796861303000,
-      "likes": 1458,
-      "retweets": 247,
+      "likes": 1517,
+      "retweets": 255,
       "url": "https://x.com/zerohedge/status/2130816862477054016",
       "avatar": null,
       "slot": "engagement",
       "slot_order": 3,
-      "engagementScore": 1705,
-      "views": 86222
+      "engagementScore": 1772,
+      "views": 88070
+    },
+    {
+      "id": "2130827581880459337",
+      "text": "Everybody has this backwards.  You want a strong dollar when you are reshoring.  Bc it makes the material needed to rebuild more affordable and it puts your competitors under extreme pressure from all the dollar debt they have already taken on.  When the capacity to actually make stuff has come back, then you want a weaker currency to make the sales of that stuff easier.",
+      "author": "SantiagoAuFund",
+      "handle": "SantiagoAuFund",
+      "createdAt": "2026-12-10T00:50:59+00:00",
+      "createdAtMs": 1796863859000,
+      "likes": 716,
+      "retweets": 73,
+      "url": "https://x.com/SantiagoAuFund/status/2130827581880459337",
+      "avatar": null,
+      "slot": "engagement",
+      "slot_order": 4,
+      "engagementScore": 789,
+      "views": 25045
     },
     {
       "id": "2130516946756030838",
@@ -186,9 +207,9 @@
       "url": "https://x.com/JoshYoung/status/2130516946756030838",
       "avatar": null,
       "slot": "engagement",
-      "slot_order": 4,
+      "slot_order": 5,
       "engagementScore": 428,
-      "views": 20935,
+      "views": 20954,
       "media_url": "https://pbs.twimg.com/media/HY944mpWoAEIdeL.jpg",
       "media_alt": "Attached post media"
     },
@@ -199,14 +220,14 @@
       "handle": "tferriss",
       "createdAt": "2026-12-09T18:36:40+00:00",
       "createdAtMs": 1796841400000,
-      "likes": 350,
-      "retweets": 22,
+      "likes": 358,
+      "retweets": 23,
       "url": "https://x.com/tferriss/status/2130733383680397554",
       "avatar": null,
       "slot": "engagement",
-      "slot_order": 5,
-      "engagementScore": 372,
-      "views": 43457
+      "slot_order": 6,
+      "engagementScore": 381,
+      "views": 44080
     },
     {
       "id": "2130683101135470848",
@@ -215,14 +236,14 @@
       "handle": "BambroughKevin",
       "createdAt": "2026-12-09T15:16:52+00:00",
       "createdAtMs": 1796829412000,
-      "likes": 282,
+      "likes": 284,
       "retweets": 23,
       "url": "https://x.com/BambroughKevin/status/2130683101135470848",
       "avatar": null,
       "slot": "engagement",
-      "slot_order": 6,
-      "engagementScore": 305,
-      "views": 13925
+      "slot_order": 7,
+      "engagementScore": 307,
+      "views": 13985
     },
     {
       "id": "2130636761185571153",
@@ -231,14 +252,14 @@
       "handle": "wmiddelkoop",
       "createdAt": "2026-12-09T12:12:43+00:00",
       "createdAtMs": 1796818363000,
-      "likes": 265,
+      "likes": 266,
       "retweets": 20,
       "url": "https://x.com/wmiddelkoop/status/2130636761185571153",
       "avatar": null,
       "slot": "engagement",
-      "slot_order": 7,
-      "engagementScore": 285,
-      "views": 21003
+      "slot_order": 8,
+      "engagementScore": 286,
+      "views": 21088
     },
     {
       "id": "2130592423931715623",
@@ -252,9 +273,9 @@
       "url": "https://x.com/nntaleb/status/2130592423931715623",
       "avatar": null,
       "slot": "engagement",
-      "slot_order": 8,
+      "slot_order": 9,
       "engagementScore": 263,
-      "views": 42535,
+      "views": 42673,
       "media_url": "https://pbs.twimg.com/media/HYn03msWsAAi9RD?format=jpg&name=small",
       "media_alt": "Attached post media"
     },
@@ -266,32 +287,14 @@
       "createdAt": "2026-12-09T18:55:55+00:00",
       "createdAtMs": 1796842555000,
       "likes": 145,
-      "retweets": 28,
+      "retweets": 29,
       "url": "https://x.com/quakes99/status/2130738228705763691",
       "avatar": null,
       "slot": "engagement",
-      "slot_order": 9,
-      "engagementScore": 173,
-      "views": 6039,
-      "media_url": "https://pbs.twimg.com/media/HZHnIGZb0AALpXv.jpg?name=orig",
-      "media_alt": "Attached post media"
-    },
-    {
-      "id": "2130789215885533350",
-      "text": "Russian army has liberated Blakytne and Odarivka in Zaporozhye region..",
-      "author": "colonelhomsi",
-      "handle": "colonelhomsi",
-      "createdAt": "2026-12-09T22:18:31+00:00",
-      "createdAtMs": 1796854711000,
-      "likes": 60,
-      "retweets": 3,
-      "url": "https://x.com/colonelhomsi/status/2130789215885533350",
-      "avatar": null,
-      "slot": "engagement",
       "slot_order": 10,
-      "engagementScore": 63,
-      "views": 1311,
-      "media_url": "https://pbs.twimg.com/media/HZIVfYaWgAAzNwo.jpg?name=orig",
+      "engagementScore": 174,
+      "views": 6100,
+      "media_url": "https://pbs.twimg.com/media/HZHnIGZb0AALpXv.jpg?name=orig",
       "media_alt": "Attached post media"
     },
     {
@@ -308,7 +311,7 @@
       "slot": "engagement",
       "slot_order": 11,
       "engagementScore": 7,
-      "views": 897,
+      "views": 958,
       "media_url": "https://pbs.twimg.com/media/HZJLOJdWYAAeFv0.png?name=orig",
       "media_alt": "Attached post media"
     }

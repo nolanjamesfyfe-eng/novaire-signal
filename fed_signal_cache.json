@@ -1,11 +1,29 @@
 {
   "calendar_source": "https://www.federalreserve.gov/monetarypolicy/fomccalendars.htm",
-  "fed_funds_rate": "3.75\u20134.00%",
-  "last_action": "Held steady",
-  "last_action_source": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20261028a.htm",
-  "last_decision": "October 28, 2026",
-  "last_meeting_date": "2026-10-28",
-  "next_decision": "December 9, 2026",
-  "next_meeting_date": "2026-12-09",
-  "verified_at": "2026-12-09T00:51:37.327522Z"
+  "commentary": {
+    "dots": {
+      "median": "4.6",
+      "prior": "4.1",
+      "prior_label": "September projection",
+      "source": "https://www.federalreserve.gov/monetarypolicy/fomcprojtabl20261209.htm",
+      "year": "2027"
+    },
+    "meeting_date": "2026-12-09",
+    "quotes": [
+      "Inflation, meanwhile, has remained too high.",
+      "The trends going into today\u2019s meeting showed that further action was needed.",
+      "So, by unanimous vote just earlier today, we removed a second dose of accommodation."
+    ],
+    "source": "https://www.federalreserve.gov/mediacenter/files/FOMCpresconf20261209.pdf",
+    "speaker": "Chair Warsh"
+  },
+  "fed_funds_rate": "4.00\u20134.25%",
+  "last_action": "Raised 0.25 percentage points",
+  "last_action_source": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20261209a.htm",
+  "last_decision": "December 9, 2026",
+  "last_meeting_date": "2026-12-09",
+  "next_decision": "January 27, 2027",
+  "next_meeting_date": "2027-01-27",
+  "previous_rate": "3.75\u20134.00%",
+  "verified_at": "2026-12-10T03:21:10.734214Z"
 }

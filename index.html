@@ -469,6 +469,18 @@
     .fed-prob i{font-style:normal}
     .fed-prob i:first-child{color:var(--green)}
     .fed-prob i:last-child{color:var(--blue)}
+    .fed-prob i.fed-odds-hike,.fed-summary-sentiment.fed-odds-hike{color:var(--red)}.fed-prob i.fed-odds-hold{color:var(--green)}.fed-prob i.fed-odds-cut{color:var(--blue)}
+    .fed-prob em a,.fed-voice a{color:var(--mute);text-decoration:none}.fed-prob em a:hover,.fed-voice a:hover{color:var(--gold)}
+    .fed-star{color:var(--gold);font-family:var(--sans,inherit);font-size:.7em;margin-left:2px;vertical-align:super;line-height:0}
+    .fed-move{font-weight:600}.fed-move-up{color:var(--red)!important}.fed-move-down{color:var(--green)!important}.fed-stale{color:var(--red)!important}
+    .fed-summary-move{font-size:.68rem;line-height:1.2;font-weight:600;white-space:nowrap}
+    .fed-voice{margin:18px 24px 0;padding-top:14px;border-top:1px solid var(--border)}
+    .fed-voice-head{display:flex;justify-content:space-between;gap:12px;flex-wrap:wrap;font-size:.53rem;text-transform:uppercase;letter-spacing:.1em;color:var(--dim);margin-bottom:8px}
+    .fed-meeting-day .fed-voice-head span:first-child{color:var(--gold)}
+    .fed-voice ul{margin:0;padding:0;list-style:none;display:grid;gap:6px}
+    .fed-voice li{font-family:var(--serif);font-size:.86rem;line-height:1.4;color:var(--text);padding-left:10px;border-left:2px solid var(--gold-dim,var(--border))}
+    .fed-dots{margin:10px 0 0;font-size:.62rem;color:var(--mute)}.fed-dots b{color:var(--gold);font-weight:600}
+    @media(max-width:620px){.fed-voice{margin:14px 14px 0}}
     @media(max-width:620px){.market-future{padding:9px 8px}.market-calendar{white-space:normal;text-align:center;line-height:1.45;width:100%}.fed-title{margin-left:14px}.fed-stat{padding:0 14px}}
     @media(max-width:400px){.market-futures{gap:7px}.market-future{padding:10px 6px}.market-title .wall-time{font-size:.92rem}}
 
@@ -704,25 +716,25 @@
     <summary><span class="card-title">🌤 Weather</span></summary>
     <div class="signal-accordion-body"><div class="weather-grid">
         <div class="weather-item">
-          <div class="condition live-clock" data-tz-offset="7" style="font-size:.7rem;margin-bottom:3px;letter-spacing:.08em;font-weight:600">10:09</div>
+          <div class="condition live-clock" data-tz-offset="7" style="font-size:.7rem;margin-bottom:3px;letter-spacing:.08em;font-weight:600">10:21</div>
           <div class="city">🇹🇭 Bangkok</div>
-          <div class="temp">28°C</div>
+          <div class="temp">29°C</div>
           <div class="weather-range"><span>H 32°</span><span>L 24°</span></div>
-          <div class="condition">Light Drizzle 🌦</div>
+          <div class="condition">Partly Cloudy ⛅</div>
           <div class="condition" style="margin-top:2px;font-style:italic">Cool Season</div>
-          <div class="condition" style="margin-top:3px;font-size:.58rem;opacity:.7">💧 79% · AQI 110 (Unhealthy (SG))</div>
+          <div class="condition" style="margin-top:3px;font-size:.58rem;opacity:.7">💧 78% · AQI 110 (Unhealthy (SG))</div>
         </div>
         <div class="weather-item">
-          <div class="condition live-clock" data-tz-offset="-6" style="font-size:.7rem;margin-bottom:3px;letter-spacing:.08em;font-weight:600">21:09</div>
+          <div class="condition live-clock" data-tz-offset="-6" style="font-size:.7rem;margin-bottom:3px;letter-spacing:.08em;font-weight:600">21:21</div>
           <div class="city">🇨🇦 Edmonton</div>
           <div class="temp">0°C</div>
           <div class="weather-range"><span>H 3°</span><span>L -2°</span></div>
           <div class="condition">Overcast ☁️</div>
           <div class="condition" style="margin-top:2px;font-style:italic">Winter</div>
-          <div class="condition" style="margin-top:3px;font-size:.58rem;opacity:.7">💧 54% · AQI 24 (Good)</div>
+          <div class="condition" style="margin-top:3px;font-size:.58rem;opacity:.7">💧 55% · AQI 24 (Good)</div>
         </div>
         <div class="weather-item">
-          <div class="condition live-clock" data-tz-offset="-5" style="font-size:.7rem;margin-bottom:3px;letter-spacing:.08em;font-weight:600">22:09</div>
+          <div class="condition live-clock" data-tz-offset="-5" style="font-size:.7rem;margin-bottom:3px;letter-spacing:.08em;font-weight:600">22:21</div>
           <div class="city">🇨🇴 Medellín</div>
           <div class="temp">19°C</div>
           <div class="weather-range"><span>H 28°</span><span>L 18°</span></div>
@@ -731,7 +743,7 @@
           <div class="condition" style="margin-top:3px;font-size:.58rem;opacity:.7">💧 97% · AQI 61 (Moderate)</div>
         </div>
         <div class="weather-item">
-          <div class="condition live-clock" data-tz-offset="-3" style="font-size:.7rem;margin-bottom:3px;letter-spacing:.08em;font-weight:600">00:09</div>
+          <div class="condition live-clock" data-tz-offset="-3" style="font-size:.7rem;margin-bottom:3px;letter-spacing:.08em;font-weight:600">00:21</div>
           <div class="city">🇺🇾 Montevideo</div>
           <div class="temp">21°C</div>
           <div class="weather-range"><span>H 23°</span><span>L 19°</span></div>
@@ -746,20 +758,20 @@
   <div class="card market-card">
     <div class="card-title market-title"><span class="market-title-label">🗽 Wall Street</span><b class="wall-time live-clock" data-tz="America/New_York" data-tz-offset="-4" title="New York time"></b></div>
     <div class="market-futures" aria-label="Live US index futures">
-        <a class="market-future market-link" data-future-symbol="ES=F" data-quote-time="2026-12-10T02:58:49Z" title="CME/CBOT front-month future · Yahoo Finance · CME/CBOT front month" href="https://www.investing.com/indices/us-spx-500-futures" target="_blank" rel="noopener" aria-label="S&amp;P 500 live chart on Investing.com">
+        <a class="market-future market-link" data-future-symbol="ES=F" data-quote-time="2026-12-10T03:10:10Z" title="CME/CBOT front-month future · Yahoo Finance · CME/CBOT front month" href="https://www.investing.com/indices/us-spx-500-futures" target="_blank" rel="noopener" aria-label="S&amp;P 500 live chart on Investing.com">
           <span>S&amp;P 500</span>
-          <b data-future-price>7,220.25</b>
-          <em data-future-change class="negative">-0.61%</em>
+          <b data-future-price>7,218.75</b>
+          <em data-future-change class="negative">-0.63%</em>
         </a>
-        <a class="market-future market-link" data-future-symbol="NQ=F" data-quote-time="2026-12-10T02:58:45Z" title="CME/CBOT front-month future · Yahoo Finance · CME/CBOT front month" href="https://www.investing.com/indices/nq-100-futures" target="_blank" rel="noopener" aria-label="Nasdaq 100 live chart on Investing.com">
+        <a class="market-future market-link" data-future-symbol="NQ=F" data-quote-time="2026-12-10T03:10:09Z" title="CME/CBOT front-month future · Yahoo Finance · CME/CBOT front month" href="https://www.investing.com/indices/nq-100-futures" target="_blank" rel="noopener" aria-label="Nasdaq 100 live chart on Investing.com">
           <span>NASDAQ 100</span>
-          <b data-future-price>26,608.25</b>
-          <em data-future-change class="negative">-1.03%</em>
+          <b data-future-price>26,602.75</b>
+          <em data-future-change class="negative">-1.05%</em>
         </a>
-        <a class="market-future market-link" data-future-symbol="YM=F" data-quote-time="2026-12-10T02:58:24Z" title="CME/CBOT front-month future · Yahoo Finance · CME/CBOT front month" href="https://www.investing.com/indices/us-30-futures" target="_blank" rel="noopener" aria-label="Dow Jones live chart on Investing.com">
+        <a class="market-future market-link" data-future-symbol="YM=F" data-quote-time="2026-12-10T03:10:00Z" title="CME/CBOT front-month future · Yahoo Finance · CME/CBOT front month" href="https://www.investing.com/indices/us-30-futures" target="_blank" rel="noopener" aria-label="Dow Jones live chart on Investing.com">
           <span>DOW JONES</span>
-          <b data-future-price>50,512.00</b>
-          <em data-future-change class="negative">-0.55%</em>
+          <b data-future-price>50,503.00</b>
+          <em data-future-change class="negative">-0.57%</em>
         </a></div>
     <div class="market-calendar">NYSE Christmas · Dec 25 <span>·</span> TSX Christmas · Dec 25</div>
   </div>
@@ -772,22 +784,22 @@
         <a class="commodity-item market-link" data-commodity="GOLD" href="https://www.investing.com/commodities/gold" target="_blank" rel="noopener" aria-label="Gold live chart on Investing.com">
           <div class="commodity-name c-gold">Gold</div>
           <div class="commodity-price"><span class="commodity-price-value" data-comm-price="GOLD">$3,807</span><span class="commodity-unit">/oz</span></div>
-          <div class="commodity-change" data-comm-chg="GOLD"><span class="positive">+0.14%</span></div>
+          <div class="commodity-change" data-comm-chg="GOLD"><span class="positive">+0.13%</span></div>
         </a>
         <a class="commodity-item market-link" data-commodity="SILVER" href="https://www.investing.com/commodities/silver" target="_blank" rel="noopener" aria-label="Silver live chart on Investing.com">
           <div class="commodity-name c-silver">Silver</div>
-          <div class="commodity-price"><span class="commodity-price-value" data-comm-price="SILVER">$45.65</span><span class="commodity-unit">/oz</span></div>
-          <div class="commodity-change" data-comm-chg="SILVER"><span class="positive">+0.39%</span></div>
+          <div class="commodity-price"><span class="commodity-price-value" data-comm-price="SILVER">$45.69</span><span class="commodity-unit">/oz</span></div>
+          <div class="commodity-change" data-comm-chg="SILVER"><span class="positive">+0.49%</span></div>
         </a>
         <a class="commodity-item market-link" data-commodity="COPPER" href="https://www.investing.com/commodities/copper" target="_blank" rel="noopener" aria-label="Copper live chart on Investing.com">
           <div class="commodity-name c-copper">Copper</div>
-          <div class="commodity-price"><span class="commodity-price-value" data-comm-price="COPPER">$5.6040</span><span class="commodity-unit">/lb</span></div>
-          <div class="commodity-change" data-comm-chg="COPPER"><span class="positive">+0.46%</span></div>
+          <div class="commodity-price"><span class="commodity-price-value" data-comm-price="COPPER">$5.6095</span><span class="commodity-unit">/lb</span></div>
+          <div class="commodity-change" data-comm-chg="COPPER"><span class="positive">+0.56%</span></div>
         </a>
         <a class="commodity-item market-link" data-commodity="WTI" href="https://www.investing.com/commodities/crude-oil" target="_blank" rel="noopener" aria-label="Crude Oil live chart on Investing.com">
           <div class="commodity-name c-oil">Crude Oil</div>
-          <div class="commodity-price"><span class="commodity-price-value" data-comm-price="WTI">$81.71</span><span class="commodity-unit">/bbl</span></div>
-          <div class="commodity-change" data-comm-chg="WTI"><span class="negative">-0.37%</span></div>
+          <div class="commodity-price"><span class="commodity-price-value" data-comm-price="WTI">$81.75</span><span class="commodity-unit">/bbl</span></div>
+          <div class="commodity-change" data-comm-chg="WTI"><span class="negative">-0.32%</span></div>
         </a>
         <a class="commodity-item market-link" data-commodity="URANIUM_SPOT" href="https://www.investing.com/commodities/uranium-futures" target="_blank" rel="noopener" aria-label="Uranium live chart on Investing.com">
           <div class="commodity-name c-uranium">Uranium</div>
@@ -796,8 +808,8 @@
         </a>
         <a class="commodity-item market-link" data-commodity="DIESEL" title="Front-month NY Harbor ULSD futures × 42 gallons" href="https://www.investing.com/commodities/heating-oil" target="_blank" rel="noopener" aria-label="Diesel live chart on Investing.com">
           <div class="commodity-name c-gas">Diesel</div>
-          <div class="commodity-price"><span class="commodity-price-value" data-comm-price="DIESEL">$141.25</span><span class="commodity-unit">/bbl</span></div>
-          <div class="commodity-change" data-comm-chg="DIESEL"><span class="negative">-0.17%</span></div>
+          <div class="commodity-price"><span class="commodity-price-value" data-comm-price="DIESEL">$141.23</span><span class="commodity-unit">/bbl</span></div>
+          <div class="commodity-change" data-comm-chg="DIESEL"><span class="negative">-0.18%</span></div>
         </a>
     </div>
   </div>
@@ -809,43 +821,43 @@
       
         <a class="crypto-item market-link" data-coin="BTC" href="https://www.investing.com/crypto/bitcoin" target="_blank" rel="noopener" aria-label="BTC live chart on Investing.com">
           <div class="crypto-symbol" style="color:#f7931a">BTC</div>
-          <div class="crypto-price" data-crypto-price="BTC">$49,043</div>
-          <div class="crypto-change" data-crypto-chg="BTC"><span class="positive">+4.28%</span></div>
+          <div class="crypto-price" data-crypto-price="BTC">$49,006</div>
+          <div class="crypto-change" data-crypto-chg="BTC"><span class="positive">+4.12%</span></div>
         </a>
         <a class="crypto-item market-link" data-coin="ETH" href="https://www.investing.com/crypto/ethereum" target="_blank" rel="noopener" aria-label="ETH live chart on Investing.com">
           <div class="crypto-symbol" style="color:#627eea">ETH</div>
           <div class="crypto-price" data-crypto-price="ETH">$1,483</div>
-          <div class="crypto-change" data-crypto-chg="ETH"><span class="positive">+4.89%</span></div>
+          <div class="crypto-change" data-crypto-chg="ETH"><span class="positive">+4.76%</span></div>
         </a>
         <a class="crypto-item market-link" data-coin="SOL" href="https://www.investing.com/crypto/solana" target="_blank" rel="noopener" aria-label="SOL live chart on Investing.com">
           <div class="crypto-symbol" style="color:#9945ff">SOL</div>
-          <div class="crypto-price" data-crypto-price="SOL">$61.10</div>
-          <div class="crypto-change" data-crypto-chg="SOL"><span class="positive">+3.21%</span></div>
+          <div class="crypto-price" data-crypto-price="SOL">$61.01</div>
+          <div class="crypto-change" data-crypto-chg="SOL"><span class="positive">+3.23%</span></div>
         </a>
         <a class="crypto-item market-link" data-coin="ZEC" href="https://www.investing.com/crypto/zcash" target="_blank" rel="noopener" aria-label="ZEC live chart on Investing.com">
           <div class="crypto-symbol" style="color:#f4b728">ZEC</div>
-          <div class="crypto-price" data-crypto-price="ZEC">$790.32</div>
-          <div class="crypto-change" data-crypto-chg="ZEC"><span class="positive">+5.38%</span></div>
+          <div class="crypto-price" data-crypto-price="ZEC">$796.28</div>
+          <div class="crypto-change" data-crypto-chg="ZEC"><span class="positive">+6.42%</span></div>
         </a>
         <a class="crypto-item market-link" data-coin="ADA" href="https://www.investing.com/crypto/cardano" target="_blank" rel="noopener" aria-label="ADA live chart on Investing.com">
           <div class="crypto-symbol" style="color:#2a6df4">ADA</div>
-          <div class="crypto-price" data-crypto-price="ADA">$0.1293</div>
-          <div class="crypto-change" data-crypto-chg="ADA"><span class="positive">+2.13%</span></div>
+          <div class="crypto-price" data-crypto-price="ADA">$0.1295</div>
+          <div class="crypto-change" data-crypto-chg="ADA"><span class="positive">+2.29%</span></div>
         </a>
         <a class="crypto-item market-link" data-coin="SUI" href="https://www.investing.com/crypto/sui" target="_blank" rel="noopener" aria-label="SUI live chart on Investing.com">
           <div class="crypto-symbol" style="color:#6fd7ff">SUI</div>
-          <div class="crypto-price" data-crypto-price="SUI">$0.5955</div>
-          <div class="crypto-change" data-crypto-chg="SUI"><span class="positive">+2.18%</span></div>
+          <div class="crypto-price" data-crypto-price="SUI">$0.5964</div>
+          <div class="crypto-change" data-crypto-chg="SUI"><span class="positive">+2.37%</span></div>
         </a>
         <a class="crypto-item market-link" data-coin="TON" href="https://www.investing.com/crypto/toncoin" target="_blank" rel="noopener" aria-label="TON live chart on Investing.com">
           <div class="crypto-symbol" style="color:#0098ea">TON</div>
-          <div class="crypto-price" data-crypto-price="TON">$0.7720</div>
-          <div class="crypto-change" data-crypto-chg="TON"><span class="positive">+3.07%</span></div>
+          <div class="crypto-price" data-crypto-price="TON">$0.7730</div>
+          <div class="crypto-change" data-crypto-chg="TON"><span class="positive">+3.34%</span></div>
         </a>
         <a class="crypto-item market-link" data-coin="NIGHT" href="https://www.investing.com/crypto/midnight-network" target="_blank" rel="noopener" aria-label="NIGHT live chart on Investing.com">
           <div class="crypto-symbol" style="color:#7868ff">NIGHT</div>
           <div class="crypto-price" data-crypto-price="NIGHT">$0.0439</div>
-          <div class="crypto-change" data-crypto-chg="NIGHT"><span class="negative">-0.34%</span></div>
+          <div class="crypto-change" data-crypto-chg="NIGHT"><span class="negative">-0.43%</span></div>
         </a>
     </div>
   </div>
@@ -1114,18 +1126,22 @@
 
   <!-- FED SIGNAL — intentionally lower because it updates less often -->
 
-  <details class="card fed-card signal-accordion compact-market-accordion" id="fed-signal-card">
+  <details class="card fed-card signal-accordion compact-market-accordion fed-meeting-day" id="fed-signal-card">
     <summary>
       <div class="fed-title card-title"><span class="compact-peer-icon">🏛️</span> <span class="compact-peer-label">Fed Signal</span></div>
-      <span class="fed-summary-rate">3.75–4.00%</span>
-      <span class="fed-summary-sentiment">Hold 20%</span>
+      <span class="fed-summary-rate">4.00–4.25%<sup class="fed-star" title="FOMC decision day">*</sup></span>
+      <span class="fed-summary-move fed-move-up" title="from 3.75–4.00%">▲ +25bp</span><span class="fed-summary-sentiment fed-odds-hike">Hike 68%</span>
     </summary>
     <div class="signal-accordion-body fed-compact">
       <div class="fed-stats">
-        <div class="fed-stat"><span>Rate</span><b class="fed-rate">3.75–4.00%</b></div>
-        <div class="fed-stat fed-last"><span>Last meeting</span><b>October 28, 2026</b><em>Held steady</em></div>
-        <div class="fed-stat fed-fomc"><span>Next FOMC</span><b>December 9, 2026</b><em>-1 days</em></div>
-        <div class="fed-stat fed-prob"><span>CME FedWatch</span><b><i>Hold 20%</i><i>Cut 0%</i></b></div>
+        <div class="fed-stat"><span>Rate</span><b class="fed-rate">4.00–4.25%<sup class="fed-star" title="FOMC decision day">*</sup></b><em class="fed-move fed-move-up">▲ +25bp<br>from 3.75–4.00%</em></div>
+        <div class="fed-stat fed-last"><span>Last meeting</span><b>December 9, 2026<sup class="fed-star" title="FOMC decision day">*</sup></b><em>Raised 0.25 percentage points</em></div>
+        <div class="fed-stat fed-fomc"><span>Next FOMC</span><b>January 27, 2027</b><em>48 days</em></div>
+        <div class="fed-stat fed-prob"><span>Market odds · Jan</span><b><i class="fed-odds-hike">Hike 68%</i><i class="fed-odds-hold">Hold 32%</i></b><em><a href="https://polymarket.com/event/fed-decision-in-january-20260729233815502" target="_blank" rel="noopener">Polymarket ↗</a></em></div>
+      </div>
+      <div class="fed-voice">
+        <div class="fed-voice-head"><span>* Decision day · December 9, 2026</span><span>Chair Warsh on the rate cycle · <a href="https://www.federalreserve.gov/mediacenter/files/FOMCpresconf20261209.pdf" target="_blank" rel="noopener">transcript ↗</a></span></div>
+        <ul><li>“Inflation, meanwhile, has remained too high.”</li><li>“The trends going into today’s meeting showed that further action was needed.”</li><li>“So, by unanimous vote just earlier today, we removed a second dose of accommodation.”</li></ul><p class="fed-dots">Dot plot: median 2027 year-end rate <b>4.6%</b> vs 4.1% in the September projection · <a href="https://www.federalreserve.gov/monetarypolicy/fomcprojtabl20261209.htm" target="_blank" rel="noopener">SEP ↗</a></p>
       </div>
     </div>
   </details>
@@ -1138,7 +1154,7 @@
     <div class="signal-accordion-body">
       <div style="font-size:.65rem;color:var(--mute);margin-bottom:6px">Live Alpaca holdings · 0 trades · Since Feb 24, 2026</div>
       <div data-alpaca-positions>
-      <div data-alpaca-symbol="URNJ" style="display:flex;justify-content:space-between;padding:3px 0;font-size:.75rem"><span style="color:var(--text)">🟢 URNJ <span class="alpaca-weight" style="color:var(--mute)">· 35.7% weight</span></span><span style="font-weight:600;color:var(--red)">-49.5%</span></div><div data-alpaca-symbol="EXK" style="display:flex;justify-content:space-between;padding:3px 0;font-size:.75rem"><span style="color:var(--text)">🟢 EXK <span class="alpaca-weight" style="color:var(--mute)">· 32.6% weight</span></span><span style="font-weight:600;color:var(--red)">-15.3%</span></div><div data-alpaca-symbol="SILJ" style="display:flex;justify-content:space-between;padding:3px 0;font-size:.75rem"><span style="color:var(--text)">🟢 SILJ <span class="alpaca-weight" style="color:var(--mute)">· 27.2% weight</span></span><span style="font-weight:600;color:var(--red)">-20.8%</span></div><div data-alpaca-symbol="SMR" style="display:flex;justify-content:space-between;padding:3px 0;font-size:.75rem"><span style="color:var(--text)">🟢 SMR <span class="alpaca-weight" style="color:var(--mute)">· 4.5% weight</span></span><span style="font-weight:600;color:var(--red)">-75.6%</span></div>
+      <div data-alpaca-symbol="URNJ" style="display:flex;justify-content:space-between;padding:3px 0;font-size:.75rem"><span style="color:var(--text)">🟢 URNJ <span class="alpaca-weight" style="color:var(--mute)">· 35.7% weight</span></span><span style="font-weight:600;color:var(--red)">-49.5%</span></div><div data-alpaca-symbol="EXK" style="display:flex;justify-content:space-between;padding:3px 0;font-size:.75rem"><span style="color:var(--text)">🟢 EXK <span class="alpaca-weight" style="color:var(--mute)">· 32.6% weight</span></span><span style="font-weight:600;color:var(--red)">-15.2%</span></div><div data-alpaca-symbol="SILJ" style="display:flex;justify-content:space-between;padding:3px 0;font-size:.75rem"><span style="color:var(--text)">🟢 SILJ <span class="alpaca-weight" style="color:var(--mute)">· 27.2% weight</span></span><span style="font-weight:600;color:var(--red)">-20.8%</span></div><div data-alpaca-symbol="SMR" style="display:flex;justify-content:space-between;padding:3px 0;font-size:.75rem"><span style="color:var(--text)">🟢 SMR <span class="alpaca-weight" style="color:var(--mute)">· 4.5% weight</span></span><span style="font-weight:600;color:var(--red)">-75.7%</span></div>
       </div>
     </div>
   </details><script>document.getElementById("darvas-card")?.removeAttribute("open");</script>
@@ -1149,7 +1165,7 @@
     <summary><span class="card-title"><span class="compact-peer-icon">🇹🇭</span> <span class="compact-peer-label">Thailand</span></span></summary>
     <div class="signal-accordion-body">
       <h3 class="thai-news-header">Thailand Expat Brief · Visa, Safety, Scandals</h3>
-      <div id="thai-news-feed" class="compact-feed-card thai-news-feed"><!-- Live check marker: expat brief has a real source, URL, summary, and score; verified Dec 10, 10:09 BKK --><div class="feed-card-grid"><article class="feed-card zh-feed-card thai-feed-card" data-thai-expat-brief="verified" data-title-limit="110" data-excerpt-limit="140" data-published-at="2026-12-09T09:27:39+00:00" data-thai-source="The Thaiger" data-thai-score="39" data-thai-url="https://thethaiger.com/news/bangkok/vietnamese-arrested-at-luxury-bangkok-drug-party"><div class="feed-card-body"><div class="feed-card-media"><img class="feed-thumb" src="/api/thai-image?u=https%3A%2F%2Fthethaiger.com%2Fwp-content%2Fuploads%2F2026%2F12%2F%E0%B8%AA%E0%B8%B3%E0%B9%80%E0%B8%99%E0%B8%B2%E0%B8%82%E0%B8%AD%E0%B8%87-23-34-2026-12-09T162604.204.jpg" alt="" width="80" height="60" loading="lazy" decoding="async" onerror="this.closest('.feed-card-media').remove()"></div><div class="feed-card-copy"><a href="https://thethaiger.com/news/bangkok/vietnamese-arrested-at-luxury-bangkok-drug-party" class="feed-card-title" target="_blank" rel="noopener" title="16 Vietnamese nationals arrested at luxury Bangkok drug party" aria-label="16 Vietnamese nationals arrested at luxury Bangkok drug party">16 Vietnamese nationals arrested at luxury Bangkok drug party</a><p class="feed-card-excerpt thai-news-summary">Immigration police arrested 16 Vietnamese nationals during a raid on a drug party at a luxury pool villa in Bangkok yesterday, December…</p></div></div><a class="feed-card-source" href="https://thethaiger.com/news/bangkok/vietnamese-arrested-at-luxury-bangkok-drug-party" target="_blank" rel="noopener" title="Published Dec 9, 16:27 BKK">The Thaiger → <time datetime="2026-12-09T09:27:39+00:00">Dec 9, 16:27 BKK</time></a></article><article class="feed-card zh-feed-card thai-feed-card" data-thai-expat-brief="verified" data-title-limit="110" data-excerpt-limit="140" data-published-at="2026-12-10T02:34:49+00:00" data-thai-source="The Thaiger" data-thai-score="34" data-thai-url="https://thethaiger.com/news/phuket/russian-man-faces-10000-baht-fine-unlicensed-jet-ski-phuket"><div class="feed-card-body"><div class="feed-card-media"><img class="feed-thumb" src="/api/thai-image?u=https%3A%2F%2Fthethaiger.com%2Fwp-content%2Fuploads%2F2026%2F12%2F%E0%B8%AA%E0%B8%B3%E0%B9%80%E0%B8%99%E0%B8%B2%E0%B8%82%E0%B8%AD%E0%B8%87-23-34-2026-12-10T093212.354.jpg" alt="" width="80" height="60" loading="lazy" decoding="async" onerror="this.closest('.feed-card-media').remove()"></div><div class="feed-card-copy"><a href="https://thethaiger.com/news/phuket/russian-man-faces-10000-baht-fine-unlicensed-jet-ski-phuket" class="feed-card-title" target="_blank" rel="noopener" title="Russian man faces 10,000 baht fine for unlicensed jet ski in Phuket" aria-label="Russian man faces 10,000 baht fine for unlicensed jet ski in Phuket">Russian man faces 10,000 baht fine for unlicensed jet ski in Phuket</a><p class="feed-card-excerpt thai-news-summary">A 33 year old Russian man faces a fine of up to 10,000 baht for using an unregistered jet ski in Phuket after online allegations that he…</p></div></div><a class="feed-card-source" href="https://thethaiger.com/news/phuket/russian-man-faces-10000-baht-fine-unlicensed-jet-ski-phuket" target="_blank" rel="noopener" title="Published Dec 10, 09:34 BKK">The Thaiger → <time datetime="2026-12-10T02:34:49+00:00">Dec 10, 09:34 BKK</time></a></article><article class="feed-card zh-feed-card thai-feed-card" data-thai-expat-brief="verified" data-title-limit="110" data-excerpt-limit="140" data-published-at="2026-12-09T22:43:00+00:00" data-thai-source="Bangkok Post" data-thai-score="34" data-thai-url="https://www.bangkokpost.com/business/general/3369734/cybercriminals-face-tough-sec-crackdown"><div class="feed-card-body"><div class="feed-card-media"><img class="feed-thumb" src="/api/thai-image?u=https%3A%2F%2Fstatic.bangkokpost.com%2Fmedia%2Fcontent%2F20261210%2Fc1_3369734_261210054326_700.jpg" alt="" width="80" height="60" loading="lazy" decoding="async" onerror="this.closest('.feed-card-media').remove()"></div><div class="feed-card-copy"><a href="https://www.bangkokpost.com/business/general/3369734/cybercriminals-face-tough-sec-crackdown" class="feed-card-title" target="_blank" rel="noopener" title="Cybercriminals face tough SEC crackdown" aria-label="Cybercriminals face tough SEC crackdown">Cybercriminals face tough SEC crackdown</a><p class="feed-card-excerpt thai-news-summary">The Securities and Exchange Commission (SEC) has stepped up enforcement efforts to prevent Thailand&#x27;s capital market and digital asset…</p></div></div><a class="feed-card-source" href="https://www.bangkokpost.com/business/general/3369734/cybercriminals-face-tough-sec-crackdown" target="_blank" rel="noopener" title="Published Dec 10, 05:43 BKK">Bangkok Post → <time datetime="2026-12-09T22:43:00+00:00">Dec 10, 05:43 BKK</time></a></article></div></div>
+      <div id="thai-news-feed" class="compact-feed-card thai-news-feed"><!-- Live check marker: expat brief has a real source, URL, summary, and score; verified Dec 10, 10:21 BKK --><div class="feed-card-grid"><article class="feed-card zh-feed-card thai-feed-card" data-thai-expat-brief="verified" data-title-limit="110" data-excerpt-limit="140" data-published-at="2026-12-09T09:27:39+00:00" data-thai-source="The Thaiger" data-thai-score="39" data-thai-url="https://thethaiger.com/news/bangkok/vietnamese-arrested-at-luxury-bangkok-drug-party"><div class="feed-card-body"><div class="feed-card-media"><img class="feed-thumb" src="/api/thai-image?u=https%3A%2F%2Fthethaiger.com%2Fwp-content%2Fuploads%2F2026%2F12%2F%E0%B8%AA%E0%B8%B3%E0%B9%80%E0%B8%99%E0%B8%B2%E0%B8%82%E0%B8%AD%E0%B8%87-23-34-2026-12-09T162604.204.jpg" alt="" width="80" height="60" loading="lazy" decoding="async" onerror="this.closest('.feed-card-media').remove()"></div><div class="feed-card-copy"><a href="https://thethaiger.com/news/bangkok/vietnamese-arrested-at-luxury-bangkok-drug-party" class="feed-card-title" target="_blank" rel="noopener" title="16 Vietnamese nationals arrested at luxury Bangkok drug party" aria-label="16 Vietnamese nationals arrested at luxury Bangkok drug party">16 Vietnamese nationals arrested at luxury Bangkok drug party</a><p class="feed-card-excerpt thai-news-summary">Immigration police arrested 16 Vietnamese nationals during a raid on a drug party at a luxury pool villa in Bangkok yesterday, December…</p></div></div><a class="feed-card-source" href="https://thethaiger.com/news/bangkok/vietnamese-arrested-at-luxury-bangkok-drug-party" target="_blank" rel="noopener" title="Published Dec 9, 16:27 BKK">The Thaiger → <time datetime="2026-12-09T09:27:39+00:00">Dec 9, 16:27 BKK</time></a></article><article class="feed-card zh-feed-card thai-feed-card" data-thai-expat-brief="verified" data-title-limit="110" data-excerpt-limit="140" data-published-at="2026-12-10T02:34:49+00:00" data-thai-source="The Thaiger" data-thai-score="34" data-thai-url="https://thethaiger.com/news/phuket/russian-man-faces-10000-baht-fine-unlicensed-jet-ski-phuket"><div class="feed-card-body"><div class="feed-card-media"><img class="feed-thumb" src="/api/thai-image?u=https%3A%2F%2Fthethaiger.com%2Fwp-content%2Fuploads%2F2026%2F12%2F%E0%B8%AA%E0%B8%B3%E0%B9%80%E0%B8%99%E0%B8%B2%E0%B8%82%E0%B8%AD%E0%B8%87-23-34-2026-12-10T093212.354.jpg" alt="" width="80" height="60" loading="lazy" decoding="async" onerror="this.closest('.feed-card-media').remove()"></div><div class="feed-card-copy"><a href="https://thethaiger.com/news/phuket/russian-man-faces-10000-baht-fine-unlicensed-jet-ski-phuket" class="feed-card-title" target="_blank" rel="noopener" title="Russian man faces 10,000 baht fine for unlicensed jet ski in Phuket" aria-label="Russian man faces 10,000 baht fine for unlicensed jet ski in Phuket">Russian man faces 10,000 baht fine for unlicensed jet ski in Phuket</a><p class="feed-card-excerpt thai-news-summary">A 33 year old Russian man faces a fine of up to 10,000 baht for using an unregistered jet ski in Phuket after online allegations that he…</p></div></div><a class="feed-card-source" href="https://thethaiger.com/news/phuket/russian-man-faces-10000-baht-fine-unlicensed-jet-ski-phuket" target="_blank" rel="noopener" title="Published Dec 10, 09:34 BKK">The Thaiger → <time datetime="2026-12-10T02:34:49+00:00">Dec 10, 09:34 BKK</time></a></article><article class="feed-card zh-feed-card thai-feed-card" data-thai-expat-brief="verified" data-title-limit="110" data-excerpt-limit="140" data-published-at="2026-12-09T22:43:00+00:00" data-thai-source="Bangkok Post" data-thai-score="34" data-thai-url="https://www.bangkokpost.com/business/general/3369734/cybercriminals-face-tough-sec-crackdown"><div class="feed-card-body"><div class="feed-card-media"><img class="feed-thumb" src="/api/thai-image?u=https%3A%2F%2Fstatic.bangkokpost.com%2Fmedia%2Fcontent%2F20261210%2Fc1_3369734_261210054326_700.jpg" alt="" width="80" height="60" loading="lazy" decoding="async" onerror="this.closest('.feed-card-media').remove()"></div><div class="feed-card-copy"><a href="https://www.bangkokpost.com/business/general/3369734/cybercriminals-face-tough-sec-crackdown" class="feed-card-title" target="_blank" rel="noopener" title="Cybercriminals face tough SEC crackdown" aria-label="Cybercriminals face tough SEC crackdown">Cybercriminals face tough SEC crackdown</a><p class="feed-card-excerpt thai-news-summary">The Securities and Exchange Commission (SEC) has stepped up enforcement efforts to prevent Thailand&#x27;s capital market and digital asset…</p></div></div><a class="feed-card-source" href="https://www.bangkokpost.com/business/general/3369734/cybercriminals-face-tough-sec-crackdown" target="_blank" rel="noopener" title="Published Dec 10, 05:43 BKK">Bangkok Post → <time datetime="2026-12-09T22:43:00+00:00">Dec 10, 05:43 BKK</time></a></article></div></div>
     </div>
   </details>
 
@@ -1196,7 +1212,7 @@
             <span class="latest-novaire-chevron" aria-hidden="true"></span>
           </summary>
           <div class="latest-novaire-detail">
-            <div class="latest-novaire-metrics"><span><b>1.2K</b> views</span><span><b>314</b> likes</span><span>metrics checked 2026-12-10</span><span class="metric-winner">Top engagement</span></div>
+            <div class="latest-novaire-metrics"><span><b>1.2K</b> views</span><span><b>69</b> likes</span><span>metrics checked 2026-12-10</span><span class="metric-winner">Top engagement</span></div>
             <a href="https://www.youtube.com/shorts/N1kMIpXLLyo" target="_blank" rel="noopener">Watch Short →</a>
           </div>
         </details><details class="latest-novaire-item">
@@ -1246,7 +1262,7 @@
     <summary><span class="card-title"><span class="compact-peer-icon">☑</span> <span class="compact-peer-label">Daily Tasks</span></span><span class="accordion-score">5 incomplete</span></summary>
     <div class="signal-accordion-body" aria-live="polite">
       <ol class="google-task-list"><li><span class="google-task-number">01</span><span class="google-task-title">Tetanus booster</span></li><li><span class="google-task-number">02</span><span class="google-task-title">Post Mizel flashback from last year</span></li><li><span class="google-task-number">03</span><span class="google-task-title">Check villas</span></li><li><span class="google-task-number">04</span><span class="google-task-title">Get Full Payment for the retreat</span></li><li><span class="google-task-number">05</span><span class="google-task-title">Novaire Signal - with how often to see something, kind of news - daily, weekly, monthly, bi annual, annual</span></li></ol>
-      <div class="google-task-meta"><span class="google-task-mode"><i aria-hidden="true"></i>Live on every load</span><span class="google-task-sync">Google Tasks · Last synced Dec 10, 10:09 BKK</span></div>
+      <div class="google-task-meta"><span class="google-task-mode"><i aria-hidden="true"></i>Live on every load</span><span class="google-task-sync">Google Tasks · Last synced Dec 10, 10:21 BKK</span></div>
     </div>
   </details>
 
