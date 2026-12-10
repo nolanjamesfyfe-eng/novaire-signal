@@ -1,17 +1,17 @@
 {
-  "ok": false,
-  "status": "failed",
+  "ok": true,
+  "status": "partial",
   "diagnostics": {
-    "attemptedAt": "2026-12-10T21:15:29.122590+00:00",
+    "attemptedAt": "2026-12-10T23:00:39.201894+00:00",
     "provider": "FxTwitter public (free)",
     "identity": null,
     "accountsRequested": 16,
-    "accountsSucceeded": 0,
+    "accountsSucceeded": 6,
     "sources": {
       "zerohedge": {
         "ok": false,
         "posts": 0,
-        "checkedAt": "2026-12-10T21:15:33.114385+00:00",
+        "checkedAt": "2026-12-10T23:00:43.064847+00:00",
         "error": {
           "code": "HTTPError",
           "detail": "Free provider unavailable"
@@ -20,7 +20,7 @@
       "KobeissiLetter": {
         "ok": false,
         "posts": 0,
-        "checkedAt": "2026-12-10T21:15:37.409598+00:00",
+        "checkedAt": "2026-12-10T23:00:47.512043+00:00",
         "error": {
           "code": "HTTPError",
           "detail": "Free provider unavailable"
@@ -29,7 +29,7 @@
       "BambroughKevin": {
         "ok": false,
         "posts": 0,
-        "checkedAt": "2026-12-10T21:15:41.785727+00:00",
+        "checkedAt": "2026-12-10T23:00:51.918558+00:00",
         "error": {
           "code": "HTTPError",
           "detail": "Free provider unavailable"
@@ -38,7 +38,7 @@
       "hkuppy": {
         "ok": false,
         "posts": 0,
-        "checkedAt": "2026-12-10T21:15:45.934963+00:00",
+        "checkedAt": "2026-12-10T23:00:56.243281+00:00",
         "error": {
           "code": "HTTPError",
           "detail": "Free provider unavailable"
@@ -47,7 +47,7 @@
       "quakes99": {
         "ok": false,
         "posts": 0,
-        "checkedAt": "2026-12-10T21:15:50.159010+00:00",
+        "checkedAt": "2026-12-10T23:01:00.542492+00:00",
         "error": {
           "code": "HTTPError",
           "detail": "Free provider unavailable"
@@ -56,7 +56,7 @@
       "WatcherGuru": {
         "ok": false,
         "posts": 0,
-        "checkedAt": "2026-12-10T21:15:54.413010+00:00",
+        "checkedAt": "2026-12-10T23:01:05.168095+00:00",
         "error": {
           "code": "HTTPError",
           "detail": "Free provider unavailable"
@@ -65,70 +65,52 @@
       "nntaleb": {
         "ok": false,
         "posts": 0,
-        "checkedAt": "2026-12-10T21:15:58.829703+00:00",
+        "checkedAt": "2026-12-10T23:01:09.602741+00:00",
         "error": {
           "code": "HTTPError",
           "detail": "Free provider unavailable"
         }
       },
       "tferriss": {
-        "ok": false,
-        "posts": 0,
-        "checkedAt": "2026-12-10T21:16:03.175019+00:00",
-        "error": {
-          "code": "HTTPError",
-          "detail": "Free provider unavailable"
-        }
+        "ok": true,
+        "posts": 10,
+        "checkedAt": "2026-12-10T23:01:10.918766+00:00",
+        "error": null
       },
       "JohnPolomny": {
-        "ok": false,
-        "posts": 0,
-        "checkedAt": "2026-12-10T21:16:07.662393+00:00",
-        "error": {
-          "code": "HTTPError",
-          "detail": "Free provider unavailable"
-        }
+        "ok": true,
+        "posts": 1,
+        "checkedAt": "2026-12-10T23:01:12.357679+00:00",
+        "error": null
       },
       "SantiagoAuFund": {
-        "ok": false,
-        "posts": 0,
-        "checkedAt": "2026-12-10T21:16:11.967154+00:00",
-        "error": {
-          "code": "HTTPError",
-          "detail": "Free provider unavailable"
-        }
+        "ok": true,
+        "posts": 14,
+        "checkedAt": "2026-12-10T23:01:13.655842+00:00",
+        "error": null
       },
       "BarbarianCap": {
-        "ok": false,
-        "posts": 0,
-        "checkedAt": "2026-12-10T21:16:16.265998+00:00",
-        "error": {
-          "code": "HTTPError",
-          "detail": "Free provider unavailable"
-        }
+        "ok": true,
+        "posts": 14,
+        "checkedAt": "2026-12-10T23:01:14.999730+00:00",
+        "error": null
       },
       "JoshYoung": {
-        "ok": false,
-        "posts": 0,
-        "checkedAt": "2026-12-10T21:16:20.570099+00:00",
-        "error": {
-          "code": "HTTPError",
-          "detail": "Free provider unavailable"
-        }
+        "ok": true,
+        "posts": 9,
+        "checkedAt": "2026-12-10T23:01:16.376169+00:00",
+        "error": null
       },
       "wmiddelkoop": {
-        "ok": false,
-        "posts": 0,
-        "checkedAt": "2026-12-10T21:16:24.826754+00:00",
-        "error": {
-          "code": "HTTPError",
-          "detail": "Free provider unavailable"
-        }
+        "ok": true,
+        "posts": 4,
+        "checkedAt": "2026-12-10T23:01:21.293863+00:00",
+        "error": null
       },
       "White_Rabbit_OG": {
         "ok": false,
         "posts": 0,
-        "checkedAt": "2026-12-10T21:16:29.275936+00:00",
+        "checkedAt": "2026-12-10T23:01:25.700981+00:00",
         "error": {
           "code": "HTTPError",
           "detail": "Free provider unavailable"
@@ -137,7 +119,7 @@
       "colonelhomsi": {
         "ok": false,
         "posts": 0,
-        "checkedAt": "2026-12-10T21:16:33.567549+00:00",
+        "checkedAt": "2026-12-10T23:01:29.954882+00:00",
         "error": {
           "code": "HTTPError",
           "detail": "Free provider unavailable"
@@ -146,7 +128,7 @@
       "HydroGraphInc": {
         "ok": false,
         "posts": 0,
-        "checkedAt": "2026-12-10T21:16:37.817108+00:00",
+        "checkedAt": "2026-12-10T23:01:34.480220+00:00",
         "error": {
           "code": "HTTPError",
           "detail": "Free provider unavailable"
@@ -161,21 +143,15 @@
       "quakes99",
       "WatcherGuru",
       "nntaleb",
-      "tferriss",
-      "JohnPolomny",
-      "SantiagoAuFund",
-      "BarbarianCap",
-      "JoshYoung",
-      "wmiddelkoop",
       "White_Rabbit_OG",
       "colonelhomsi",
       "HydroGraphInc"
     ],
-    "status": "failed"
+    "status": "partial"
   },
-  "count": 8,
-  "accountsWithPosts": 8,
-  "fetchedAt": "2026-12-10T20:04:48.417580+00:00",
+  "count": 5,
+  "accountsWithPosts": 5,
+  "fetchedAt": "2026-12-10T23:01:35.996356+00:00",
   "windowHours": 24,
   "curation": "top12_engagement_no_economist",
   "errors": [
@@ -186,12 +162,6 @@
     "quakes99",
     "WatcherGuru",
     "nntaleb",
-    "tferriss",
-    "JohnPolomny",
-    "SantiagoAuFund",
-    "BarbarianCap",
-    "JoshYoung",
-    "wmiddelkoop",
     "White_Rabbit_OG",
     "colonelhomsi",
     "HydroGraphInc"
@@ -204,49 +174,31 @@
       "handle": "SantiagoAuFund",
       "createdAt": "2026-12-10T00:50:59+00:00",
       "createdAtMs": 1796863859000,
-      "likes": 1419,
-      "retweets": 137,
+      "likes": 1463,
+      "retweets": 147,
       "url": "https://x.com/SantiagoAuFund/status/2130827581880459337",
       "avatar": null,
       "slot": "engagement",
       "slot_order": 1,
-      "engagementScore": 1556,
-      "views": 73226
+      "engagementScore": 1610,
+      "views": 76622
     },
     {
-      "id": "2131106539310055754",
-      "text": "Trump Fed outrage, day 2",
-      "author": "zerohedge",
-      "handle": "zerohedge",
-      "createdAt": "2026-12-10T19:19:27+00:00",
-      "createdAtMs": 1796930367000,
-      "likes": 974,
-      "retweets": 104,
-      "url": "https://x.com/zerohedge/status/2131106539310055754",
+      "id": "2130986691569520791",
+      "text": "‘early innings of a shift from financial assets to hard assets’",
+      "author": "wmiddelkoop",
+      "handle": "wmiddelkoop",
+      "createdAt": "2026-12-10T11:23:13+00:00",
+      "createdAtMs": 1796901793000,
+      "likes": 128,
+      "retweets": 18,
+      "url": "https://x.com/wmiddelkoop/status/2130986691569520791",
       "avatar": null,
       "slot": "engagement",
       "slot_order": 2,
-      "engagementScore": 1078,
-      "views": 64938,
-      "media_url": "https://pbs.twimg.com/media/HZM2EpQW4AAdDIV.png?name=orig",
-      "media_alt": "Attached post media"
-    },
-    {
-      "id": "2131010997066338482",
-      "text": "Tip: If you are coming to/leaving from Beirut's airport IGNORE social media pictures & the \"road of the airport is closed\" statements. Be empirical. Talk to an experienced cab driver. They know the side streets.\n\nMy problem both directions has ONLY been the rain.",
-      "author": "nntaleb",
-      "handle": "nntaleb",
-      "createdAt": "2026-12-10T12:59:48+00:00",
-      "createdAtMs": 1796907588000,
-      "likes": 691,
-      "retweets": 50,
-      "url": "https://x.com/nntaleb/status/2131010997066338482",
-      "avatar": null,
-      "slot": "engagement",
-      "slot_order": 3,
-      "engagementScore": 741,
-      "views": 62815,
-      "media_url": "https://pbs.twimg.com/media/HZLqdqqXYAA8f8T.png",
+      "engagementScore": 146,
+      "views": 10227,
+      "media_url": "https://pbs.twimg.com/media/HZKylDoWIAAYN-W?format=jpg&name=small",
       "media_alt": "Attached post media"
     },
     {
@@ -256,32 +208,14 @@
       "handle": "JoshYoung",
       "createdAt": "2026-12-09T23:14:21+00:00",
       "createdAtMs": 1796858061000,
-      "likes": 129,
-      "retweets": 4,
+      "likes": 131,
+      "retweets": 3,
       "url": "https://x.com/JoshYoung/status/2130803264988090413",
       "avatar": null,
       "slot": "engagement",
-      "slot_order": 4,
-      "engagementScore": 133,
-      "views": 12360
-    },
-    {
-      "id": "2130777883480072556",
-      "text": "Traders must evolve because of Ai.  Behaviour patterns will change as everyone becomes more skilled at back testing. \n\nDon’t want for analysts on bay or Wall Street.  (My rule #1) they all front run in their PA’s and their best hedge clients too. \n\nBack testing says \n\nPrecious metal stocks typically bottom 0–1 month around the last rate hike (median ~1 month after across past cycles; often earlier as markets front-run).\nThey then rally solidly (miners usually amplify gold 2–3x) into the first cut, which arrives ~7 months later on average.\n\nWith widespread AI analysis of these patterns, the front-running is likely even stronger now.  So, the bottom and subsequent rally should arrive sooner.\n\nSeems logical to me that since everyone and their mother is using Ai and backtesting etc. trying to be smart. Trying to trade like a pro… then I trade on a ‘close enough’ basis and position even earlier.  \n\nThe combo of high gas prices and rate cuts, Ai job losses and the fact that a huge number of stocks have been cut in half… tells me that the economy is gonna dump.    \n\nFed always ends up behind the curve.   They will flip and cut early next year.  Or mid summer.    By then we should have a screaming recovery rally in precious metals and some select commodities.\n\nSo,  I ignore the Fed speak and prepare for the big rewards from the cycle flipping to cuts.\n\nWe know and they know the government’s financials are awful and they must monetize.  Those in the know are loading up imho",
-      "author": "BambroughKevin",
-      "handle": "BambroughKevin",
-      "createdAt": "2026-12-09T21:33:30+00:00",
-      "createdAtMs": 1796852010000,
-      "likes": 111,
-      "retweets": 6,
-      "url": "https://x.com/BambroughKevin/status/2130777883480072556",
-      "avatar": null,
-      "slot": "engagement",
-      "slot_order": 5,
-      "engagementScore": 117,
-      "views": 13481,
-      "media_url": "https://pbs.twimg.com/media/HZIOEA2aUAIWAxP.jpg",
-      "media_alt": "Attached post media"
+      "slot_order": 3,
+      "engagementScore": 134,
+      "views": 12657
     },
     {
       "id": "2131101232374722839",
@@ -290,32 +224,14 @@
       "handle": "tferriss",
       "createdAt": "2026-12-10T18:58:22+00:00",
       "createdAtMs": 1796929102000,
-      "likes": 46,
-      "retweets": 1,
+      "likes": 103,
+      "retweets": 5,
       "url": "https://x.com/tferriss/status/2131101232374722839",
       "avatar": null,
       "slot": "engagement",
-      "slot_order": 6,
-      "engagementScore": 47,
-      "views": 7397
-    },
-    {
-      "id": "2131085619015426492",
-      "text": "🚨8 December 2026 from Goldman Sachs:🏦🗣️ \"We update our #uranium supply/demand model to reflect additional #Nuclear reactor builds, alongside refinements to our supply-side estimates. Together, these changes increase our cumulative net deficit over 2026–2045 by 194mn lbs to 2,532mn lbs (vs. 2,338mn lbs previously). This represents a cumulative (-19%) shortfall between 2026-2035 which expands to a cumulative (-39%) shortfall between 2026-2045.\"⚛️⛽️↕️🗜️🤠🐂🌊🏄",
-      "author": "quakes99",
-      "handle": "quakes99",
-      "createdAt": "2026-12-10T17:56:19+00:00",
-      "createdAtMs": 1796925379000,
-      "likes": 40,
-      "retweets": 6,
-      "url": "https://x.com/quakes99/status/2131085619015426492",
-      "avatar": null,
-      "slot": "engagement",
-      "slot_order": 7,
-      "engagementScore": 46,
-      "views": 3695,
-      "media_url": "https://pbs.twimg.com/media/HZMhl-kakAAxNuP.png?name=orig",
-      "media_alt": "Attached post media"
+      "slot_order": 4,
+      "engagementScore": 108,
+      "views": 19601
     },
     {
       "id": "2130848305873654069",
@@ -329,12 +245,11 @@
       "url": "https://x.com/BarbarianCap/status/2130848305873654069",
       "avatar": null,
       "slot": "engagement",
-      "slot_order": 8,
+      "slot_order": 5,
       "engagementScore": 12,
-      "views": 2305,
+      "views": 2342,
       "media_url": "https://pbs.twimg.com/media/HZJLOJdWYAAeFv0.png?name=orig",
       "media_alt": "Attached post media"
     }
-  ],
-  "error": "FxTwitter public (free) HTTPError: Free provider unavailable"
+  ]
 }
