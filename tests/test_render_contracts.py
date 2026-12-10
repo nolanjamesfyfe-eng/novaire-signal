@@ -1,3 +1,4 @@
+import re
 from pathlib import Path
 from datetime import datetime
 import json
@@ -93,8 +94,7 @@ class RenderContractTests(unittest.TestCase):
         self.assertIn('id="fed-signal-card"', self.html)
         self.assertIn('<div class="fed-title card-title"><span class="compact-peer-icon">🏛️</span> <span class=\"compact-peer-label\">Fed Signal</span></div>', self.html)
         self.assertIn('class="fed-summary-rate"', self.html)
-        self.assertIn('class="fed-summary-sentiment"', self.html)
-        self.assertRegex(self.html, r'Hold \d+%')
+        self.assertRegex(self.html, r'class="fed-summary-sentiment[^"]*">(?:Hike|Hold|Cut) \d+%')
 
     def test_fed_signal_shows_sourced_last_meeting_between_rate_and_next_fomc(self):
         rate = self.html.index('<span>Rate</span>')
@@ -102,11 +102,9 @@ class RenderContractTests(unittest.TestCase):
         next_fomc = self.html.index('<span>Next FOMC</span>')
         self.assertLess(rate, last)
         self.assertLess(last, next_fomc)
-        self.assertIn('<b>September 16, 2026</b><em>Raised 0.25 percentage points</em>', self.html)
-        self.assertEqual(
-            json.loads((ROOT / "fed_signal_cache.json").read_text())["last_action_source"],
-            "https://www.federalreserve.gov/newsevents/pressreleases/monetary20260916a.htm",
-        )
+        cache = json.loads((ROOT / "fed_signal_cache.json").read_text())
+        self.assertRegex(self.html, rf'<b>{re.escape(cache["last_decision"])}(?:<sup class="fed-star"[^>]*>\*</sup>)?</b><em>{re.escape(cache["last_action"])}</em>')
+        self.assertRegex(cache["last_action_source"], r"^https://www\.federalreserve\.gov/newsevents/pressreleases/monetary\d{8}a\.htm$")
         self.assertIn('grid-template-columns:.9fr 1.2fr 1.2fr 1fr', self.html)
         self.assertIn('.fed-fomc{padding-left:28px}', self.html)
 
