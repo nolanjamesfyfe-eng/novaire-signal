@@ -703,6 +703,8 @@ def fetch_fed_signal():
         "days_until": (fomc_date - today).days,
         "meeting_day": meeting_day,
         "odds": odds,
+        "hold_pct": 24.2,
+        "cut_25bps_pct": 0,
     }
 
 
