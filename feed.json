@@ -1,107 +1,77 @@
 {
-  "ok": false,
-  "status": "failed",
+  "ok": true,
+  "status": "partial",
   "diagnostics": {
-    "attemptedAt": "2026-12-11T23:20:28.175621+00:00",
+    "attemptedAt": "2026-12-11T23:40:28.144873+00:00",
     "provider": "FxTwitter public (free)",
     "identity": null,
     "accountsRequested": 16,
-    "accountsSucceeded": 0,
+    "accountsSucceeded": 11,
     "sources": {
       "zerohedge": {
-        "ok": false,
-        "posts": 0,
-        "checkedAt": "2026-12-11T23:20:31.968230+00:00",
-        "error": {
-          "code": "HTTPError",
-          "detail": "Free provider unavailable"
-        }
+        "ok": true,
+        "posts": 19,
+        "checkedAt": "2026-12-11T23:40:30.170573+00:00",
+        "error": null
       },
       "KobeissiLetter": {
-        "ok": false,
-        "posts": 0,
-        "checkedAt": "2026-12-11T23:20:36.168753+00:00",
-        "error": {
-          "code": "HTTPError",
-          "detail": "Free provider unavailable"
-        }
+        "ok": true,
+        "posts": 18,
+        "checkedAt": "2026-12-11T23:40:31.519965+00:00",
+        "error": null
       },
       "BambroughKevin": {
-        "ok": false,
-        "posts": 0,
-        "checkedAt": "2026-12-11T23:20:40.492804+00:00",
-        "error": {
-          "code": "HTTPError",
-          "detail": "Free provider unavailable"
-        }
+        "ok": true,
+        "posts": 14,
+        "checkedAt": "2026-12-11T23:40:33.747151+00:00",
+        "error": null
       },
       "hkuppy": {
-        "ok": false,
-        "posts": 0,
-        "checkedAt": "2026-12-11T23:20:44.968556+00:00",
-        "error": {
-          "code": "HTTPError",
-          "detail": "Free provider unavailable"
-        }
+        "ok": true,
+        "posts": 9,
+        "checkedAt": "2026-12-11T23:40:35.186935+00:00",
+        "error": null
       },
       "quakes99": {
-        "ok": false,
-        "posts": 0,
-        "checkedAt": "2026-12-11T23:20:49.134014+00:00",
-        "error": {
-          "code": "HTTPError",
-          "detail": "Free provider unavailable"
-        }
+        "ok": true,
+        "posts": 3,
+        "checkedAt": "2026-12-11T23:40:38.377472+00:00",
+        "error": null
       },
       "WatcherGuru": {
-        "ok": false,
-        "posts": 0,
-        "checkedAt": "2026-12-11T23:20:53.611433+00:00",
-        "error": {
-          "code": "HTTPError",
-          "detail": "Free provider unavailable"
-        }
+        "ok": true,
+        "posts": 12,
+        "checkedAt": "2026-12-11T23:40:38.834183+00:00",
+        "error": null
       },
       "nntaleb": {
-        "ok": false,
-        "posts": 0,
-        "checkedAt": "2026-12-11T23:20:57.826218+00:00",
-        "error": {
-          "code": "HTTPError",
-          "detail": "Free provider unavailable"
-        }
+        "ok": true,
+        "posts": 13,
+        "checkedAt": "2026-12-11T23:40:40.713231+00:00",
+        "error": null
       },
       "tferriss": {
-        "ok": false,
-        "posts": 0,
-        "checkedAt": "2026-12-11T23:21:02.017835+00:00",
-        "error": {
-          "code": "HTTPError",
-          "detail": "Free provider unavailable"
-        }
+        "ok": true,
+        "posts": 9,
+        "checkedAt": "2026-12-11T23:40:43.405654+00:00",
+        "error": null
       },
       "JohnPolomny": {
-        "ok": false,
+        "ok": true,
         "posts": 0,
-        "checkedAt": "2026-12-11T23:21:06.535279+00:00",
-        "error": {
-          "code": "HTTPError",
-          "detail": "Free provider unavailable"
-        }
+        "checkedAt": "2026-12-11T23:40:47.053381+00:00",
+        "error": null
       },
       "SantiagoAuFund": {
-        "ok": false,
-        "posts": 0,
-        "checkedAt": "2026-12-11T23:21:10.828511+00:00",
-        "error": {
-          "code": "HTTPError",
-          "detail": "Free provider unavailable"
-        }
+        "ok": true,
+        "posts": 7,
+        "checkedAt": "2026-12-11T23:40:48.616527+00:00",
+        "error": null
       },
       "BarbarianCap": {
         "ok": false,
         "posts": 0,
-        "checkedAt": "2026-12-11T23:21:15.379478+00:00",
+        "checkedAt": "2026-12-11T23:40:53.735144+00:00",
         "error": {
           "code": "HTTPError",
           "detail": "Free provider unavailable"
@@ -110,7 +80,7 @@
       "JoshYoung": {
         "ok": false,
         "posts": 0,
-        "checkedAt": "2026-12-11T23:21:19.904186+00:00",
+        "checkedAt": "2026-12-11T23:40:59.777490+00:00",
         "error": {
           "code": "HTTPError",
           "detail": "Free provider unavailable"
@@ -119,7 +89,7 @@
       "wmiddelkoop": {
         "ok": false,
         "posts": 0,
-        "checkedAt": "2026-12-11T23:21:24.072453+00:00",
+        "checkedAt": "2026-12-11T23:41:04.488222+00:00",
         "error": {
           "code": "HTTPError",
           "detail": "Free provider unavailable"
@@ -128,7 +98,7 @@
       "White_Rabbit_OG": {
         "ok": false,
         "posts": 0,
-        "checkedAt": "2026-12-11T23:21:28.584699+00:00",
+        "checkedAt": "2026-12-11T23:41:10.100625+00:00",
         "error": {
           "code": "HTTPError",
           "detail": "Free provider unavailable"
@@ -137,150 +107,178 @@
       "colonelhomsi": {
         "ok": false,
         "posts": 0,
-        "checkedAt": "2026-12-11T23:21:33.593488+00:00",
+        "checkedAt": "2026-12-11T23:41:14.962088+00:00",
         "error": {
           "code": "HTTPError",
           "detail": "Free provider unavailable"
         }
       },
       "HydroGraphInc": {
-        "ok": false,
-        "posts": 0,
-        "checkedAt": "2026-12-11T23:21:38.109190+00:00",
-        "error": {
-          "code": "HTTPError",
-          "detail": "Free provider unavailable"
-        }
+        "ok": true,
+        "posts": 19,
+        "checkedAt": "2026-12-11T23:41:18.513806+00:00",
+        "error": null
       }
     },
     "errors": [
-      "zerohedge",
-      "KobeissiLetter",
-      "BambroughKevin",
-      "hkuppy",
-      "quakes99",
-      "WatcherGuru",
-      "nntaleb",
-      "tferriss",
-      "JohnPolomny",
-      "SantiagoAuFund",
       "BarbarianCap",
       "JoshYoung",
       "wmiddelkoop",
       "White_Rabbit_OG",
-      "colonelhomsi",
-      "HydroGraphInc"
+      "colonelhomsi"
     ],
-    "status": "failed"
+    "status": "partial"
   },
-  "count": 5,
-  "accountsWithPosts": 5,
-  "fetchedAt": "2026-12-10T23:01:35.996356+00:00",
+  "count": 8,
+  "accountsWithPosts": 8,
+  "fetchedAt": "2026-12-11T23:41:20.370727+00:00",
   "windowHours": 24,
   "curation": "top12_engagement_no_economist",
   "errors": [
-    "zerohedge",
-    "KobeissiLetter",
-    "BambroughKevin",
-    "hkuppy",
-    "quakes99",
-    "WatcherGuru",
-    "nntaleb",
-    "tferriss",
-    "JohnPolomny",
-    "SantiagoAuFund",
     "BarbarianCap",
     "JoshYoung",
     "wmiddelkoop",
     "White_Rabbit_OG",
-    "colonelhomsi",
-    "HydroGraphInc"
+    "colonelhomsi"
   ],
   "posts": [
     {
-      "id": "2130827581880459337",
-      "text": "Everybody has this backwards.  You want a strong dollar when you are reshoring.  Bc it makes the material needed to rebuild more affordable and it puts your competitors under extreme pressure from all the dollar debt they have already taken on.  When the capacity to actually make stuff has come back, then you want a weaker currency to make the sales of that stuff easier.",
-      "author": "SantiagoAuFund",
-      "handle": "SantiagoAuFund",
-      "createdAt": "2026-12-10T00:50:59+00:00",
-      "createdAtMs": 1796863859000,
-      "likes": 1463,
-      "retweets": 147,
-      "url": "https://x.com/SantiagoAuFund/status/2130827581880459337",
+      "id": "2131197093096145396",
+      "text": "Investors beware:\n\nOver the last 5 weeks, something appears to have changed in the way headlines are being framed by the media.\n\nHeadlines are increasingly being spun in a way that makes them seem far more negative than they would've been prior to the Nvidia, $NVDA, situation and the US Midterm Elections.\n\nFor example, today, Bloomberg and several large X accounts reported that Texas delayed 18 AI projects, \"fueling data center anxiety.\"\n\nWhat the headlines do not mention is that 344 out of 362 projects, or 95%, qualified to proceed to the next stage of ERCOT's review.\n\nThis represents a massive 180 gigawatts of projected electricity demand. Why was that not mentioned?\n\nImagine if the headline instead read, \"95% of Texas power projects clear initial review amid unprecedented electricity demand.\"\n\nSame underlying data, entirely different narrative.\n\nThis trend has been amplified several times over in headlines involving Nvidia.\n\nWe have increasingly noticed this phenomenon over the last 5 weeks, particularly with headlines surrounding AI.\n\nIn a market where hundreds of billions of dollars in market cap can be moved in seconds based on a single headline, context has never been more important.\n\nRead beyond the headline.",
+      "author": "KobeissiLetter",
+      "handle": "KobeissiLetter",
+      "createdAt": "2026-12-11T01:19:17+00:00",
+      "createdAtMs": 1796951957000,
+      "likes": 20388,
+      "retweets": 2699,
+      "url": "https://x.com/KobeissiLetter/status/2131197093096145396",
       "avatar": null,
       "slot": "engagement",
       "slot_order": 1,
-      "engagementScore": 1610,
-      "views": 76622
+      "engagementScore": 23087,
+      "views": 2160030,
+      "media_url": "https://pbs.twimg.com/media/HZORSGCXEAAF3bB.jpg",
+      "media_alt": "Attached post media"
     },
     {
-      "id": "2130986691569520791",
-      "text": "‘early innings of a shift from financial assets to hard assets’",
-      "author": "wmiddelkoop",
-      "handle": "wmiddelkoop",
-      "createdAt": "2026-12-10T11:23:13+00:00",
-      "createdAtMs": 1796901793000,
-      "likes": 128,
-      "retweets": 18,
-      "url": "https://x.com/wmiddelkoop/status/2130986691569520791",
+      "id": "2131426557453607144",
+      "text": "JUST IN: 🇺🇸 Elon Musk says billionaire Bill Gates is \"such an evil liar.\"",
+      "author": "WatcherGuru",
+      "handle": "WatcherGuru",
+      "createdAt": "2026-12-11T16:31:05+00:00",
+      "createdAtMs": 1797006665000,
+      "likes": 8567,
+      "retweets": 849,
+      "url": "https://x.com/WatcherGuru/status/2131426557453607144",
       "avatar": null,
       "slot": "engagement",
       "slot_order": 2,
-      "engagementScore": 146,
-      "views": 10227,
-      "media_url": "https://pbs.twimg.com/media/HZKylDoWIAAYN-W?format=jpg&name=small",
+      "engagementScore": 9416,
+      "views": 378975,
+      "media_url": "https://pbs.twimg.com/media/HZRZKAWWsAAbXZ4.jpg?name=orig",
       "media_alt": "Attached post media"
     },
     {
-      "id": "2130803264988090413",
-      "text": "Got oil?",
-      "author": "JoshYoung",
-      "handle": "JoshYoung",
-      "createdAt": "2026-12-09T23:14:21+00:00",
-      "createdAtMs": 1796858061000,
-      "likes": 131,
-      "retweets": 3,
-      "url": "https://x.com/JoshYoung/status/2130803264988090413",
+      "id": "2131339527092416872",
+      "text": "It is hard, extremely hard, to be rich without being an asshole. It requires some intensive training or an inherited tradition.",
+      "author": "nntaleb",
+      "handle": "nntaleb",
+      "createdAt": "2026-12-11T10:45:16+00:00",
+      "createdAtMs": 1796985916000,
+      "likes": 6581,
+      "retweets": 476,
+      "url": "https://x.com/nntaleb/status/2131339527092416872",
       "avatar": null,
       "slot": "engagement",
       "slot_order": 3,
-      "engagementScore": 134,
-      "views": 12657
+      "engagementScore": 7057,
+      "views": 405362
     },
     {
-      "id": "2131101232374722839",
-      "text": "Once per week, stop putting out fires for an afternoon and run the numbers to ensure you’re placing effort in high-yield areas: \n\n— What 20% of customers/products/regions are producing 80% of the profit? \n\n— What are the factors that could account for this? \n\nInvest in duplicating your few strong areas instead of fixing all of your weaknesses.",
-      "author": "tferriss",
-      "handle": "tferriss",
-      "createdAt": "2026-12-10T18:58:22+00:00",
-      "createdAtMs": 1796929102000,
-      "likes": 103,
-      "retweets": 5,
-      "url": "https://x.com/tferriss/status/2131101232374722839",
+      "id": "2131480753464619087",
+      "text": "African Rape Gang Charged With Assaulting Girls As Young As 12 In Vermont https://www.zerohedge.com/political/african-rape-gang-charged-assaulting-girls-young-12-vermont?utm_source=x&utm_medium=social&utm_campaign=zerohedge&utm_content=auto-1135945",
+      "author": "zerohedge",
+      "handle": "zerohedge",
+      "createdAt": "2026-12-11T20:06:27+00:00",
+      "createdAtMs": 1797019587000,
+      "likes": 3518,
+      "retweets": 1141,
+      "url": "https://x.com/zerohedge/status/2131480753464619087",
       "avatar": null,
       "slot": "engagement",
       "slot_order": 4,
-      "engagementScore": 108,
-      "views": 19601
+      "engagementScore": 4659,
+      "views": 297719
     },
     {
-      "id": "2130848305873654069",
-      "text": "This just feels like the canary...",
-      "author": "BarbarianCap",
-      "handle": "BarbarianCap",
-      "createdAt": "2026-12-10T02:13:20+00:00",
-      "createdAtMs": 1796868800000,
-      "likes": 11,
-      "retweets": 1,
-      "url": "https://x.com/BarbarianCap/status/2130848305873654069",
+      "id": "2131373477492060347",
+      "text": "Well that's not supposed to be happening...",
+      "author": "SantiagoAuFund",
+      "handle": "SantiagoAuFund",
+      "createdAt": "2026-12-11T13:00:10+00:00",
+      "createdAtMs": 1796994010000,
+      "likes": 345,
+      "retweets": 16,
+      "url": "https://x.com/SantiagoAuFund/status/2131373477492060347",
       "avatar": null,
       "slot": "engagement",
       "slot_order": 5,
-      "engagementScore": 12,
-      "views": 2342,
-      "media_url": "https://pbs.twimg.com/media/HZJLOJdWYAAeFv0.png?name=orig",
+      "engagementScore": 361,
+      "views": 77888,
+      "media_url": "https://pbs.twimg.com/media/HZQoyJDWUAAQHhu.png?name=orig",
+      "media_alt": "Attached post media"
+    },
+    {
+      "id": "2131482010988249544",
+      "text": "For once, I’m proud to use Citibank. No one can hack an IT system that mostly relies on floppy disks…🤣🤣",
+      "author": "hkuppy",
+      "handle": "hkuppy",
+      "createdAt": "2026-12-11T20:11:27+00:00",
+      "createdAtMs": 1797019887000,
+      "likes": 206,
+      "retweets": 5,
+      "url": "https://x.com/hkuppy/status/2131482010988249544",
+      "avatar": null,
+      "slot": "engagement",
+      "slot_order": 6,
+      "engagementScore": 211,
+      "views": 11499
+    },
+    {
+      "id": "2131395225591357694",
+      "text": "NEW podcast episode is up! \n\n\"A Single-Day Treatment That Eliminated My Anxiety for ~4 Months — Dr. Jonathan Downar on The Future of Treating (and Possibly Preventing) Depression, Anxiety, and More\"\n\nDr. Jonathan Downar is an Adjunct Professor in the Department of Psychiatry and Institute of Medical Science at the University of Toronto. \n\nA clinician and scientist in the field of TMS (transcranial magnetic stimulation) since 2010, he has directly supervised the treatment of more than 5,000 patients with TMS and has published more than 200 peer-reviewed articles and book chapters on TMS and brain imaging in journals including The Lancet, JAMA Psychiatry, Nature Medicine, Nature Neuroscience, and Brain Stimulation. \n\nHe is also a co-founder of Ampa, which makes a portable, FDA-cleared TMS device.\n\nPlease enjoy! 🙌",
+      "author": "tferriss",
+      "handle": "tferriss",
+      "createdAt": "2026-12-11T14:26:35+00:00",
+      "createdAtMs": 1796999195000,
+      "likes": 64,
+      "retweets": 7,
+      "url": "https://x.com/tferriss/status/2131395225591357694",
+      "avatar": null,
+      "slot": "engagement",
+      "slot_order": 7,
+      "engagementScore": 71,
+      "views": 20776,
+      "media_url": "https://pbs.twimg.com/media/HZQ8ppzWAAA0_10.jpg?name=orig",
+      "media_alt": "Attached post media"
+    },
+    {
+      "id": "2131440814815617303",
+      "text": "Bottom feeders trying to convince weak #Uranium #stocks holders to dump their shares⛏️🚮 and ignore rising #U3O8 prices📈🙈 are still feasting on a few remaining bargain prices🐟🦈 with $UEC leading major names & ETFs higher today⤴️ as #Nuclear fuel demand soars!⏫⛽️⚛️🏗️👷🤠🐂🏄",
+      "author": "quakes99",
+      "handle": "quakes99",
+      "createdAt": "2026-12-11T17:27:45+00:00",
+      "createdAtMs": 1797010065000,
+      "likes": 61,
+      "retweets": 4,
+      "url": "https://x.com/quakes99/status/2131440814815617303",
+      "avatar": null,
+      "slot": "engagement",
+      "slot_order": 8,
+      "engagementScore": 65,
+      "views": 3205,
+      "media_url": "https://pbs.twimg.com/media/HZRlYMWaUAAEFpx.png?name=orig",
       "media_alt": "Attached post media"
     }
-  ],
-  "error": "FxTwitter public (free) HTTPError: Free provider unavailable"
+  ]
 }
