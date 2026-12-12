@@ -1,125 +1,89 @@
 {
-  "ok": false,
-  "status": "failed",
+  "ok": true,
+  "status": "partial",
   "diagnostics": {
-    "attemptedAt": "2026-12-12T23:20:27.453274+00:00",
+    "attemptedAt": "2026-12-12T23:40:29.415756+00:00",
     "provider": "FxTwitter public (free)",
     "identity": null,
     "accountsRequested": 16,
-    "accountsSucceeded": 0,
+    "accountsSucceeded": 12,
     "sources": {
       "zerohedge": {
-        "ok": false,
-        "posts": 0,
-        "checkedAt": "2026-12-12T23:20:31.273742+00:00",
-        "error": {
-          "code": "HTTPError",
-          "detail": "Free provider unavailable"
-        }
+        "ok": true,
+        "posts": 17,
+        "checkedAt": "2026-12-12T23:40:30.042056+00:00",
+        "error": null
       },
       "KobeissiLetter": {
-        "ok": false,
-        "posts": 0,
-        "checkedAt": "2026-12-12T23:20:35.726518+00:00",
-        "error": {
-          "code": "HTTPError",
-          "detail": "Free provider unavailable"
-        }
+        "ok": true,
+        "posts": 19,
+        "checkedAt": "2026-12-12T23:40:31.009032+00:00",
+        "error": null
       },
       "BambroughKevin": {
-        "ok": false,
-        "posts": 0,
-        "checkedAt": "2026-12-12T23:20:39.790604+00:00",
-        "error": {
-          "code": "HTTPError",
-          "detail": "Free provider unavailable"
-        }
+        "ok": true,
+        "posts": 13,
+        "checkedAt": "2026-12-12T23:40:32.516821+00:00",
+        "error": null
       },
       "hkuppy": {
-        "ok": false,
-        "posts": 0,
-        "checkedAt": "2026-12-12T23:20:43.858205+00:00",
-        "error": {
-          "code": "HTTPError",
-          "detail": "Free provider unavailable"
-        }
+        "ok": true,
+        "posts": 8,
+        "checkedAt": "2026-12-12T23:40:34.298017+00:00",
+        "error": null
       },
       "quakes99": {
-        "ok": false,
-        "posts": 0,
-        "checkedAt": "2026-12-12T23:20:47.987777+00:00",
-        "error": {
-          "code": "HTTPError",
-          "detail": "Free provider unavailable"
-        }
+        "ok": true,
+        "posts": 6,
+        "checkedAt": "2026-12-12T23:40:37.614235+00:00",
+        "error": null
       },
       "WatcherGuru": {
-        "ok": false,
-        "posts": 0,
-        "checkedAt": "2026-12-12T23:20:52.384990+00:00",
-        "error": {
-          "code": "HTTPError",
-          "detail": "Free provider unavailable"
-        }
+        "ok": true,
+        "posts": 13,
+        "checkedAt": "2026-12-12T23:40:38.068445+00:00",
+        "error": null
       },
       "nntaleb": {
-        "ok": false,
-        "posts": 0,
-        "checkedAt": "2026-12-12T23:20:56.472880+00:00",
-        "error": {
-          "code": "HTTPError",
-          "detail": "Free provider unavailable"
-        }
+        "ok": true,
+        "posts": 13,
+        "checkedAt": "2026-12-12T23:40:39.711548+00:00",
+        "error": null
       },
       "tferriss": {
-        "ok": false,
-        "posts": 0,
-        "checkedAt": "2026-12-12T23:21:00.588975+00:00",
-        "error": {
-          "code": "HTTPError",
-          "detail": "Free provider unavailable"
-        }
+        "ok": true,
+        "posts": 8,
+        "checkedAt": "2026-12-12T23:40:42.555668+00:00",
+        "error": null
       },
       "JohnPolomny": {
-        "ok": false,
+        "ok": true,
         "posts": 0,
-        "checkedAt": "2026-12-12T23:21:04.653832+00:00",
-        "error": {
-          "code": "HTTPError",
-          "detail": "Free provider unavailable"
-        }
+        "checkedAt": "2026-12-12T23:40:46.191691+00:00",
+        "error": null
       },
       "SantiagoAuFund": {
-        "ok": false,
-        "posts": 0,
-        "checkedAt": "2026-12-12T23:21:08.852785+00:00",
-        "error": {
-          "code": "HTTPError",
-          "detail": "Free provider unavailable"
-        }
+        "ok": true,
+        "posts": 11,
+        "checkedAt": "2026-12-12T23:40:49.536404+00:00",
+        "error": null
       },
       "BarbarianCap": {
-        "ok": false,
-        "posts": 0,
-        "checkedAt": "2026-12-12T23:21:13.454624+00:00",
-        "error": {
-          "code": "HTTPError",
-          "detail": "Free provider unavailable"
-        }
+        "ok": true,
+        "posts": 14,
+        "checkedAt": "2026-12-12T23:40:53.217018+00:00",
+        "error": null
       },
       "JoshYoung": {
-        "ok": false,
-        "posts": 0,
-        "checkedAt": "2026-12-12T23:21:17.620089+00:00",
-        "error": {
-          "code": "HTTPError",
-          "detail": "Free provider unavailable"
-        }
+        "ok": true,
+        "posts": 9,
+        "checkedAt": "2026-12-12T23:40:54.510539+00:00",
+        "error": null
       },
       "wmiddelkoop": {
         "ok": false,
         "posts": 0,
-        "checkedAt": "2026-12-12T23:21:22.047722+00:00",
+        "checkedAt": "2026-12-12T23:40:58.863190+00:00",
         "error": {
           "code": "HTTPError",
           "detail": "Free provider unavailable"
@@ -128,7 +92,7 @@
       "White_Rabbit_OG": {
         "ok": false,
         "posts": 0,
-        "checkedAt": "2026-12-12T23:21:26.123459+00:00",
+        "checkedAt": "2026-12-12T23:41:03.198458+00:00",
         "error": {
           "code": "HTTPError",
           "detail": "Free provider unavailable"
@@ -137,7 +101,7 @@
       "colonelhomsi": {
         "ok": false,
         "posts": 0,
-        "checkedAt": "2026-12-12T23:21:30.191554+00:00",
+        "checkedAt": "2026-12-12T23:41:07.510437+00:00",
         "error": {
           "code": "HTTPError",
           "detail": "Free provider unavailable"
@@ -146,7 +110,7 @@
       "HydroGraphInc": {
         "ok": false,
         "posts": 0,
-        "checkedAt": "2026-12-12T23:21:34.262757+00:00",
+        "checkedAt": "2026-12-12T23:41:12.017350+00:00",
         "error": {
           "code": "HTTPError",
           "detail": "Free provider unavailable"
@@ -154,43 +118,19 @@
       }
     },
     "errors": [
-      "zerohedge",
-      "KobeissiLetter",
-      "BambroughKevin",
-      "hkuppy",
-      "quakes99",
-      "WatcherGuru",
-      "nntaleb",
-      "tferriss",
-      "JohnPolomny",
-      "SantiagoAuFund",
-      "BarbarianCap",
-      "JoshYoung",
       "wmiddelkoop",
       "White_Rabbit_OG",
       "colonelhomsi",
       "HydroGraphInc"
     ],
-    "status": "failed"
+    "status": "partial"
   },
-  "count": 8,
-  "accountsWithPosts": 8,
-  "fetchedAt": "2026-12-11T23:41:20.370727+00:00",
+  "count": 9,
+  "accountsWithPosts": 9,
+  "fetchedAt": "2026-12-12T23:41:14.504197+00:00",
   "windowHours": 24,
   "curation": "top12_engagement_no_economist",
   "errors": [
-    "zerohedge",
-    "KobeissiLetter",
-    "BambroughKevin",
-    "hkuppy",
-    "quakes99",
-    "WatcherGuru",
-    "nntaleb",
-    "tferriss",
-    "JohnPolomny",
-    "SantiagoAuFund",
-    "BarbarianCap",
-    "JoshYoung",
     "wmiddelkoop",
     "White_Rabbit_OG",
     "colonelhomsi",
@@ -198,143 +138,160 @@
   ],
   "posts": [
     {
-      "id": "2131197093096145396",
-      "text": "Investors beware:\n\nOver the last 5 weeks, something appears to have changed in the way headlines are being framed by the media.\n\nHeadlines are increasingly being spun in a way that makes them seem far more negative than they would've been prior to the Nvidia, $NVDA, situation and the US Midterm Elections.\n\nFor example, today, Bloomberg and several large X accounts reported that Texas delayed 18 AI projects, \"fueling data center anxiety.\"\n\nWhat the headlines do not mention is that 344 out of 362 projects, or 95%, qualified to proceed to the next stage of ERCOT's review.\n\nThis represents a massive 180 gigawatts of projected electricity demand. Why was that not mentioned?\n\nImagine if the headline instead read, \"95% of Texas power projects clear initial review amid unprecedented electricity demand.\"\n\nSame underlying data, entirely different narrative.\n\nThis trend has been amplified several times over in headlines involving Nvidia.\n\nWe have increasingly noticed this phenomenon over the last 5 weeks, particularly with headlines surrounding AI.\n\nIn a market where hundreds of billions of dollars in market cap can be moved in seconds based on a single headline, context has never been more important.\n\nRead beyond the headline.",
-      "author": "KobeissiLetter",
-      "handle": "KobeissiLetter",
-      "createdAt": "2026-12-11T01:19:17+00:00",
-      "createdAtMs": 1796951957000,
-      "likes": 20388,
-      "retweets": 2699,
-      "url": "https://x.com/KobeissiLetter/status/2131197093096145396",
+      "id": "2131623873237921952",
+      "text": "16 years ago today, Satoshi Nakamoto disappeared from the public after posting on the Bitcoin Forum for the last time.",
+      "author": "WatcherGuru",
+      "handle": "WatcherGuru",
+      "createdAt": "2026-12-12T05:35:09+00:00",
+      "createdAtMs": 1797053709000,
+      "likes": 8516,
+      "retweets": 717,
+      "url": "https://x.com/WatcherGuru/status/2131623873237921952",
       "avatar": null,
       "slot": "engagement",
       "slot_order": 1,
-      "engagementScore": 23087,
-      "views": 2160030,
-      "media_url": "https://pbs.twimg.com/media/HZORSGCXEAAF3bB.jpg",
+      "engagementScore": 9233,
+      "views": 564810,
+      "media_url": "https://pbs.twimg.com/media/HZUMnXMXwAEwyFW.jpg?name=orig",
       "media_alt": "Attached post media"
     },
     {
-      "id": "2131426557453607144",
-      "text": "JUST IN: 🇺🇸 Elon Musk says billionaire Bill Gates is \"such an evil liar.\"",
-      "author": "WatcherGuru",
-      "handle": "WatcherGuru",
-      "createdAt": "2026-12-11T16:31:05+00:00",
-      "createdAtMs": 1797006665000,
-      "likes": 8567,
-      "retweets": 849,
-      "url": "https://x.com/WatcherGuru/status/2131426557453607144",
+      "id": "2131552947448274952",
+      "text": "BREAKING: Restoration Hardware stock, $RH, closed the day down -23% after its CEO warned that the US housing market downturn has “intensified” in recent months.\n\nThe stock is now down -91% from its record high.\n\nCEO Gary Friedman says the “only reason” the US economy is not in a full-blown recession is because of AI and the technology sector.",
+      "author": "KobeissiLetter",
+      "handle": "KobeissiLetter",
+      "createdAt": "2026-12-12T00:53:19+00:00",
+      "createdAtMs": 1797036799000,
+      "likes": 6617,
+      "retweets": 782,
+      "url": "https://x.com/KobeissiLetter/status/2131552947448274952",
       "avatar": null,
       "slot": "engagement",
       "slot_order": 2,
-      "engagementScore": 9416,
-      "views": 378975,
-      "media_url": "https://pbs.twimg.com/media/HZRZKAWWsAAbXZ4.jpg?name=orig",
+      "engagementScore": 7399,
+      "views": 1077045,
+      "media_url": "https://pbs.twimg.com/media/HZTMG9EXUAAu-2P.jpg?name=orig",
       "media_alt": "Attached post media"
     },
     {
-      "id": "2131339527092416872",
-      "text": "It is hard, extremely hard, to be rich without being an asshole. It requires some intensive training or an inherited tradition.",
+      "id": "2131882920143122851",
+      "text": "The most demeaning parts of modern life: looking for a job; looking for funding; and looking for a publisher.",
       "author": "nntaleb",
       "handle": "nntaleb",
-      "createdAt": "2026-12-11T10:45:16+00:00",
-      "createdAtMs": 1796985916000,
-      "likes": 6581,
-      "retweets": 476,
-      "url": "https://x.com/nntaleb/status/2131339527092416872",
+      "createdAt": "2026-12-12T22:44:31+00:00",
+      "createdAtMs": 1797115471000,
+      "likes": 1543,
+      "retweets": 141,
+      "url": "https://x.com/nntaleb/status/2131882920143122851",
       "avatar": null,
       "slot": "engagement",
       "slot_order": 3,
-      "engagementScore": 7057,
-      "views": 405362
+      "engagementScore": 1684,
+      "views": 38140,
+      "media_url": "https://pbs.twimg.com/media/HZX5wSTWsAADz4Z.jpg",
+      "media_alt": "Attached post media"
     },
     {
-      "id": "2131480753464619087",
-      "text": "African Rape Gang Charged With Assaulting Girls As Young As 12 In Vermont https://www.zerohedge.com/political/african-rape-gang-charged-assaulting-girls-young-12-vermont?utm_source=x&utm_medium=social&utm_campaign=zerohedge&utm_content=auto-1135945",
+      "id": "2131813360807129462",
+      "text": "\"My biggest incoming question right now is clients asking if we can raise their ATM limit on cash withdrawals.\" -BofA financial advisor \n\nMichael Hartnett's Flow Show zeitgeist quote",
       "author": "zerohedge",
       "handle": "zerohedge",
-      "createdAt": "2026-12-11T20:06:27+00:00",
-      "createdAtMs": 1797019587000,
-      "likes": 3518,
-      "retweets": 1141,
-      "url": "https://x.com/zerohedge/status/2131480753464619087",
+      "createdAt": "2026-12-12T18:08:07+00:00",
+      "createdAtMs": 1797098887000,
+      "likes": 1323,
+      "retweets": 95,
+      "url": "https://x.com/zerohedge/status/2131813360807129462",
       "avatar": null,
       "slot": "engagement",
       "slot_order": 4,
-      "engagementScore": 4659,
-      "views": 297719
+      "engagementScore": 1418,
+      "views": 190631
     },
     {
-      "id": "2131373477492060347",
-      "text": "Well that's not supposed to be happening...",
+      "id": "2131596588556660883",
+      "text": "“For every complex problem there is an answer that is clear, simple, and wrong….”",
       "author": "SantiagoAuFund",
       "handle": "SantiagoAuFund",
-      "createdAt": "2026-12-11T13:00:10+00:00",
-      "createdAtMs": 1796994010000,
-      "likes": 345,
-      "retweets": 16,
-      "url": "https://x.com/SantiagoAuFund/status/2131373477492060347",
+      "createdAt": "2026-12-12T03:46:44+00:00",
+      "createdAtMs": 1797047204000,
+      "likes": 307,
+      "retweets": 12,
+      "url": "https://x.com/SantiagoAuFund/status/2131596588556660883",
       "avatar": null,
       "slot": "engagement",
       "slot_order": 5,
-      "engagementScore": 361,
-      "views": 77888,
-      "media_url": "https://pbs.twimg.com/media/HZQoyJDWUAAQHhu.png?name=orig",
-      "media_alt": "Attached post media"
+      "engagementScore": 319,
+      "views": 39473
     },
     {
-      "id": "2131482010988249544",
-      "text": "For once, I’m proud to use Citibank. No one can hack an IT system that mostly relies on floppy disks…🤣🤣",
-      "author": "hkuppy",
-      "handle": "hkuppy",
-      "createdAt": "2026-12-11T20:11:27+00:00",
-      "createdAtMs": 1797019887000,
-      "likes": 206,
-      "retweets": 5,
-      "url": "https://x.com/hkuppy/status/2131482010988249544",
+      "id": "2131735051771531589",
+      "text": "Oil is down, but it may rebound soon",
+      "author": "JoshYoung",
+      "handle": "JoshYoung",
+      "createdAt": "2026-12-12T12:56:56+00:00",
+      "createdAtMs": 1797080216000,
+      "likes": 268,
+      "retweets": 10,
+      "url": "https://x.com/JoshYoung/status/2131735051771531589",
       "avatar": null,
       "slot": "engagement",
       "slot_order": 6,
-      "engagementScore": 211,
-      "views": 11499
+      "engagementScore": 278,
+      "views": 14908
     },
     {
-      "id": "2131395225591357694",
-      "text": "NEW podcast episode is up! \n\n\"A Single-Day Treatment That Eliminated My Anxiety for ~4 Months — Dr. Jonathan Downar on The Future of Treating (and Possibly Preventing) Depression, Anxiety, and More\"\n\nDr. Jonathan Downar is an Adjunct Professor in the Department of Psychiatry and Institute of Medical Science at the University of Toronto. \n\nA clinician and scientist in the field of TMS (transcranial magnetic stimulation) since 2010, he has directly supervised the treatment of more than 5,000 patients with TMS and has published more than 200 peer-reviewed articles and book chapters on TMS and brain imaging in journals including The Lancet, JAMA Psychiatry, Nature Medicine, Nature Neuroscience, and Brain Stimulation. \n\nHe is also a co-founder of Ampa, which makes a portable, FDA-cleared TMS device.\n\nPlease enjoy! 🙌",
-      "author": "tferriss",
-      "handle": "tferriss",
-      "createdAt": "2026-12-11T14:26:35+00:00",
-      "createdAtMs": 1796999195000,
-      "likes": 64,
-      "retweets": 7,
-      "url": "https://x.com/tferriss/status/2131395225591357694",
+      "id": "2131574967192203544",
+      "text": "Plan B if they cannot scare us with cyber attacks…",
+      "author": "hkuppy",
+      "handle": "hkuppy",
+      "createdAt": "2026-12-12T02:20:49+00:00",
+      "createdAtMs": 1797042049000,
+      "likes": 227,
+      "retweets": 15,
+      "url": "https://x.com/hkuppy/status/2131574967192203544",
       "avatar": null,
       "slot": "engagement",
       "slot_order": 7,
-      "engagementScore": 71,
-      "views": 20776,
-      "media_url": "https://pbs.twimg.com/media/HZQ8ppzWAAA0_10.jpg?name=orig",
+      "engagementScore": 242,
+      "views": 25480,
+      "media_url": "https://pbs.twimg.com/media/HZRYBSyWAAAeJcJ?format=jpg&name=small",
       "media_alt": "Attached post media"
     },
     {
-      "id": "2131440814815617303",
-      "text": "Bottom feeders trying to convince weak #Uranium #stocks holders to dump their shares⛏️🚮 and ignore rising #U3O8 prices📈🙈 are still feasting on a few remaining bargain prices🐟🦈 with $UEC leading major names & ETFs higher today⤴️ as #Nuclear fuel demand soars!⏫⛽️⚛️🏗️👷🤠🐂🏄",
+      "id": "2131779723693064467",
+      "text": "👨‍🏫I'm sure that many of U are wondering about the anomalous price action in some #Uranium names over the past couple of weeks and their very high volume block trades at yesterday's close, specifically $URG $EU $UROY and $UEC on US markets.🤨  Here's what my research has found:\n\nUr-Energy $URG saw a massive 77M shares and enCore $EU 23M shares traded yesterday, with most of that volume executed as large block trades at the close.  That was because both companies were deleted from the Russell 2000/3000 indices.  At the Friday close, the Russell 2000/3000 indices were reconstituted and all ETFs that track them sold every $URG and $EU share they held.\n\nThose coming deletions were publicly announced back on November 23rd, so in advance of yesterday's close there was positioning activity by the trading desks of large institutions and investment houses seeking to take advantage of the coming opportunity to acquire huge volumes of $URG and $EU shares at rock bottom prices.🛒🐟🦈\n\nIt's my understanding that back in November they arranged for huge buy order block trades with the brokers of the selling ETFs to be executed yesterday, then opened very large short positions that basically hammered down the share prices of both $URG and $EU for the past few weeks leading up to yesterday's close, so that the final block trades would be executed at the lowest possible share price as the short sellers covered their short positions in those high volume block trades at the close.🩳  Hence the ongoing deep share price drop in those names over the past few weeks.📉\n\nYesterday, Nasdaq also privately released upcoming changes to its NSURNJ Index for the Sprott Junior Uranium Miners ETF $URNJ being reconstituted on Friday, 18 December. Those changes were privately communicated to Sprott, its Market Makers and Authorized Participants so that they can begin the rebalancing of $URNJ.  Some of yesterday's volume may have been tied to that event as well.⚖️\n\nThe upshot is that the Russell overhang dragging down $URG and $EU is now gone.🌤️ The remaining overhang, which might instead be a tailwind, is the rebalancing of both Uranium Miners ETFs $URNM and $URNJ this coming Friday.⚖️  There is a high probability that NexGen $NXE may be removed from $URNJ as its Market Cap may have surpassed the $5B cap for inclusion, which would then lead to strong buying volume of the remaining constituents by Sprott's brokers, MMs and APs as $NXE's removed weighting gets redistributed.🛒💰  Watch the share price action and volumes of trading for $URNJ's holdings this coming week for clues.📈🔍🕵️\n\nThe other 2 companies with anomalous high closing volumes yesterday were Uranium Royalty Corp $UROY (54M shares) and Uranium Energy Corp $UEC (20M shares).\n\n$UROY was added to the Russell 2000/3000 indices at yesterday's close, so the high volume block trades were ETFs adding $UROY to their constituent holdings.🛒\n\n$UEC's high volume yesterday is attributed to multiple open market insider purchases by senior management that were disclosed in SEC Form 4 filings yesterday:\n\nAmir Adnani, President & CEO bought 25,000 shares at $5.00 for $125,000\nScott Melbye, Executive VP bought 14,500 shares at $5.19 for $75,255\nJosephine Man, Chief Financial Officer bought 10,000 shares at $5.20 for $52,000\nCombined Total of 49,500 shares at average $5.10 = $252,255 worth of insider buying for $UEC \n\nThat was seen as a bullish valuation signal to institutional holders who added to their own positions heading to yesterday's close.📶🐂🛒\n\nSo... this week could see further anomalous price action for many names across the Uranium space as both $URNM and $URNJ begin their rebalancing that is expected to bring another round of high volume block trades at the close on this Friday, December 18.⚖️\n\nSmall microcap names that have not been dropped from $URNJ could see some high volume buying as their holdings are raised to the 0.30% minimum weighting, with a further potential tailwind from $NXE being removed, if that turns out to be the case.🤷‍♂️\n\n$URNM has a requirement to hold a minimum of 25 companies, which it has at present, so even if some of its constituents may have seen their Market Caps fall below the inclusion threshold, $URNM may not delete them in order to maintain that 25 companies minimum. We shall see...\n\nHope that helps U!🤠  Good luck with your trades and bottom feeding this week!☘️🛒🐟🦈",
       "author": "quakes99",
       "handle": "quakes99",
-      "createdAt": "2026-12-11T17:27:45+00:00",
-      "createdAtMs": 1797010065000,
-      "likes": 61,
-      "retweets": 4,
-      "url": "https://x.com/quakes99/status/2131440814815617303",
+      "createdAt": "2026-12-12T15:54:27+00:00",
+      "createdAtMs": 1797090867000,
+      "likes": 150,
+      "retweets": 13,
+      "url": "https://x.com/quakes99/status/2131779723693064467",
       "avatar": null,
       "slot": "engagement",
       "slot_order": 8,
-      "engagementScore": 65,
-      "views": 3205,
-      "media_url": "https://pbs.twimg.com/media/HZRlYMWaUAAEFpx.png?name=orig",
+      "engagementScore": 163,
+      "views": 11011,
+      "media_url": "https://pbs.twimg.com/media/HZWYk88aoAAudYS.png?name=orig",
+      "media_alt": "Attached post media"
+    },
+    {
+      "id": "2131740996669243552",
+      "text": "Big reason why we cannot have nice things, big or small (public parks, public transit, usable retail, soda fountains, etc) is activist judges empowering the bottom 1% to enshittify entire cities.",
+      "author": "BarbarianCap",
+      "handle": "BarbarianCap",
+      "createdAt": "2026-12-12T13:20:34+00:00",
+      "createdAtMs": 1797081634000,
+      "likes": 137,
+      "retweets": 9,
+      "url": "https://x.com/BarbarianCap/status/2131740996669243552",
+      "avatar": null,
+      "slot": "engagement",
+      "slot_order": 9,
+      "engagementScore": 146,
+      "views": 13612,
+      "media_url": "https://pbs.twimg.com/media/HZS_2MHWYAAXKvW?format=jpg&name=small",
       "media_alt": "Attached post media"
     }
-  ],
-  "error": "FxTwitter public (free) HTTPError: Free provider unavailable"
+  ]
 }
