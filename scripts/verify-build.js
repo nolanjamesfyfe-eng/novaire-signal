@@ -87,10 +87,18 @@ for (const marker of feedRequired) {
     process.exit(1);
   }
 }
-if (!feedPayload.ok || !Array.isArray(feedPayload.posts) || feedPayload.posts.length < 3 || !feedPayload.fetchedAt) {
+// A failed X refresh deliberately preserves the last verified snapshot with
+// ok:false + error (scripts/fetch_feed.py); the client then shows an honest
+// "X unavailable" state. That is not a reason to block the whole deploy.
+if (!Array.isArray(feedPayload.posts) || feedPayload.posts.length < 3 || !feedPayload.fetchedAt) {
   console.error('❌ Build guard failed: Signal Feed lost its honest fixed-cardinality snapshot.');
   process.exit(1);
 }
+if (!feedPayload.ok && !(typeof feedPayload.error === 'string' && feedPayload.error.trim())) {
+  console.error('❌ Build guard failed: failed Signal Feed refresh must carry an explicit error label.');
+  process.exit(1);
+}
+if (!feedPayload.ok) console.warn('⚠️ Signal Feed refresh failed; publishing preserved snapshot as unavailable: ' + feedPayload.error);
 for (const post of feedPayload.posts) {
   if (post.media_url && !/^https:\/\/pbs\.twimg\.com\/media\//.test(post.media_url)) {
     console.error(`❌ Build guard failed: untrusted Signal Feed media URL for ${post.id}`);
