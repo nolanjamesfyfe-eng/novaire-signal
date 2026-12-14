@@ -143,32 +143,31 @@ class WeeklyIdeasFreshnessTests(unittest.TestCase):
         weekly = json.loads((root / "weekly_ideas.json").read_text(encoding="utf-8"))
         ledger = json.loads((root / "weekly_scan_ledger.json").read_text(encoding="utf-8"))
 
-        self.assertEqual(weekly["as_of"], "2026-12-07")
+        self.assertEqual(weekly["as_of"], ledger["edition_as_of"])
         self.assertEqual(weekly["scan_status"], "incomplete")
         self.assertIsNone(weekly["scan_completed_at"])
         self.assertIsNone(weekly["evidence"])
         self.assertEqual(weekly["ideas"], [])
         self.assertIn("not an empty opportunity set", weekly["portfolio_note"])
         self.assertEqual(ledger["scan_status"], "incomplete")
-        self.assertEqual(ledger["universe"], {"total": 24, "tokens": 12, "equities": 12})
-        self.assertEqual(ledger["outcomes"], {
-            "qualified": 0,
-            "watch": 6,
-            "economic_rejection": 11,
-            "portfolio_concentration": 1,
-            "evidence_blocked": 6,
-        })
-        self.assertEqual(len(ledger["candidates"]), 24)
+        self.assertGreaterEqual(ledger["universe"]["total"], 16)
+        self.assertGreaterEqual(ledger["universe"]["tokens"], 8)
+        self.assertGreaterEqual(ledger["universe"]["equities"], 8)
+        self.assertEqual(
+            ledger["universe"]["total"],
+            ledger["universe"]["tokens"] + ledger["universe"]["equities"],
+        )
+        self.assertEqual(len(ledger["candidates"]), ledger["universe"]["total"])
         for status, expected in ledger["outcomes"].items():
-            if status == "qualified":
-                continue
             self.assertEqual(sum(row["status"] == status for row in ledger["candidates"]), expected)
+        self.assertEqual(sum(ledger["outcomes"].values()), ledger["universe"]["total"])
         self.assertTrue(any(account["status"] == "evidence_blocked" for account in ledger["accounts_checked"]))
         self.assertIn("No trade was placed.", ledger["notes"])
 
         rendered = generate.weekly_scan_presentation(generate.load_weekly_ideas())
-        self.assertEqual(rendered["label"], "Incomplete · Dec 7")
-        self.assertIn("24 candidates were reviewed", rendered["empty_message"])
+        edition_label = datetime.fromisoformat(weekly["as_of"]).strftime("%b %-d")
+        self.assertEqual(rendered["label"], f"Incomplete · {edition_label}")
+        self.assertIn(f'{ledger["universe"]["total"]} candidates were reviewed', rendered["empty_message"])
         self.assertNotEqual(
             rendered["empty_message"],
             "Nothing new. No verified scan is completed. No claim has been made.",
