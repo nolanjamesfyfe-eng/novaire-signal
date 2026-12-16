@@ -2,7 +2,7 @@
   "ok": false,
   "status": "failed",
   "diagnostics": {
-    "attemptedAt": "2026-12-16T00:50:30.333179+00:00",
+    "attemptedAt": "2026-12-16T21:15:30.055501+00:00",
     "provider": "FxTwitter public (free)",
     "identity": null,
     "accountsRequested": 16,
@@ -11,7 +11,7 @@
       "zerohedge": {
         "ok": false,
         "posts": 0,
-        "checkedAt": "2026-12-16T00:50:36.609380+00:00",
+        "checkedAt": "2026-12-16T21:15:36.934793+00:00",
         "error": {
           "code": "HTTPError",
           "detail": "Free provider unavailable"
@@ -20,7 +20,7 @@
       "KobeissiLetter": {
         "ok": false,
         "posts": 0,
-        "checkedAt": "2026-12-16T00:50:43.354385+00:00",
+        "checkedAt": "2026-12-16T21:15:44.288813+00:00",
         "error": {
           "code": "HTTPError",
           "detail": "Free provider unavailable"
@@ -29,7 +29,7 @@
       "BambroughKevin": {
         "ok": false,
         "posts": 0,
-        "checkedAt": "2026-12-16T00:50:51.345801+00:00",
+        "checkedAt": "2026-12-16T21:15:53.132443+00:00",
         "error": {
           "code": "HTTPError",
           "detail": "Free provider unavailable"
@@ -38,7 +38,7 @@
       "hkuppy": {
         "ok": false,
         "posts": 0,
-        "checkedAt": "2026-12-16T00:50:58.091008+00:00",
+        "checkedAt": "2026-12-16T21:16:05.550852+00:00",
         "error": {
           "code": "HTTPError",
           "detail": "Free provider unavailable"
@@ -47,7 +47,7 @@
       "quakes99": {
         "ok": false,
         "posts": 0,
-        "checkedAt": "2026-12-16T00:51:05.040417+00:00",
+        "checkedAt": "2026-12-16T21:16:14.366599+00:00",
         "error": {
           "code": "HTTPError",
           "detail": "Free provider unavailable"
@@ -56,7 +56,7 @@
       "WatcherGuru": {
         "ok": false,
         "posts": 0,
-        "checkedAt": "2026-12-16T00:51:11.703124+00:00",
+        "checkedAt": "2026-12-16T21:16:25.083290+00:00",
         "error": {
           "code": "HTTPError",
           "detail": "Free provider unavailable"
@@ -65,7 +65,7 @@
       "nntaleb": {
         "ok": false,
         "posts": 0,
-        "checkedAt": "2026-12-16T00:51:18.480462+00:00",
+        "checkedAt": "2026-12-16T21:16:32.456124+00:00",
         "error": {
           "code": "HTTPError",
           "detail": "Free provider unavailable"
@@ -74,7 +74,7 @@
       "tferriss": {
         "ok": false,
         "posts": 0,
-        "checkedAt": "2026-12-16T00:51:25.419456+00:00",
+        "checkedAt": "2026-12-16T21:16:43.303383+00:00",
         "error": {
           "code": "HTTPError",
           "detail": "Free provider unavailable"
@@ -83,16 +83,16 @@
       "JohnPolomny": {
         "ok": false,
         "posts": 0,
-        "checkedAt": "2026-12-16T00:51:32.065834+00:00",
+        "checkedAt": "2026-12-16T21:16:58.740662+00:00",
         "error": {
-          "code": "HTTPError",
+          "code": "TimeoutError",
           "detail": "Free provider unavailable"
         }
       },
       "SantiagoAuFund": {
         "ok": false,
         "posts": 0,
-        "checkedAt": "2026-12-16T00:51:38.561118+00:00",
+        "checkedAt": "2026-12-16T21:17:09.495807+00:00",
         "error": {
           "code": "HTTPError",
           "detail": "Free provider unavailable"
@@ -101,7 +101,7 @@
       "BarbarianCap": {
         "ok": false,
         "posts": 0,
-        "checkedAt": "2026-12-16T00:51:45.312299+00:00",
+        "checkedAt": "2026-12-16T21:17:16.768295+00:00",
         "error": {
           "code": "HTTPError",
           "detail": "Free provider unavailable"
@@ -110,7 +110,7 @@
       "JoshYoung": {
         "ok": false,
         "posts": 0,
-        "checkedAt": "2026-12-16T00:51:51.871920+00:00",
+        "checkedAt": "2026-12-16T21:17:24.056590+00:00",
         "error": {
           "code": "HTTPError",
           "detail": "Free provider unavailable"
@@ -119,16 +119,16 @@
       "wmiddelkoop": {
         "ok": false,
         "posts": 0,
-        "checkedAt": "2026-12-16T00:51:58.668604+00:00",
+        "checkedAt": "2026-12-16T21:17:39.492920+00:00",
         "error": {
-          "code": "HTTPError",
+          "code": "TimeoutError",
           "detail": "Free provider unavailable"
         }
       },
       "White_Rabbit_OG": {
         "ok": false,
         "posts": 0,
-        "checkedAt": "2026-12-16T00:52:05.510342+00:00",
+        "checkedAt": "2026-12-16T21:17:53.732990+00:00",
         "error": {
           "code": "HTTPError",
           "detail": "Free provider unavailable"
@@ -137,7 +137,7 @@
       "colonelhomsi": {
         "ok": false,
         "posts": 0,
-        "checkedAt": "2026-12-16T00:52:12.174855+00:00",
+        "checkedAt": "2026-12-16T21:18:01.068023+00:00",
         "error": {
           "code": "HTTPError",
           "detail": "Free provider unavailable"
@@ -146,7 +146,7 @@
       "HydroGraphInc": {
         "ok": false,
         "posts": 0,
-        "checkedAt": "2026-12-16T00:52:18.861976+00:00",
+        "checkedAt": "2026-12-16T21:18:08.276288+00:00",
         "error": {
           "code": "HTTPError",
           "detail": "Free provider unavailable"
