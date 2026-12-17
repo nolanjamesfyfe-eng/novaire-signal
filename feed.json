@@ -1,113 +1,92 @@
 {
-  "ok": false,
-  "status": "failed",
+  "ok": true,
+  "status": "partial",
   "diagnostics": {
-    "attemptedAt": "2026-12-17T02:00:41.617563+00:00",
+    "attemptedAt": "2026-12-17T02:04:07.126887+00:00",
     "provider": "FxTwitter public (free)",
     "identity": null,
     "accountsRequested": 16,
-    "accountsSucceeded": 1,
+    "accountsSucceeded": 8,
     "sources": {
       "zerohedge": {
         "ok": false,
         "posts": 0,
-        "checkedAt": "2026-12-17T02:00:52.061405+00:00",
+        "checkedAt": "2026-12-17T02:04:14.095989+00:00",
         "error": {
           "code": "HTTPError",
           "detail": "Free provider unavailable"
         }
       },
       "KobeissiLetter": {
-        "ok": true,
-        "posts": 20,
-        "checkedAt": "2026-12-17T02:00:52.527176+00:00",
-        "error": null
+        "ok": false,
+        "posts": 0,
+        "checkedAt": "2026-12-17T02:04:21.388685+00:00",
+        "error": {
+          "code": "HTTPError",
+          "detail": "Free provider unavailable"
+        }
       },
       "BambroughKevin": {
         "ok": false,
         "posts": 0,
-        "checkedAt": "2026-12-17T02:01:03.191540+00:00",
+        "checkedAt": "2026-12-17T02:04:32.324233+00:00",
         "error": {
           "code": "HTTPError",
           "detail": "Free provider unavailable"
         }
       },
       "hkuppy": {
-        "ok": false,
-        "posts": 0,
-        "checkedAt": "2026-12-17T02:01:14.093906+00:00",
-        "error": {
-          "code": "HTTPError",
-          "detail": "Free provider unavailable"
-        }
+        "ok": true,
+        "posts": 8,
+        "checkedAt": "2026-12-17T02:04:36.517919+00:00",
+        "error": null
       },
       "quakes99": {
-        "ok": false,
-        "posts": 0,
-        "checkedAt": "2026-12-17T02:01:21.339636+00:00",
-        "error": {
-          "code": "HTTPError",
-          "detail": "Free provider unavailable"
-        }
+        "ok": true,
+        "posts": 1,
+        "checkedAt": "2026-12-17T02:04:40.481223+00:00",
+        "error": null
       },
       "WatcherGuru": {
-        "ok": false,
-        "posts": 0,
-        "checkedAt": "2026-12-17T02:01:28.601903+00:00",
-        "error": {
-          "code": "HTTPError",
-          "detail": "Free provider unavailable"
-        }
+        "ok": true,
+        "posts": 11,
+        "checkedAt": "2026-12-17T02:04:40.937329+00:00",
+        "error": null
       },
       "nntaleb": {
-        "ok": false,
-        "posts": 0,
-        "checkedAt": "2026-12-17T02:01:35.763807+00:00",
-        "error": {
-          "code": "HTTPError",
-          "detail": "Free provider unavailable"
-        }
+        "ok": true,
+        "posts": 11,
+        "checkedAt": "2026-12-17T02:04:47.647439+00:00",
+        "error": null
       },
       "tferriss": {
-        "ok": false,
-        "posts": 0,
-        "checkedAt": "2026-12-17T02:01:42.930599+00:00",
-        "error": {
-          "code": "HTTPError",
-          "detail": "Free provider unavailable"
-        }
+        "ok": true,
+        "posts": 7,
+        "checkedAt": "2026-12-17T02:04:51.184955+00:00",
+        "error": null
       },
       "JohnPolomny": {
-        "ok": false,
-        "posts": 0,
-        "checkedAt": "2026-12-17T02:01:53.764699+00:00",
-        "error": {
-          "code": "HTTPError",
-          "detail": "Free provider unavailable"
-        }
+        "ok": true,
+        "posts": 1,
+        "checkedAt": "2026-12-17T02:04:55.000013+00:00",
+        "error": null
       },
       "SantiagoAuFund": {
-        "ok": false,
-        "posts": 0,
-        "checkedAt": "2026-12-17T02:02:01.039456+00:00",
-        "error": {
-          "code": "HTTPError",
-          "detail": "Free provider unavailable"
-        }
+        "ok": true,
+        "posts": 2,
+        "checkedAt": "2026-12-17T02:04:59.107945+00:00",
+        "error": null
       },
       "BarbarianCap": {
-        "ok": false,
-        "posts": 0,
-        "checkedAt": "2026-12-17T02:02:16.482653+00:00",
-        "error": {
-          "code": "TimeoutError",
-          "detail": "Free provider unavailable"
-        }
+        "ok": true,
+        "posts": 14,
+        "checkedAt": "2026-12-17T02:05:02.936359+00:00",
+        "error": null
       },
       "JoshYoung": {
         "ok": false,
         "posts": 0,
-        "checkedAt": "2026-12-17T02:02:23.715372+00:00",
+        "checkedAt": "2026-12-17T02:05:11.747265+00:00",
         "error": {
           "code": "HTTPError",
           "detail": "Free provider unavailable"
@@ -116,7 +95,7 @@
       "wmiddelkoop": {
         "ok": false,
         "posts": 0,
-        "checkedAt": "2026-12-17T02:02:30.904515+00:00",
+        "checkedAt": "2026-12-17T02:05:25.363759+00:00",
         "error": {
           "code": "HTTPError",
           "detail": "Free provider unavailable"
@@ -125,7 +104,7 @@
       "White_Rabbit_OG": {
         "ok": false,
         "posts": 0,
-        "checkedAt": "2026-12-17T02:02:38.133521+00:00",
+        "checkedAt": "2026-12-17T02:05:37.934000+00:00",
         "error": {
           "code": "HTTPError",
           "detail": "Free provider unavailable"
@@ -134,7 +113,7 @@
       "colonelhomsi": {
         "ok": false,
         "posts": 0,
-        "checkedAt": "2026-12-17T02:02:48.796555+00:00",
+        "checkedAt": "2026-12-17T02:05:48.026021+00:00",
         "error": {
           "code": "HTTPError",
           "detail": "Free provider unavailable"
@@ -143,7 +122,7 @@
       "HydroGraphInc": {
         "ok": false,
         "posts": 0,
-        "checkedAt": "2026-12-17T02:02:56.002447+00:00",
+        "checkedAt": "2026-12-17T02:05:55.280156+00:00",
         "error": {
           "code": "HTTPError",
           "detail": "Free provider unavailable"
@@ -152,39 +131,25 @@
     },
     "errors": [
       "zerohedge",
+      "KobeissiLetter",
       "BambroughKevin",
-      "hkuppy",
-      "quakes99",
-      "WatcherGuru",
-      "nntaleb",
-      "tferriss",
-      "JohnPolomny",
-      "SantiagoAuFund",
-      "BarbarianCap",
       "JoshYoung",
       "wmiddelkoop",
       "White_Rabbit_OG",
       "colonelhomsi",
       "HydroGraphInc"
     ],
-    "status": "failed"
+    "status": "partial"
   },
-  "count": 5,
-  "accountsWithPosts": 5,
-  "fetchedAt": "2026-12-14T00:15:33.084278+00:00",
+  "count": 7,
+  "accountsWithPosts": 7,
+  "fetchedAt": "2026-12-17T02:06:05.800773+00:00",
   "windowHours": 24,
   "curation": "top12_engagement_no_economist",
   "errors": [
     "zerohedge",
+    "KobeissiLetter",
     "BambroughKevin",
-    "hkuppy",
-    "quakes99",
-    "WatcherGuru",
-    "nntaleb",
-    "tferriss",
-    "JohnPolomny",
-    "SantiagoAuFund",
-    "BarbarianCap",
     "JoshYoung",
     "wmiddelkoop",
     "White_Rabbit_OG",
@@ -193,87 +158,122 @@
   ],
   "posts": [
     {
-      "id": "2131910849816342916",
-      "text": "JUST IN: 🇺🇸 President Trump orders US government to use AI to defend against cyberattacks.",
+      "id": "2133242617244574149",
+      "text": "JUST IN: 🇺🇸 Federal investigation finds evidence Bank of America and Wells Fargo debanked Christian groups over their religious beliefs.",
       "author": "WatcherGuru",
       "handle": "WatcherGuru",
-      "createdAt": "2026-12-13T00:35:30+00:00",
-      "createdAtMs": 1797122130000,
-      "likes": 8092,
-      "retweets": 722,
-      "url": "https://x.com/WatcherGuru/status/2131910849816342916",
+      "createdAt": "2026-12-16T16:47:28+00:00",
+      "createdAtMs": 1797439648000,
+      "likes": 14782,
+      "retweets": 2901,
+      "url": "https://x.com/WatcherGuru/status/2133242617244574149",
       "avatar": null,
       "slot": "engagement",
       "slot_order": 1,
-      "engagementScore": 8814,
-      "views": 754376
+      "engagementScore": 17683
     },
     {
-      "id": "2132142721993204221",
-      "text": "https://x.com/i/article/2132117111505899520",
-      "author": "KobeissiLetter",
-      "handle": "KobeissiLetter",
-      "createdAt": "2026-12-13T15:56:52+00:00",
-      "createdAtMs": 1797177412000,
-      "likes": 2333,
-      "retweets": 359,
-      "url": "https://x.com/KobeissiLetter/status/2132142721993204221",
+      "id": "2133165436661624988",
+      "text": "It is unethical to ask an author you've never met to endorse your book because you favorably mention his work. Such transactional behavior destroys trust in the system.\nHow could people trust my recommendation if they discovered that I was bribed for it?",
+      "author": "nntaleb",
+      "handle": "nntaleb",
+      "createdAt": "2026-12-16T11:40:47+00:00",
+      "createdAtMs": 1797421247000,
+      "likes": 2033,
+      "retweets": 92,
+      "url": "https://x.com/nntaleb/status/2133165436661624988",
       "avatar": null,
       "slot": "engagement",
       "slot_order": 2,
-      "engagementScore": 2692,
-      "views": 944224,
-      "media_url": "https://pbs.twimg.com/media/HZbjnkHXEAAeKIE?format=webp&name=large",
-      "media_alt": "Attached post media"
+      "engagementScore": 2125
     },
     {
-      "id": "2132210426326786296",
-      "text": "\"You'll never know if someone is an asshole until he becomes rich\", #BedofProcrustes.",
-      "author": "nntaleb",
-      "handle": "nntaleb",
-      "createdAt": "2026-12-13T20:25:54+00:00",
-      "createdAtMs": 1797193554000,
-      "likes": 1146,
-      "retweets": 74,
-      "url": "https://x.com/nntaleb/status/2132210426326786296",
+      "id": "2133362123095126121",
+      "text": "Once you understand the entire global monetary system is a carry trade, and everyone except the U.S. is dealing with 2 opposing carry trades, you understand why the DXY needs to remain within a band to avoid crisis.",
+      "author": "SantiagoAuFund",
+      "handle": "SantiagoAuFund",
+      "createdAt": "2026-12-17T00:42:20+00:00",
+      "createdAtMs": 1797468140000,
+      "likes": 338,
+      "retweets": 49,
+      "url": "https://x.com/SantiagoAuFund/status/2133362123095126121",
       "avatar": null,
       "slot": "engagement",
       "slot_order": 3,
-      "engagementScore": 1220,
-      "views": 58182
+      "engagementScore": 387,
+      "views": 13209,
+      "media_url": "https://pbs.twimg.com/media/HZs30kkWEAACjpW.jpg?name=orig",
+      "media_alt": "Attached post media"
     },
     {
-      "id": "2132197507362951378",
-      "text": "You assholes made a mess of traffic, just like you made a mess of Europe…",
-      "author": "hkuppy",
-      "handle": "hkuppy",
-      "createdAt": "2026-12-13T19:34:34+00:00",
-      "createdAtMs": 1797190474000,
-      "likes": 57,
-      "retweets": 1,
-      "url": "https://x.com/hkuppy/status/2132197507362951378",
+      "id": "2133324265894093012",
+      "text": "“Be soft in your practice. Think of the method as a fine silvery stream, not a raging waterfall. Follow the stream, have faith in its course. It will go its own way, meandering here, trickling there. It will find the grooves, the cracks, the crevices. Just follow it. Never let it out of your sight. It will take you.”\n— ​Sheng-yen",
+      "author": "tferriss",
+      "handle": "tferriss",
+      "createdAt": "2026-12-16T22:11:54+00:00",
+      "createdAtMs": 1797459114000,
+      "likes": 144,
+      "retweets": 17,
+      "url": "https://x.com/tferriss/status/2133324265894093012",
       "avatar": null,
       "slot": "engagement",
       "slot_order": 4,
-      "engagementScore": 58,
-      "views": 9654
+      "engagementScore": 161,
+      "views": 19554,
+      "media_url": "https://pbs.twimg.com/media/HZsamZ4asAAT9mm.jpg",
+      "media_alt": "Attached post media"
     },
     {
-      "id": "2132219444403569152",
-      "text": "Both parties are complicit.",
-      "author": "JohnPolomny",
-      "handle": "JohnPolomny",
-      "createdAt": "2026-12-13T21:01:44+00:00",
-      "createdAtMs": 1797195704000,
-      "likes": 9,
-      "retweets": 0,
-      "url": "https://x.com/JohnPolomny/status/2132219444403569152",
+      "id": "2133311372247367790",
+      "text": "🎢#Uranium #mining #stocks climbed the dive tower at today's open🪜⛏️ went for a deep morning dip⤵️🤿 then floated higher🛟 and climbed again🪜 until tax loss sellers sold the rip✂️ for a mixed close🎭 as yet another new US #Nuclear reactor achieved first criticality!🇺🇸⚛️⚡️🤠🐂🏄",
+      "author": "quakes99",
+      "handle": "quakes99",
+      "createdAt": "2026-12-16T21:20:40+00:00",
+      "createdAtMs": 1797456040000,
+      "likes": 35,
+      "retweets": 4,
+      "url": "https://x.com/quakes99/status/2133311372247367790",
       "avatar": null,
       "slot": "engagement",
       "slot_order": 5,
-      "engagementScore": 9,
-      "views": 1294
+      "engagementScore": 39,
+      "views": 3011,
+      "media_url": "https://pbs.twimg.com/media/HZsLG8RakAAtAyF.jpg?name=orig",
+      "media_alt": "Attached post media"
+    },
+    {
+      "id": "2133224208289194404",
+      "text": "Come and join us👇👇",
+      "author": "hkuppy",
+      "handle": "hkuppy",
+      "createdAt": "2026-12-16T15:34:19+00:00",
+      "createdAtMs": 1797435259000,
+      "likes": 20,
+      "retweets": 2,
+      "url": "https://x.com/hkuppy/status/2133224208289194404",
+      "avatar": null,
+      "slot": "engagement",
+      "slot_order": 6,
+      "engagementScore": 22,
+      "views": 8814
+    },
+    {
+      "id": "2133378226802270475",
+      "text": "I am never leaving this cursed website",
+      "author": "BarbarianCap",
+      "handle": "BarbarianCap",
+      "createdAt": "2026-12-17T01:46:20+00:00",
+      "createdAtMs": 1797471980000,
+      "likes": 3,
+      "retweets": 0,
+      "url": "https://x.com/BarbarianCap/status/2133378226802270475",
+      "avatar": null,
+      "slot": "engagement",
+      "slot_order": 7,
+      "engagementScore": 3,
+      "views": 556,
+      "media_url": "https://pbs.twimg.com/media/HZtIJmhXUAAYaZk.png?name=orig",
+      "media_alt": "Attached post media"
     }
-  ],
-  "error": "FxTwitter public (free) HTTPError: Free provider unavailable"
+  ]
 }

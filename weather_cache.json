@@ -13,7 +13,7 @@
     "aqi": 104,
     "aqi_label": "Unhealthy (SG)",
     "ok": true,
-    "cached_at": "2026-12-17T02:00:18.528222+00:00"
+    "cached_at": "2026-12-17T02:03:45.970347+00:00"
   },
   "Edmonton": {
     "name": "Edmonton",
@@ -29,7 +29,7 @@
     "aqi": 32,
     "aqi_label": "Good",
     "ok": true,
-    "cached_at": "2026-12-17T02:00:18.870114+00:00"
+    "cached_at": "2026-12-17T02:03:46.311136+00:00"
   },
   "Medellín": {
     "name": "Medellín",
@@ -45,7 +45,7 @@
     "aqi": 60,
     "aqi_label": "Moderate",
     "ok": true,
-    "cached_at": "2026-12-17T02:00:19.214613+00:00"
+    "cached_at": "2026-12-17T02:03:46.653979+00:00"
   },
   "Montevideo": {
     "name": "Montevideo",
@@ -61,6 +61,6 @@
     "aqi": 57,
     "aqi_label": "Moderate",
     "ok": true,
-    "cached_at": "2026-12-17T02:00:19.560095+00:00"
+    "cached_at": "2026-12-17T02:03:46.994729+00:00"
   }
 }
