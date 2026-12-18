@@ -2,7 +2,7 @@
   "ok": true,
   "status": "ok",
   "diagnostics": {
-    "attemptedAt": "2026-12-18T21:15:32.839345+00:00",
+    "attemptedAt": "2026-12-18T23:00:34.085269+00:00",
     "provider": "FxTwitter public (free)",
     "identity": null,
     "accountsRequested": 16,
@@ -10,98 +10,98 @@
     "sources": {
       "zerohedge": {
         "ok": true,
-        "posts": 13,
-        "checkedAt": "2026-12-18T21:15:34.490688+00:00",
+        "posts": 17,
+        "checkedAt": "2026-12-18T23:00:34.150079+00:00",
         "error": null
       },
       "KobeissiLetter": {
         "ok": true,
         "posts": 19,
-        "checkedAt": "2026-12-18T21:15:36.542840+00:00",
+        "checkedAt": "2026-12-18T23:00:35.953431+00:00",
         "error": null
       },
       "BambroughKevin": {
         "ok": true,
         "posts": 11,
-        "checkedAt": "2026-12-18T21:15:39.043732+00:00",
+        "checkedAt": "2026-12-18T23:00:37.828579+00:00",
         "error": null
       },
       "hkuppy": {
         "ok": true,
         "posts": 8,
-        "checkedAt": "2026-12-18T21:15:41.019374+00:00",
+        "checkedAt": "2026-12-18T23:00:42.557962+00:00",
         "error": null
       },
       "quakes99": {
         "ok": true,
-        "posts": 2,
-        "checkedAt": "2026-12-18T21:15:43.573460+00:00",
+        "posts": 3,
+        "checkedAt": "2026-12-18T23:00:44.116684+00:00",
         "error": null
       },
       "WatcherGuru": {
         "ok": true,
         "posts": 16,
-        "checkedAt": "2026-12-18T21:15:44.025062+00:00",
+        "checkedAt": "2026-12-18T23:00:45.714231+00:00",
         "error": null
       },
       "nntaleb": {
         "ok": true,
         "posts": 12,
-        "checkedAt": "2026-12-18T21:15:45.599970+00:00",
+        "checkedAt": "2026-12-18T23:00:47.631425+00:00",
         "error": null
       },
       "tferriss": {
         "ok": true,
         "posts": 5,
-        "checkedAt": "2026-12-18T21:15:46.981349+00:00",
+        "checkedAt": "2026-12-18T23:00:49.252920+00:00",
         "error": null
       },
       "JohnPolomny": {
         "ok": true,
         "posts": 1,
-        "checkedAt": "2026-12-18T21:15:52.296300+00:00",
+        "checkedAt": "2026-12-18T23:00:50.525433+00:00",
         "error": null
       },
       "SantiagoAuFund": {
         "ok": true,
         "posts": 9,
-        "checkedAt": "2026-12-18T21:15:54.132017+00:00",
+        "checkedAt": "2026-12-18T23:00:54.835021+00:00",
         "error": null
       },
       "BarbarianCap": {
         "ok": true,
-        "posts": 16,
-        "checkedAt": "2026-12-18T21:15:55.839523+00:00",
+        "posts": 15,
+        "checkedAt": "2026-12-18T23:00:56.412922+00:00",
         "error": null
       },
       "JoshYoung": {
         "ok": true,
-        "posts": 13,
-        "checkedAt": "2026-12-18T21:15:57.753851+00:00",
+        "posts": 12,
+        "checkedAt": "2026-12-18T23:00:57.891011+00:00",
         "error": null
       },
       "wmiddelkoop": {
         "ok": true,
         "posts": 5,
-        "checkedAt": "2026-12-18T21:15:59.105527+00:00",
+        "checkedAt": "2026-12-18T23:00:59.756259+00:00",
         "error": null
       },
       "White_Rabbit_OG": {
         "ok": true,
         "posts": 13,
-        "checkedAt": "2026-12-18T21:16:05.192713+00:00",
+        "checkedAt": "2026-12-18T23:01:00.871502+00:00",
         "error": null
       },
       "colonelhomsi": {
         "ok": true,
         "posts": 15,
-        "checkedAt": "2026-12-18T21:16:08.057256+00:00",
+        "checkedAt": "2026-12-18T23:01:02.441369+00:00",
         "error": null
       },
       "HydroGraphInc": {
         "ok": true,
         "posts": 19,
-        "checkedAt": "2026-12-18T21:16:10.793673+00:00",
+        "checkedAt": "2026-12-18T23:01:04.226879+00:00",
         "error": null
       }
     },
@@ -110,43 +110,43 @@
   },
   "count": 12,
   "accountsWithPosts": 12,
-  "fetchedAt": "2026-12-18T21:16:23.550953+00:00",
+  "fetchedAt": "2026-12-18T23:01:15.842563+00:00",
   "windowHours": 24,
   "curation": "top12_engagement_no_economist",
   "errors": [],
   "posts": [
     {
-      "id": "2133759460539609361",
-      "text": "JUST IN: 🇯🇵 Japan hikes interest rates by 25bps to 1.50%, highest level in 31 years.",
+      "id": "2133957072785957122",
+      "text": "JUST IN: 🇺🇸 America's largest accounting firm 'Deloitte' hit by cyberattack exposing the personal data of nearly 390,000 people.\n\nThe stolen information includes bank account details, corporate credit card numbers and Social Security numbers.\n\nDeloitte detected the breach on September 21 but only disclosed its extent this week.",
       "author": "WatcherGuru",
       "handle": "WatcherGuru",
-      "createdAt": "2026-12-18T03:01:13+00:00",
-      "createdAtMs": 1797562873000,
-      "likes": 5909,
-      "retweets": 712,
-      "url": "https://x.com/WatcherGuru/status/2133759460539609361",
+      "createdAt": "2026-12-18T16:06:27+00:00",
+      "createdAtMs": 1797609987000,
+      "likes": 5902,
+      "retweets": 1128,
+      "url": "https://x.com/WatcherGuru/status/2133957072785957122",
       "avatar": null,
       "slot": "engagement",
       "slot_order": 1,
-      "engagementScore": 6621,
-      "views": 599884
+      "engagementScore": 7030,
+      "views": 675818
     },
     {
-      "id": "2133674846479589546",
-      "text": "BREAKING: Nike stock, $NKE, falls after the company reports an -8% decline in North America revenue and a -29% decline in Greater China sales.\n\nNike says sales declined in all of its major geographic markets.\n\nThe stock is now down -81% from its record high.",
+      "id": "2133958521683399000",
+      "text": "BREAKING: Anthropic, $ANT, surges to a fresh record high, now up +73% from its IPO price and +97% from its November 25th low.\n\nThe company is now worth a record $1.9 trillion.",
       "author": "KobeissiLetter",
       "handle": "KobeissiLetter",
-      "createdAt": "2026-12-17T21:24:59+00:00",
-      "createdAtMs": 1797542699000,
-      "likes": 4111,
-      "retweets": 390,
-      "url": "https://x.com/KobeissiLetter/status/2133674846479589546",
+      "createdAt": "2026-12-18T16:12:13+00:00",
+      "createdAtMs": 1797610333000,
+      "likes": 4066,
+      "retweets": 309,
+      "url": "https://x.com/KobeissiLetter/status/2133958521683399000",
       "avatar": null,
       "slot": "engagement",
       "slot_order": 2,
-      "engagementScore": 4501,
-      "views": 652726,
-      "media_url": "https://pbs.twimg.com/media/HZxV9vQXEAApbPi.jpg?name=orig",
+      "engagementScore": 4375,
+      "views": 397485,
+      "media_url": "https://pbs.twimg.com/media/HZ1X9xCXQAAYm1o.jpg?name=orig",
       "media_alt": "Attached post media"
     },
     {
@@ -156,16 +156,14 @@
       "handle": "nntaleb",
       "createdAt": "2026-12-18T13:20:32+00:00",
       "createdAtMs": 1797600032000,
-      "likes": 690,
-      "retweets": 131,
+      "likes": 740,
+      "retweets": 142,
       "url": "https://x.com/nntaleb/status/2133915317042839870",
       "avatar": null,
       "slot": "engagement",
       "slot_order": 3,
-      "engagementScore": 821,
-      "views": 32697,
-      "media_url": "https://pbs.twimg.com/media/HZ07mZWXsAA8NJ5.jpg",
-      "media_alt": "Attached post media"
+      "engagementScore": 882,
+      "views": 34841
     },
     {
       "id": "2133733519352320394",
@@ -174,32 +172,14 @@
       "handle": "hkuppy",
       "createdAt": "2026-12-18T01:18:08+00:00",
       "createdAtMs": 1797556688000,
-      "likes": 550,
+      "likes": 557,
       "retweets": 26,
       "url": "https://x.com/hkuppy/status/2133733519352320394",
       "avatar": null,
       "slot": "engagement",
       "slot_order": 4,
-      "engagementScore": 576,
-      "views": 21282,
-      "media_url": "https://pbs.twimg.com/media/HZwXr02WQAAhi6C?format=jpg&name=small",
-      "media_alt": "Attached post media"
-    },
-    {
-      "id": "2133690248504754379",
-      "text": "If I’ve learned anything, it is this: fame will not fix your problems.\n\nInstead, fame is likely to magnify all of your insecurities and exaggerate all of your fears. It’s like picking up a fire extinguisher for your pain that ends up being a canister of gasoline.\n\nIf you think you have problems that fame will fix, I implore you to work on the inside first. At the very least, work on both in equal measure. I’ve found books like Awareness and Radical Acceptance to be helpful.\n\nIf you don’t, you will end up with sand slipping through your fingers, leaving you with the same feelings of emptiness.",
-      "author": "tferriss",
-      "handle": "tferriss",
-      "createdAt": "2026-12-17T22:26:11+00:00",
-      "createdAtMs": 1797546371000,
-      "likes": 450,
-      "retweets": 18,
-      "url": "https://x.com/tferriss/status/2133690248504754379",
-      "avatar": null,
-      "slot": "engagement",
-      "slot_order": 5,
-      "engagementScore": 468,
-      "views": 59233
+      "engagementScore": 583,
+      "views": 21535
     },
     {
       "id": "2133940243565068492",
@@ -208,14 +188,14 @@
       "handle": "SantiagoAuFund",
       "createdAt": "2026-12-18T14:59:35+00:00",
       "createdAtMs": 1797605975000,
-      "likes": 393,
-      "retweets": 30,
+      "likes": 418,
+      "retweets": 31,
       "url": "https://x.com/SantiagoAuFund/status/2133940243565068492",
       "avatar": null,
       "slot": "engagement",
-      "slot_order": 6,
-      "engagementScore": 423,
-      "views": 11932
+      "slot_order": 5,
+      "engagementScore": 449,
+      "views": 12566
     },
     {
       "id": "2133952256361877700",
@@ -224,16 +204,29 @@
       "handle": "JoshYoung",
       "createdAt": "2026-12-18T15:47:19+00:00",
       "createdAtMs": 1797608839000,
-      "likes": 359,
-      "retweets": 15,
+      "likes": 423,
+      "retweets": 19,
       "url": "https://x.com/JoshYoung/status/2133952256361877700",
       "avatar": null,
       "slot": "engagement",
+      "slot_order": 6,
+      "engagementScore": 442
+    },
+    {
+      "id": "2134037561412657570",
+      "text": "*MANGIONE GETS 35 YEARS IN PRISON FOR HEALTHCARE CEO KILLING",
+      "author": "zerohedge",
+      "handle": "zerohedge",
+      "createdAt": "2026-12-18T21:26:17+00:00",
+      "createdAtMs": 1797629177000,
+      "likes": 371,
+      "retweets": 32,
+      "url": "https://x.com/zerohedge/status/2134037561412657570",
+      "avatar": null,
+      "slot": "engagement",
       "slot_order": 7,
-      "engagementScore": 374,
-      "views": 23119,
-      "media_url": "https://pbs.twimg.com/media/HZ1SL6JWUAAFBUd.png?name=orig",
-      "media_alt": "Attached post media"
+      "engagementScore": 403,
+      "views": 60223
     },
     {
       "id": "2133965744463642792",
@@ -242,14 +235,14 @@
       "handle": "BambroughKevin",
       "createdAt": "2026-12-18T16:40:55+00:00",
       "createdAtMs": 1797612055000,
-      "likes": 146,
-      "retweets": 25,
+      "likes": 172,
+      "retweets": 28,
       "url": "https://x.com/BambroughKevin/status/2133965744463642792",
       "avatar": null,
       "slot": "engagement",
       "slot_order": 8,
-      "engagementScore": 171,
-      "views": 6382
+      "engagementScore": 200,
+      "views": 7223
     },
     {
       "id": "2133856015217303789",
@@ -258,32 +251,14 @@
       "handle": "wmiddelkoop",
       "createdAt": "2026-12-18T09:24:53+00:00",
       "createdAtMs": 1797585893000,
-      "likes": 131,
-      "retweets": 17,
+      "likes": 137,
+      "retweets": 18,
       "url": "https://x.com/wmiddelkoop/status/2133856015217303789",
       "avatar": null,
       "slot": "engagement",
       "slot_order": 9,
-      "engagementScore": 148,
-      "views": 8153,
-      "media_url": "https://pbs.twimg.com/media/HZy9zyVa4AAfBuK?format=jpg&name=small",
-      "media_alt": "Attached post media"
-    },
-    {
-      "id": "2134013374212067479",
-      "text": "\"Scared To Death Of This Stuff\": PNC CEO Sounds Alarm As Megabanks Privately Blame China For AI Hack Wave https://www.zerohedge.com/ai/scared-death-stuff-pnc-ceo-sounds-alarm-megabanks-privately-blame-china-ai-hack-wave",
-      "author": "zerohedge",
-      "handle": "zerohedge",
-      "createdAt": "2026-12-18T19:50:11+00:00",
-      "createdAtMs": 1797623411000,
-      "likes": 89,
-      "retweets": 23,
-      "url": "https://x.com/zerohedge/status/2134013374212067479",
-      "avatar": null,
-      "slot": "engagement",
-      "slot_order": 10,
-      "engagementScore": 112,
-      "views": 44406
+      "engagementScore": 155,
+      "views": 8492
     },
     {
       "id": "2133992559190122761",
@@ -292,14 +267,30 @@
       "handle": "quakes99",
       "createdAt": "2026-12-18T18:27:28+00:00",
       "createdAtMs": 1797618448000,
-      "likes": 37,
+      "likes": 43,
       "retweets": 7,
       "url": "https://x.com/quakes99/status/2133992559190122761",
       "avatar": null,
       "slot": "engagement",
+      "slot_order": 10,
+      "engagementScore": 50,
+      "views": 2476
+    },
+    {
+      "id": "2134041553853165767",
+      "text": "Two more vessels heading toward Ukraine were struck by unidentified drones off the coast of Romania. One was flying the flag of Panama, and the other that of Togo..",
+      "author": "colonelhomsi",
+      "handle": "colonelhomsi",
+      "createdAt": "2026-12-18T21:42:09+00:00",
+      "createdAtMs": 1797630129000,
+      "likes": 23,
+      "retweets": 3,
+      "url": "https://x.com/colonelhomsi/status/2134041553853165767",
+      "avatar": null,
+      "slot": "engagement",
       "slot_order": 11,
-      "engagementScore": 44,
-      "views": 2084
+      "engagementScore": 26,
+      "views": 629
     },
     {
       "id": "2133727567022899546",
@@ -315,9 +306,7 @@
       "slot": "engagement",
       "slot_order": 12,
       "engagementScore": 19,
-      "views": 2179,
-      "media_url": "https://pbs.twimg.com/media/HZx_gYuXwAAXKSb?format=jpg&name=small",
-      "media_alt": "Attached post media"
+      "views": 2189
     }
   ]
 }
