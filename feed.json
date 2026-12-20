@@ -1,119 +1,201 @@
 {
-  "ok": true,
-  "status": "ok",
+  "ok": false,
+  "status": "failed",
   "diagnostics": {
-    "attemptedAt": "2026-12-19T23:00:34.199757+00:00",
+    "attemptedAt": "2026-12-20T00:50:30.202940+00:00",
     "provider": "FxTwitter public (free)",
     "identity": null,
     "accountsRequested": 16,
-    "accountsSucceeded": 16,
+    "accountsSucceeded": 0,
     "sources": {
       "zerohedge": {
-        "ok": true,
-        "posts": 16,
-        "checkedAt": "2026-12-19T23:00:37.181803+00:00",
-        "error": null
+        "ok": false,
+        "posts": 0,
+        "checkedAt": "2026-12-20T00:50:36.581760+00:00",
+        "error": {
+          "code": "HTTPError",
+          "detail": "Free provider unavailable"
+        }
       },
       "KobeissiLetter": {
-        "ok": true,
-        "posts": 20,
-        "checkedAt": "2026-12-19T23:00:43.125256+00:00",
-        "error": null
+        "ok": false,
+        "posts": 0,
+        "checkedAt": "2026-12-20T00:50:43.726097+00:00",
+        "error": {
+          "code": "HTTPError",
+          "detail": "Free provider unavailable"
+        }
       },
       "BambroughKevin": {
-        "ok": true,
-        "posts": 11,
-        "checkedAt": "2026-12-19T23:00:45.268270+00:00",
-        "error": null
+        "ok": false,
+        "posts": 0,
+        "checkedAt": "2026-12-20T00:50:50.985105+00:00",
+        "error": {
+          "code": "HTTPError",
+          "detail": "Free provider unavailable"
+        }
       },
       "hkuppy": {
-        "ok": true,
-        "posts": 7,
-        "checkedAt": "2026-12-19T23:00:50.708134+00:00",
-        "error": null
+        "ok": false,
+        "posts": 0,
+        "checkedAt": "2026-12-20T00:50:58.134573+00:00",
+        "error": {
+          "code": "HTTPError",
+          "detail": "Free provider unavailable"
+        }
       },
       "quakes99": {
-        "ok": true,
-        "posts": 4,
-        "checkedAt": "2026-12-19T23:00:54.247266+00:00",
-        "error": null
+        "ok": false,
+        "posts": 0,
+        "checkedAt": "2026-12-20T00:51:08.768747+00:00",
+        "error": {
+          "code": "HTTPError",
+          "detail": "Free provider unavailable"
+        }
       },
       "WatcherGuru": {
-        "ok": true,
-        "posts": 14,
-        "checkedAt": "2026-12-19T23:00:55.333934+00:00",
-        "error": null
+        "ok": false,
+        "posts": 0,
+        "checkedAt": "2026-12-20T00:51:16.130699+00:00",
+        "error": {
+          "code": "HTTPError",
+          "detail": "Free provider unavailable"
+        }
       },
       "nntaleb": {
-        "ok": true,
-        "posts": 13,
-        "checkedAt": "2026-12-19T23:00:56.762574+00:00",
-        "error": null
+        "ok": false,
+        "posts": 0,
+        "checkedAt": "2026-12-20T00:51:22.807587+00:00",
+        "error": {
+          "code": "HTTPError",
+          "detail": "Free provider unavailable"
+        }
       },
       "tferriss": {
-        "ok": true,
-        "posts": 6,
-        "checkedAt": "2026-12-19T23:00:58.143958+00:00",
-        "error": null
+        "ok": false,
+        "posts": 0,
+        "checkedAt": "2026-12-20T00:51:30.516303+00:00",
+        "error": {
+          "code": "HTTPError",
+          "detail": "Free provider unavailable"
+        }
       },
       "JohnPolomny": {
-        "ok": true,
-        "posts": 1,
-        "checkedAt": "2026-12-19T23:01:00.078347+00:00",
-        "error": null
+        "ok": false,
+        "posts": 0,
+        "checkedAt": "2026-12-20T00:51:41.174795+00:00",
+        "error": {
+          "code": "HTTPError",
+          "detail": "Free provider unavailable"
+        }
       },
       "SantiagoAuFund": {
-        "ok": true,
-        "posts": 9,
-        "checkedAt": "2026-12-19T23:01:01.768832+00:00",
-        "error": null
+        "ok": false,
+        "posts": 0,
+        "checkedAt": "2026-12-20T00:51:56.608129+00:00",
+        "error": {
+          "code": "TimeoutError",
+          "detail": "Free provider unavailable"
+        }
       },
       "BarbarianCap": {
-        "ok": true,
-        "posts": 12,
-        "checkedAt": "2026-12-19T23:01:06.806067+00:00",
-        "error": null
+        "ok": false,
+        "posts": 0,
+        "checkedAt": "2026-12-20T00:52:03.347876+00:00",
+        "error": {
+          "code": "HTTPError",
+          "detail": "Free provider unavailable"
+        }
       },
       "JoshYoung": {
-        "ok": true,
-        "posts": 8,
-        "checkedAt": "2026-12-19T23:01:08.821136+00:00",
-        "error": null
+        "ok": false,
+        "posts": 0,
+        "checkedAt": "2026-12-20T00:52:09.965889+00:00",
+        "error": {
+          "code": "HTTPError",
+          "detail": "Free provider unavailable"
+        }
       },
       "wmiddelkoop": {
-        "ok": true,
-        "posts": 10,
-        "checkedAt": "2026-12-19T23:01:10.725928+00:00",
-        "error": null
+        "ok": false,
+        "posts": 0,
+        "checkedAt": "2026-12-20T00:52:20.694775+00:00",
+        "error": {
+          "code": "HTTPError",
+          "detail": "Free provider unavailable"
+        }
       },
       "White_Rabbit_OG": {
-        "ok": true,
-        "posts": 13,
-        "checkedAt": "2026-12-19T23:01:13.094649+00:00",
-        "error": null
+        "ok": false,
+        "posts": 0,
+        "checkedAt": "2026-12-20T00:52:27.984813+00:00",
+        "error": {
+          "code": "HTTPError",
+          "detail": "Free provider unavailable"
+        }
       },
       "colonelhomsi": {
-        "ok": true,
-        "posts": 14,
-        "checkedAt": "2026-12-19T23:01:16.151059+00:00",
-        "error": null
+        "ok": false,
+        "posts": 0,
+        "checkedAt": "2026-12-20T00:52:34.664905+00:00",
+        "error": {
+          "code": "HTTPError",
+          "detail": "Free provider unavailable"
+        }
       },
       "HydroGraphInc": {
-        "ok": true,
-        "posts": 19,
-        "checkedAt": "2026-12-19T23:01:19.308129+00:00",
-        "error": null
+        "ok": false,
+        "posts": 0,
+        "checkedAt": "2026-12-20T00:52:41.821701+00:00",
+        "error": {
+          "code": "HTTPError",
+          "detail": "Free provider unavailable"
+        }
       }
     },
-    "errors": [],
-    "status": "ok"
+    "errors": [
+      "zerohedge",
+      "KobeissiLetter",
+      "BambroughKevin",
+      "hkuppy",
+      "quakes99",
+      "WatcherGuru",
+      "nntaleb",
+      "tferriss",
+      "JohnPolomny",
+      "SantiagoAuFund",
+      "BarbarianCap",
+      "JoshYoung",
+      "wmiddelkoop",
+      "White_Rabbit_OG",
+      "colonelhomsi",
+      "HydroGraphInc"
+    ],
+    "status": "failed"
   },
   "count": 12,
   "accountsWithPosts": 12,
   "fetchedAt": "2026-12-19T23:01:30.297878+00:00",
   "windowHours": 24,
   "curation": "top12_engagement_no_economist",
-  "errors": [],
+  "errors": [
+    "zerohedge",
+    "KobeissiLetter",
+    "BambroughKevin",
+    "hkuppy",
+    "quakes99",
+    "WatcherGuru",
+    "nntaleb",
+    "tferriss",
+    "JohnPolomny",
+    "SantiagoAuFund",
+    "BarbarianCap",
+    "JoshYoung",
+    "wmiddelkoop",
+    "White_Rabbit_OG",
+    "colonelhomsi",
+    "HydroGraphInc"
+  ],
   "posts": [
     {
       "id": "2134262810171334824",
@@ -317,5 +399,6 @@
       "media_url": "https://pbs.twimg.com/media/HZ6puTTXEAAglO4.jpg?name=orig",
       "media_alt": "Attached post media"
     }
-  ]
+  ],
+  "error": "FxTwitter public (free) HTTPError: Free provider unavailable"
 }
