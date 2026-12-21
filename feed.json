@@ -2,7 +2,7 @@
   "ok": true,
   "status": "ok",
   "diagnostics": {
-    "attemptedAt": "2026-12-21T21:15:30.141862+00:00",
+    "attemptedAt": "2026-12-21T23:00:33.187954+00:00",
     "provider": "FxTwitter public (free)",
     "identity": null,
     "accountsRequested": 16,
@@ -10,127 +10,127 @@
     "sources": {
       "zerohedge": {
         "ok": true,
-        "posts": 15,
-        "checkedAt": "2026-12-21T21:15:32.189372+00:00",
+        "posts": 18,
+        "checkedAt": "2026-12-21T23:00:34.687639+00:00",
         "error": null
       },
       "KobeissiLetter": {
         "ok": true,
         "posts": 20,
-        "checkedAt": "2026-12-21T21:15:32.662422+00:00",
+        "checkedAt": "2026-12-21T23:00:35.589379+00:00",
         "error": null
       },
       "BambroughKevin": {
         "ok": true,
         "posts": 11,
-        "checkedAt": "2026-12-21T21:15:34.927440+00:00",
+        "checkedAt": "2026-12-21T23:00:37.495641+00:00",
         "error": null
       },
       "hkuppy": {
         "ok": true,
         "posts": 8,
-        "checkedAt": "2026-12-21T21:15:36.080937+00:00",
+        "checkedAt": "2026-12-21T23:00:39.577461+00:00",
         "error": null
       },
       "quakes99": {
         "ok": true,
         "posts": 2,
-        "checkedAt": "2026-12-21T21:15:37.695891+00:00",
+        "checkedAt": "2026-12-21T23:00:41.472897+00:00",
         "error": null
       },
       "WatcherGuru": {
         "ok": true,
         "posts": 11,
-        "checkedAt": "2026-12-21T21:15:38.146055+00:00",
+        "checkedAt": "2026-12-21T23:00:43.363394+00:00",
         "error": null
       },
       "nntaleb": {
         "ok": true,
-        "posts": 12,
-        "checkedAt": "2026-12-21T21:15:40.171943+00:00",
+        "posts": 13,
+        "checkedAt": "2026-12-21T23:00:45.645732+00:00",
         "error": null
       },
       "tferriss": {
         "ok": true,
         "posts": 5,
-        "checkedAt": "2026-12-21T21:15:42.011022+00:00",
+        "checkedAt": "2026-12-21T23:00:47.522705+00:00",
         "error": null
       },
       "JohnPolomny": {
         "ok": true,
         "posts": 1,
-        "checkedAt": "2026-12-21T21:15:43.860227+00:00",
+        "checkedAt": "2026-12-21T23:00:49.671665+00:00",
         "error": null
       },
       "SantiagoAuFund": {
         "ok": true,
         "posts": 6,
-        "checkedAt": "2026-12-21T21:15:45.824551+00:00",
+        "checkedAt": "2026-12-21T23:00:51.421930+00:00",
         "error": null
       },
       "BarbarianCap": {
         "ok": true,
         "posts": 3,
-        "checkedAt": "2026-12-21T21:15:47.678384+00:00",
+        "checkedAt": "2026-12-21T23:00:53.233904+00:00",
         "error": null
       },
       "JoshYoung": {
         "ok": true,
-        "posts": 8,
-        "checkedAt": "2026-12-21T21:15:49.772396+00:00",
+        "posts": 9,
+        "checkedAt": "2026-12-21T23:00:55.191801+00:00",
         "error": null
       },
       "wmiddelkoop": {
         "ok": true,
-        "posts": 11,
-        "checkedAt": "2026-12-21T21:15:51.782075+00:00",
+        "posts": 10,
+        "checkedAt": "2026-12-21T23:00:57.211428+00:00",
         "error": null
       },
       "White_Rabbit_OG": {
         "ok": true,
         "posts": 13,
-        "checkedAt": "2026-12-21T21:15:53.735020+00:00",
+        "checkedAt": "2026-12-21T23:00:59.395927+00:00",
         "error": null
       },
       "colonelhomsi": {
         "ok": true,
         "posts": 14,
-        "checkedAt": "2026-12-21T21:15:58.552812+00:00",
+        "checkedAt": "2026-12-21T23:01:01.650403+00:00",
         "error": null
       },
       "HydroGraphInc": {
         "ok": true,
         "posts": 19,
-        "checkedAt": "2026-12-21T21:16:00.428519+00:00",
+        "checkedAt": "2026-12-21T23:01:06.134946+00:00",
         "error": null
       }
     },
     "errors": [],
     "status": "ok"
   },
-  "count": 11,
-  "accountsWithPosts": 11,
-  "fetchedAt": "2026-12-21T21:16:14.427113+00:00",
+  "count": 12,
+  "accountsWithPosts": 12,
+  "fetchedAt": "2026-12-21T23:01:19.935911+00:00",
   "windowHours": 24,
   "curation": "top12_engagement_no_economist",
   "errors": [],
   "posts": [
     {
-      "id": "2135034742479135144",
-      "text": "JUST IN: 🇺🇸 American workers now earn less than half of US GDP for the first time since the Great Depression.",
+      "id": "2135036730050777423",
+      "text": "JUST IN: Anthropic $ANT crashes 11.5% in the first two hours of trading today.",
       "author": "WatcherGuru",
       "handle": "WatcherGuru",
-      "createdAt": "2026-12-21T15:28:44+00:00",
-      "createdAtMs": 1797866924000,
-      "likes": 11568,
-      "retweets": 1578,
-      "url": "https://x.com/WatcherGuru/status/2135034742479135144",
+      "createdAt": "2026-12-21T15:36:38+00:00",
+      "createdAtMs": 1797867398000,
+      "likes": 8915,
+      "retweets": 705,
+      "url": "https://x.com/WatcherGuru/status/2135036730050777423",
       "avatar": null,
       "slot": "engagement",
       "slot_order": 1,
-      "engagementScore": 13146,
-      "views": 510656,
-      "media_url": "https://pbs.twimg.com/media/HaEqyH2WcAA96hQ.jpg?name=orig",
+      "engagementScore": 9620,
+      "views": 523918,
+      "media_url": "https://pbs.twimg.com/media/HaEsl03X0AEFWFd.jpg?name=orig",
       "media_alt": "Attached post media"
     },
     {
@@ -140,32 +140,13 @@
       "handle": "KobeissiLetter",
       "createdAt": "2026-12-21T09:37:20+00:00",
       "createdAtMs": 1797845840000,
-      "likes": 5519,
-      "retweets": 568,
+      "likes": 5667,
+      "retweets": 602,
       "url": "https://x.com/KobeissiLetter/status/2134946309593301093",
       "avatar": null,
       "slot": "engagement",
       "slot_order": 2,
-      "engagementScore": 6087,
-      "views": 359640,
-      "media_url": "https://pbs.twimg.com/media/HaDaWpIW8AACDFq.jpg?name=orig",
-      "media_alt": "Attached post media"
-    },
-    {
-      "id": "2135081663512117574",
-      "text": "Check Your Zillow Price History: Housing May Be About To Go From Frozen To Collapsing https://www.zerohedge.com/markets/check-your-zillow-price-history-housing-may-be-about-go-frozen-collapsing",
-      "author": "zerohedge",
-      "handle": "zerohedge",
-      "createdAt": "2026-12-21T18:35:11+00:00",
-      "createdAtMs": 1797878111000,
-      "likes": 580,
-      "retweets": 90,
-      "url": "https://x.com/zerohedge/status/2135081663512117574",
-      "avatar": null,
-      "slot": "engagement",
-      "slot_order": 3,
-      "engagementScore": 670,
-      "views": 82201
+      "engagementScore": 6269
     },
     {
       "id": "2135043040976818235",
@@ -174,16 +155,32 @@
       "handle": "wmiddelkoop",
       "createdAt": "2026-12-21T16:01:42+00:00",
       "createdAtMs": 1797868902000,
-      "likes": 330,
-      "retweets": 54,
+      "likes": 397,
+      "retweets": 68,
       "url": "https://x.com/wmiddelkoop/status/2135043040976818235",
       "avatar": null,
       "slot": "engagement",
-      "slot_order": 4,
-      "engagementScore": 384,
-      "views": 14187,
+      "slot_order": 3,
+      "engagementScore": 465,
+      "views": 16421,
       "media_url": "https://pbs.twimg.com/media/HaEyVGTXoAAiMqj.jpg?name=orig",
       "media_alt": "Attached post media"
+    },
+    {
+      "id": "2135130944113672288",
+      "text": "*NIKE TERMINATES PARTNERSHIP WITH KEVIN DURANT: ESPN",
+      "author": "zerohedge",
+      "handle": "zerohedge",
+      "createdAt": "2026-12-21T21:51:00+00:00",
+      "createdAtMs": 1797889860000,
+      "likes": 375,
+      "retweets": 20,
+      "url": "https://x.com/zerohedge/status/2135130944113672288",
+      "avatar": null,
+      "slot": "engagement",
+      "slot_order": 4,
+      "engagementScore": 395,
+      "views": 72936
     },
     {
       "id": "2135044373075353957",
@@ -192,14 +189,14 @@
       "handle": "nntaleb",
       "createdAt": "2026-12-21T16:07:00+00:00",
       "createdAtMs": 1797869220000,
-      "likes": 257,
-      "retweets": 27,
+      "likes": 278,
+      "retweets": 29,
       "url": "https://x.com/nntaleb/status/2135044373075353957",
       "avatar": null,
       "slot": "engagement",
       "slot_order": 5,
-      "engagementScore": 284,
-      "views": 31332,
+      "engagementScore": 307,
+      "views": 33626,
       "media_url": "https://pbs.twimg.com/media/HaEzWA_XwAAjT4C.jpg?name=orig",
       "media_alt": "Attached post media"
     },
@@ -210,14 +207,14 @@
       "handle": "SantiagoAuFund",
       "createdAt": "2026-12-21T17:43:57+00:00",
       "createdAtMs": 1797875037000,
-      "likes": 194,
-      "retweets": 16,
+      "likes": 233,
+      "retweets": 19,
       "url": "https://x.com/SantiagoAuFund/status/2135068772079968627",
       "avatar": null,
       "slot": "engagement",
       "slot_order": 6,
-      "engagementScore": 210,
-      "views": 12403
+      "engagementScore": 252,
+      "views": 14675
     },
     {
       "id": "2135019851509014638",
@@ -226,14 +223,14 @@
       "handle": "quakes99",
       "createdAt": "2026-12-21T14:29:34+00:00",
       "createdAtMs": 1797863374000,
-      "likes": 108,
+      "likes": 119,
       "retweets": 29,
       "url": "https://x.com/quakes99/status/2135019851509014638",
       "avatar": null,
       "slot": "engagement",
       "slot_order": 7,
-      "engagementScore": 137,
-      "views": 4146,
+      "engagementScore": 148,
+      "views": 4391,
       "media_url": "https://pbs.twimg.com/media/HaEdPRia0AAwakz.jpg?name=orig",
       "media_alt": "Attached post media"
     },
@@ -244,14 +241,14 @@
       "handle": "BambroughKevin",
       "createdAt": "2026-12-21T16:10:04+00:00",
       "createdAtMs": 1797869404000,
-      "likes": 72,
+      "likes": 75,
       "retweets": 10,
       "url": "https://x.com/BambroughKevin/status/2135045146999738519",
       "avatar": null,
       "slot": "engagement",
       "slot_order": 8,
-      "engagementScore": 82,
-      "views": 6819
+      "engagementScore": 85,
+      "views": 7680
     },
     {
       "id": "2134829720000659637",
@@ -267,7 +264,7 @@
       "slot": "engagement",
       "slot_order": 9,
       "engagementScore": 62,
-      "views": 6372,
+      "views": 6455,
       "media_url": "https://pbs.twimg.com/media/HaBwSa7XAAApgOx.jpg?name=orig",
       "media_alt": "Attached post media"
     },
@@ -285,7 +282,7 @@
       "slot": "engagement",
       "slot_order": 10,
       "engagementScore": 51,
-      "views": 6142,
+      "views": 6455,
       "media_url": "https://pbs.twimg.com/media/HaBpJaNWcAAyKbZ.jpg?name=orig",
       "media_alt": "Attached post media"
     },
@@ -296,13 +293,29 @@
       "handle": "hkuppy",
       "createdAt": "2026-12-21T19:47:36+00:00",
       "createdAtMs": 1797882456000,
-      "likes": 28,
+      "likes": 42,
       "retweets": 0,
       "url": "https://x.com/hkuppy/status/2135099888287547465",
       "avatar": null,
       "slot": "engagement",
       "slot_order": 11,
-      "engagementScore": 28
+      "engagementScore": 42
+    },
+    {
+      "id": "2135144263973253538",
+      "text": "One of the simplest things you can do for brain health, according to @foundmyfitness.",
+      "author": "tferriss",
+      "handle": "tferriss",
+      "createdAt": "2026-12-21T22:43:56+00:00",
+      "createdAtMs": 1797893036000,
+      "likes": 6,
+      "retweets": 1,
+      "url": "https://x.com/tferriss/status/2135144263973253538",
+      "avatar": null,
+      "slot": "engagement",
+      "slot_order": 12,
+      "engagementScore": 7,
+      "views": 3338
     }
   ]
 }
