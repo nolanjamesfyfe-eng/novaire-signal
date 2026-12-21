@@ -32,7 +32,7 @@
           "missing_fields": [
             "primary trailing-90-day fee and buyback series",
             "binding status and timing of bought-back GMX distribution",
-            "dated 3–12 month catalyst",
+            "dated 3\u201312 month catalyst",
             "intended-size venue depth below 1% slippage"
           ],
           "dated_sources": [
@@ -55,7 +55,7 @@
           "missing_fields": [
             "primary trailing-90-day CVX-staker distributions",
             "net yield after lock and liquidity constraints",
-            "dated 3–12 month catalyst",
+            "dated 3\u201312 month catalyst",
             "venue-specific slippage"
           ],
           "dated_sources": [
@@ -171,7 +171,7 @@
           "checked_at": "2026-10-19T07:04:48+07:00",
           "source_url": "https://query1.finance.yahoo.com/v8/finance/chart/NILI.V",
           "quote": "C$0.64 close on 2026-10-16 versus C$0.67 on 2026-10-15: -4.48% prior session; 2026-10-16 volume 504,400; adjacent valid Yahoo daily bars.",
-          "reason": "The lithium developer remains potentially asymmetric, but a dated basic/fully diluted capitalization, treasury runway, executable depth and a specific 3–12 month de-risking event were not completed.",
+          "reason": "The lithium developer remains potentially asymmetric, but a dated basic/fully diluted capitalization, treasury runway, executable depth and a specific 3\u201312 month de-risking event were not completed.",
           "missing_fields": [
             "dated basic and fully diluted capitalization",
             "latest cash and funding runway",
@@ -254,7 +254,7 @@
           "checked_at": "2026-10-19T07:04:48+07:00",
           "source_url": "https://query1.finance.yahoo.com/v8/finance/chart/ERO",
           "quote": "US$34.16 close on 2026-10-16 versus US$34.75 on 2026-10-15: -1.70% prior session; 2026-10-16 volume 839,100; adjacent valid Yahoo daily bars.",
-          "reason": "Current producer exposure and valuation scale did not present a verified 10–30x-style asymmetry; one weak session is not an entry thesis.",
+          "reason": "Current producer exposure and valuation scale did not present a verified 10\u201330x-style asymmetry; one weak session is not an entry thesis.",
           "missing_fields": []
         },
         {
@@ -478,7 +478,7 @@
           "missing_fields": [
             "executable venue depth",
             "primary trailing-90-day LQTY distributions",
-            "dated 3–12 month catalyst"
+            "dated 3\u201312 month catalyst"
           ],
           "dated_sources": [
             {
@@ -591,7 +591,7 @@
           "checked_at": "2026-10-26T07:01:58+07:00",
           "source_url": "https://query1.finance.yahoo.com/v8/finance/chart/LUN.TO",
           "quote": "C$29.50 close on 2026-10-23 versus C$29.51 on 2026-10-22: -0.03% prior session; 2026-10-23 volume 2,323,500; adjacent valid Yahoo daily bars.",
-          "reason": "This is a liquid established producer; current scale and flat session movement do not create the required depressed 10–30x-style setup.",
+          "reason": "This is a liquid established producer; current scale and flat session movement do not create the required depressed 10\u201330x-style setup.",
           "missing_fields": []
         },
         {
@@ -602,7 +602,7 @@
           "checked_at": "2026-10-26T07:01:58+07:00",
           "source_url": "https://query1.finance.yahoo.com/v8/finance/chart/ERO",
           "quote": "US$29.95 close on 2026-10-23 versus US$30.13 on 2026-10-22: -0.60% prior session; 2026-10-23 volume 870,400; adjacent valid Yahoo daily bars.",
-          "reason": "Producer exposure and valuation scale did not present a verified 10–30x-style asymmetry; one weak session is not an entry thesis.",
+          "reason": "Producer exposure and valuation scale did not present a verified 10\u201330x-style asymmetry; one weak session is not an entry thesis.",
           "missing_fields": []
         },
         {
@@ -768,7 +768,7 @@
           "reason": "Near-full reported supply and official V1 reward/V2 voting mechanics are potentially asymmetric, but current primary revenue distributions, a dated rerating event and executable venue depth were not established.",
           "missing_fields": [
             "primary trailing-90-day LQTY distributions",
-            "dated 3–12 month catalyst",
+            "dated 3\u201312 month catalyst",
             "intended-size venue depth below 1% slippage"
           ],
           "dated_sources": [
@@ -931,7 +931,7 @@
           "checked_at": "2026-11-02T07:03:23+07:00",
           "source_url": "https://query1.finance.yahoo.com/v8/finance/chart/NGEX.TO",
           "quote": "C$20.26 close on 2026-10-30 versus C$21.53 on 2026-10-29: -5.90% prior session; volume 1,278,300; adjacent valid Yahoo daily bars.",
-          "reason": "High-quality discovery exposure does not itself establish a 10–30x entry; current fully diluted value and financing-to-resource milestone bridge did not justify promotion.",
+          "reason": "High-quality discovery exposure does not itself establish a 10\u201330x entry; current fully diluted value and financing-to-resource milestone bridge did not justify promotion.",
           "missing_fields": []
         },
         {
@@ -1083,7 +1083,7 @@
           "checked_at": "2026-11-09T07:03:28+07:00",
           "source_url": "https://api.coingecko.com/api/v3/coins/markets",
           "quote": "US$7.6; US$81.3m market cap / US$81.3m FDV; -20.8% one year; US$4.1m reported 24h volume; CoinGecko 2026-11-09T00:02:52.000Z.",
-          "reason": "Reported supply is fully circulating against a 13.25m forecast cap and official documentation assigns 27% of protocol fees to open-market buybacks. Distribution remains suspended until GMX reaches US$90, so the mechanism does not currently put cash or tokens in holders’ hands.",
+          "reason": "Reported supply is fully circulating against a 13.25m forecast cap and official documentation assigns 27% of protocol fees to open-market buybacks. Distribution remains suspended until GMX reaches US$90, so the mechanism does not currently put cash or tokens in holders\u2019 hands.",
           "missing_fields": [
             "primary trailing-90-day fee and buyback series",
             "credible path and timing to the US$90 distribution threshold",
@@ -1132,7 +1132,7 @@
           "missing_fields": [
             "primary trailing-90-day LQTY distributions",
             "current BOLD usage and fee revenue",
-            "dated 3–12 month catalyst",
+            "dated 3\u201312 month catalyst",
             "intended-size venue depth below 1% slippage"
           ],
           "dated_sources": [
@@ -1290,7 +1290,7 @@
           "checked_at": "2026-11-09T07:03:28+07:00",
           "source_url": "https://query1.finance.yahoo.com/v8/finance/chart/NGEX.TO",
           "quote": "C$21.75 close on 2026-11-06 versus C$20.7 on 2026-11-05: +5.07% prior session; volume 193,700; adjacent valid Yahoo daily bars.",
-          "reason": "High-quality discovery exposure does not itself establish a 10–30x entry; current fully diluted value and financing-to-resource milestone bridge did not justify promotion.",
+          "reason": "High-quality discovery exposure does not itself establish a 10\u201330x entry; current fully diluted value and financing-to-resource milestone bridge did not justify promotion.",
           "missing_fields": []
         },
         {
@@ -1507,7 +1507,7 @@
           "missing_fields": [
             "primary trailing-90-day LQTY distributions",
             "current BOLD usage and fee revenue",
-            "dated 3–12 month catalyst",
+            "dated 3\u201312 month catalyst",
             "intended-size venue depth below 1% slippage"
           ],
           "dated_sources": [
@@ -1757,7 +1757,7 @@
           "checked_at": "2026-11-16T07:04:04+07:00",
           "source_url": "https://query1.finance.yahoo.com/v8/finance/chart/CRML",
           "quote": "US$4.88 close on 2026-11-13 versus US$5.31 on 2026-11-12: -8.10% prior session; volume 9,178,900; adjacent valid Yahoo daily bars.",
-          "reason": "US$264.5m cash and 100% Tanbreez ownership improve funding quality, but the 194.2m-share base, late-2027 DFS and 2028–29 first-ore target do not offer the required near-term depressed asymmetry.",
+          "reason": "US$264.5m cash and 100% Tanbreez ownership improve funding quality, but the 194.2m-share base, late-2027 DFS and 2028\u201329 first-ore target do not offer the required near-term depressed asymmetry.",
           "missing_fields": [],
           "dated_sources": [
             {
@@ -1959,7 +1959,7 @@
           "missing_fields": [
             "primary trailing-90-day LQTY distributions",
             "current BOLD usage and fee revenue",
-            "dated 3–12 month catalyst",
+            "dated 3\u201312 month catalyst",
             "intended-size venue depth below 1% slippage"
           ],
           "dated_sources": [
@@ -2204,7 +2204,7 @@
           "checked_at": "2026-11-23T07:05:14+07:00",
           "source_url": "https://query1.finance.yahoo.com/v8/finance/chart/CRML",
           "quote": "$3.02 close on 2026-11-20 versus $3.48 on 2026-11-19: -13.22% prior session; volume 10,720,500; adjacent valid Yahoo daily bars.",
-          "reason": "Cash and 100% Tanbreez ownership improve funding quality, but the large share base, late-2027 DFS and 2028–29 first-ore horizon do not offer the required near-term depressed asymmetry.",
+          "reason": "Cash and 100% Tanbreez ownership improve funding quality, but the large share base, late-2027 DFS and 2028\u201329 first-ore horizon do not offer the required near-term depressed asymmetry.",
           "missing_fields": [],
           "dated_sources": [
             {
@@ -2398,7 +2398,7 @@
           "missing_fields": [
             "primary trailing-90-day LQTY distributions",
             "current BOLD usage and fee revenue",
-            "dated 3–12 month catalyst",
+            "dated 3\u201312 month catalyst",
             "intended-size venue depth below 1% slippage"
           ],
           "dated_sources": [
@@ -2643,7 +2643,7 @@
           "checked_at": "2026-11-30T07:02:05+07:00",
           "source_url": "https://query1.finance.yahoo.com/v8/finance/chart/CRML",
           "quote": "US$2.99 close on 2026-11-27 versus US$2.84: +5.28% prior session; volume 5,187,700; adjacent valid Yahoo daily bars via yfinance.",
-          "reason": "Cash and 100% Tanbreez ownership improve funding quality, but the large share base, late-2027 DFS and 2028–29 first-ore horizon do not offer the required near-term depressed asymmetry.",
+          "reason": "Cash and 100% Tanbreez ownership improve funding quality, but the large share base, late-2027 DFS and 2028\u201329 first-ore horizon do not offer the required near-term depressed asymmetry.",
           "missing_fields": [],
           "dated_sources": [
             {
@@ -2819,7 +2819,7 @@
           "missing_fields": [
             "primary trailing-90-day LQTY distributions",
             "current BOLD usage and fee revenue",
-            "dated 3–12 month catalyst",
+            "dated 3\u201312 month catalyst",
             "intended-size venue depth below 1% slippage"
           ],
           "dated_sources": [
@@ -2957,7 +2957,7 @@
           "missing_fields": [
             "primary current SNX fee-accrual mechanism",
             "trailing-90-day protocol fees and volumes",
-            "dated 3–12 month catalyst",
+            "dated 3\u201312 month catalyst",
             "venue-specific slippage"
           ],
           "dated_sources": [
@@ -3098,7 +3098,7 @@
           "checked_at": "2026-12-07T07:02:05+07:00",
           "source_url": "https://query1.finance.yahoo.com/v8/finance/chart/CRML",
           "quote": "US$3 close on 2026-12-04 versus US$3.33: -9.91% prior session; volume 9,404,000; adjacent valid Yahoo daily bars via yfinance.",
-          "reason": "A 9.9% prior-session fall is not a thesis. The large share base, late-2027 DFS and 2028–29 first-ore horizon do not offer the required near-term depressed asymmetry.",
+          "reason": "A 9.9% prior-session fall is not a thesis. The large share base, late-2027 DFS and 2028\u201329 first-ore horizon do not offer the required near-term depressed asymmetry.",
           "missing_fields": []
         },
         {
@@ -3230,6 +3230,417 @@
       ],
       "notes": [
         "This ledger records a real 24-candidate research run but an incomplete cross-account audit, not a completed no-opportunity scan.",
+        "History exclusions use published prior editions only; unsurfaced research rejects are not permanent exclusions.",
+        "Private quantities, account values and position weights are excluded.",
+        "No trade was placed."
+      ]
+    },
+    {
+      "schema_version": 1,
+      "edition_as_of": "2026-12-14",
+      "scan_completed_at": null,
+      "scan_status": "incomplete",
+      "checked_at": "2026-12-14T07:01:59+07:00",
+      "universe": {
+        "total": 20,
+        "tokens": 10,
+        "equities": 10
+      },
+      "outcomes": {
+        "qualified": 0,
+        "watch": 6,
+        "economic_rejection": 9,
+        "portfolio_concentration": 1,
+        "evidence_blocked": 4
+      },
+      "candidates": [
+        {
+          "type": "token",
+          "symbol": "LQTY",
+          "canonical_key": "lqty|liquity",
+          "status": "watch",
+          "checked_at": "2026-12-14T07:01:59+07:00",
+          "source_url": "https://api.coingecko.com/api/v3/coins/markets",
+          "quote": "US$0.118957; US$11.8m market cap / US$11.9m FDV; 98,957,438 circulating / 100,000,000 total / 100,000,000 maximum; -72.3% one year; US$782,780 reported 24h volume; CoinGecko 2026-12-14T00:01:53.000Z.",
+          "reason": "The US$11.8m market cap, 72.3% one-year drawdown and 98.96% circulation warrant study. Official docs prove V1 rewards and V2 voting/PIL mechanics, but current distributions, BOLD usage and execution remain unproved.",
+          "missing_fields": [
+            "primary trailing-90-day LQTY distributions",
+            "current BOLD usage and fee revenue",
+            "dated 3\u201312 month catalyst",
+            "intended-size venue depth below 1% slippage"
+          ],
+          "dated_sources": [
+            {
+              "url": "https://docs.liquity.org/v2-faq/lqty-staking",
+              "source_date": "checked 2026-12-14; page last updated about one year earlier",
+              "note": "Official V1 rewards, V2 voting, no lock-up and hard-coded 75%/25% BOLD-interest revenue split."
+            }
+          ]
+        },
+        {
+          "type": "token",
+          "symbol": "OSMO",
+          "canonical_key": "osmo|osmosis",
+          "status": "economic_rejection",
+          "checked_at": "2026-12-14T07:01:59+07:00",
+          "source_url": "https://api.coingecko.com/api/v3/coins/markets",
+          "quote": "US$0.02348502; US$16.2m market cap / US$21.1m FDV; 689,886,098 circulating / 896,205,133 total / 1,000,000,000 maximum; -65.5% one year; US$2.0m reported 24h volume; CoinGecko 2026-12-14T00:01:53.000Z.",
+          "reason": "A 65.5% drawdown does not cure a 30% FDV premium and absent verified binding holder-value capture.",
+          "missing_fields": []
+        },
+        {
+          "type": "token",
+          "symbol": "RPL",
+          "canonical_key": "rpl|rocket-pool",
+          "status": "evidence_blocked",
+          "checked_at": "2026-12-14T07:01:59+07:00",
+          "source_url": "https://api.coingecko.com/api/v3/coins/markets",
+          "quote": "US$1.15; US$26.5m market cap / US$26.5m FDV; 23,046,847 circulating / 23,046,847 total / uncapped/unreported maximum; -48.3% one year; US$431,087 reported 24h volume; CoinGecko 2026-12-14T00:01:53.000Z.",
+          "reason": "Reported full circulation is offset by uncapped supply, only US$0.43m reported turnover and incomplete current post-Saturn economics.",
+          "missing_fields": [
+            "primary current issuance policy",
+            "post-Saturn node-operator and token economics",
+            "dated catalyst",
+            "executable venue depth"
+          ]
+        },
+        {
+          "type": "token",
+          "symbol": "DYDX",
+          "canonical_key": "dydx|dydx-chain",
+          "status": "watch",
+          "checked_at": "2026-12-14T07:01:59+07:00",
+          "source_url": "https://api.coingecko.com/api/v3/coins/markets",
+          "quote": "US$0.054185; US$45.8m market cap / US$51.9m FDV; 846,094,216 circulating / 958,342,751 total / 1,000,000,000 maximum; -72.1% one year; US$1.5m reported 24h volume; CoinGecko 2026-12-14T00:01:53.000Z.",
+          "reason": "A 72.1% one-year drawdown, US$45.8m market cap and 13.3% FDV premium merit study. Official docs confirm trading and gas fees feed staking rewards, but current fee magnitude, unlocks and executable depth remain incomplete.",
+          "missing_fields": [
+            "primary trailing-90-day trading-fee and volume series",
+            "net delegator yield after validator commission",
+            "remaining unlock schedule",
+            "venue-specific slippage"
+          ],
+          "dated_sources": [
+            {
+              "url": "https://docs.dydx.xyz/concepts/trading/rewards",
+              "source_date": "checked 2026-12-14",
+              "note": "Official staking-reward formula, fee tiers, commission floor and 30-day unbonding rules."
+            }
+          ]
+        },
+        {
+          "type": "token",
+          "symbol": "AERO",
+          "canonical_key": "aero|aerodrome-finance",
+          "status": "economic_rejection",
+          "checked_at": "2026-12-14T07:01:59+07:00",
+          "source_url": "https://api.coingecko.com/api/v3/coins/markets",
+          "quote": "US$0.339523; US$57.1m market cap / US$910.7m FDV; 168,297,017 circulating / 2,682,072,576 total / uncapped/unreported maximum; -43.8% one year; US$2.7m reported 24h volume; CoinGecko 2026-12-14T00:01:53.000Z.",
+          "reason": "Reported FDV is nearly sixteen times market cap and maximum supply is uncapped. That is dilution wearing a racing stripe.",
+          "missing_fields": []
+        },
+        {
+          "type": "token",
+          "symbol": "SNX",
+          "canonical_key": "snx|synthetix",
+          "status": "watch",
+          "checked_at": "2026-12-14T07:01:59+07:00",
+          "source_url": "https://api.coingecko.com/api/v3/coins/markets",
+          "quote": "US$0.113492; US$66.0m market cap / US$66.1m FDV; 580,980,590 circulating / 581,404,224 total / uncapped/unreported maximum; -75.6% one year; US$1.6m reported 24h volume; CoinGecko 2026-12-14T00:01:53.000Z.",
+          "reason": "The US$66.0m market cap, 75.6% one-year drawdown and near-full circulation justify study, not purchase. Current SNX holder fee accrual, protocol usage and a dated rerating event remain unverified.",
+          "missing_fields": [
+            "primary current SNX fee-accrual mechanism",
+            "trailing-90-day protocol fees and volumes",
+            "dated 3\u201312 month catalyst",
+            "venue-specific slippage"
+          ],
+          "dated_sources": [
+            {
+              "url": "https://docs.synthetix.io/",
+              "source_date": "checked 2026-12-14",
+              "note": "Official protocol documentation; current binding SNX holder-value bridge still not established."
+            }
+          ]
+        },
+        {
+          "type": "token",
+          "symbol": "GMX",
+          "canonical_key": "gmx|gmx",
+          "status": "economic_rejection",
+          "checked_at": "2026-12-14T07:01:59+07:00",
+          "source_url": "https://api.coingecko.com/api/v3/coins/markets",
+          "quote": "US$6.99; US$75.3m market cap / US$75.3m FDV; 10,753,674 circulating / 10,753,674 total / 13,250,000 maximum; -18.2% one year; US$1.9m reported 24h volume; CoinGecko 2026-12-14T00:01:53.000Z.",
+          "reason": "Supply is fully circulating and buybacks are real, but only an 18.2% one-year decline and suspended holder distribution do not clear the depressed-entry bar.",
+          "missing_fields": [],
+          "dated_sources": [
+            {
+              "url": "https://docs.gmx.io/docs/tokenomics/gmx-token/",
+              "source_date": "checked 2026-12-14",
+              "note": "Official 27% fee-funded buyback and suspended distribution rules."
+            }
+          ]
+        },
+        {
+          "type": "token",
+          "symbol": "CVX",
+          "canonical_key": "cvx|convex-finance",
+          "status": "economic_rejection",
+          "checked_at": "2026-12-14T07:01:59+07:00",
+          "source_url": "https://api.coingecko.com/api/v3/coins/markets",
+          "quote": "US$0.903073; US$84.2m market cap / US$90.3m FDV; 93,194,518 circulating / 100,000,000 total / 100,000,000 maximum; -50.0% one year; US$2.4m reported 24h volume; CoinGecko 2026-12-14T00:01:53.000Z.",
+          "reason": "Supply is mostly circulating, but no dated rerating event or verified current net-yield edge clears the mandate.",
+          "missing_fields": []
+        },
+        {
+          "type": "token",
+          "symbol": "STRK",
+          "canonical_key": "strk|starknet",
+          "status": "economic_rejection",
+          "checked_at": "2026-12-14T07:01:59+07:00",
+          "source_url": "https://api.coingecko.com/api/v3/coins/markets",
+          "quote": "US$0.0384484; US$303.9m market cap / US$392.0m FDV; 7,905,846,754 circulating / 10,198,900,000 total / uncapped/unreported maximum; -63.6% one year; US$68.5m reported 24h volume; CoinGecko 2026-12-14T00:01:53.000Z.",
+          "reason": "The drawdown is severe, but total supply still exceeds circulation by 29% and no verified fee-value-capture bridge was established.",
+          "missing_fields": []
+        },
+        {
+          "type": "token",
+          "symbol": "ARB",
+          "canonical_key": "arb|arbitrum",
+          "status": "economic_rejection",
+          "checked_at": "2026-12-14T07:01:59+07:00",
+          "source_url": "https://api.coingecko.com/api/v3/coins/markets",
+          "quote": "US$0.098685; US$690.9m market cap / US$987.3m FDV; 6,997,670,388 circulating / 10,000,000,000 total / 10,000,000,000 maximum; -54.0% one year; US$70.0m reported 24h volume; CoinGecko 2026-12-14T00:01:53.000Z.",
+          "reason": "Liquidity is strong, but a 43% FDV premium and no binding tokenholder claim on sequencer economics prevent promotion.",
+          "missing_fields": []
+        },
+        {
+          "type": "equity",
+          "symbol": "FFM.TO",
+          "canonical_key": "ffm|firefly-metals",
+          "status": "watch",
+          "checked_at": "2026-12-14T07:01:59+07:00",
+          "source_url": "https://query1.finance.yahoo.com/v8/finance/chart/FFM.TO",
+          "quote": "$1.35 close on 2026-12-11 versus $1.35: +0.00% prior session; volume 325,400; adjacent valid Yahoo daily bars.",
+          "reason": "Green Bay has 57.3Mt M&I at 2.4% CuEq plus existing underground and processing infrastructure. Promotion still requires current fully diluted value, treasury, completed feasibility timing and build funding.",
+          "missing_fields": [
+            "dated basic and fully diluted capitalization",
+            "latest cash and committed funding",
+            "completed feasibility study and build-funding bridge",
+            "intended-size liquidity"
+          ],
+          "dated_sources": [
+            {
+              "url": "https://fireflymetals.com.au/ming-underground-mine/",
+              "source_date": "resource 2026-08-25; checked 2026-12-14",
+              "note": "Issuer resource, infrastructure, permitting and feasibility-path evidence."
+            }
+          ]
+        },
+        {
+          "type": "equity",
+          "symbol": "LGD.TO",
+          "canonical_key": "lgd|liberty-gold",
+          "status": "watch",
+          "checked_at": "2026-12-14T07:01:59+07:00",
+          "source_url": "https://query1.finance.yahoo.com/v8/finance/chart/LGD.TO",
+          "quote": "$1.92 close on 2026-12-11 versus $1.92: +0.00% prior session; volume 945,200; adjacent valid Yahoo daily bars.",
+          "reason": "Black Pine feasibility and federal permitting progress create milestone density. Entry still requires dated fully diluted value, cash runway, remaining permits and construction funding.",
+          "missing_fields": [
+            "dated basic and fully diluted capitalization",
+            "latest cash and burn reconciliation",
+            "remaining federal permits and dates",
+            "construction funding plan"
+          ],
+          "dated_sources": [
+            {
+              "url": "https://libertygold.ca/news/liberty-gold-reports-q3-2026-financial-and-operating-results/",
+              "source_date": "2026-11-06; checked 2026-12-14",
+              "note": "Issuer Q3 operating and financial-results page identified; direct extraction remained blocked."
+            }
+          ]
+        },
+        {
+          "type": "equity",
+          "symbol": "AMQ.CN",
+          "canonical_key": "amq|abitibi-metals",
+          "status": "watch",
+          "checked_at": "2026-12-14T07:01:59+07:00",
+          "source_url": "https://query1.finance.yahoo.com/v8/finance/chart/AMQ.CN",
+          "quote": "$0.48 close on 2026-12-11 versus $0.475: +1.05% prior session; volume 131,003; adjacent valid Yahoo daily bars.",
+          "reason": "B26 resource growth, metallurgical recoveries and PEA work provide optionality. Thin turnover plus incomplete capitalization, treasury and post-drill funding keep it WATCH.",
+          "missing_fields": [
+            "dated basic and fully diluted capitalization",
+            "current treasury after 2026 drilling",
+            "PEA timing and post-drill funding",
+            "intended-size depth below 1% slippage"
+          ],
+          "dated_sources": [
+            {
+              "url": "https://abitibimetals.com/abitibi-metals-announces-initial-recoveries-at-b26-of-98-2-copper-in-metallurgical-testwork/",
+              "source_date": "2026-08-19; rechecked 2026-12-14",
+              "note": "Issuer metallurgical result and PEA-development evidence."
+            }
+          ]
+        },
+        {
+          "type": "equity",
+          "symbol": "WRN",
+          "canonical_key": "wrn|western-copper-and-gold",
+          "status": "evidence_blocked",
+          "checked_at": "2026-12-14T07:01:59+07:00",
+          "source_url": "https://query1.finance.yahoo.com/v8/finance/chart/WRN",
+          "quote": "US$1.25 close on 2026-12-11 versus US$1.25: +0.00% prior session; volume 999,800; adjacent valid Yahoo daily bars.",
+          "reason": "Casino retains large copper-gold optionality, but treasury, permitting path and multi-billion-dollar construction funding remain unresolved.",
+          "missing_fields": [
+            "latest cash after spending",
+            "dated permitting decision path",
+            "construction funding and dilution scenario",
+            "current fully diluted equity value"
+          ]
+        },
+        {
+          "type": "equity",
+          "symbol": "NILI.V",
+          "canonical_key": "nili|lithium-x2-mining",
+          "status": "evidence_blocked",
+          "checked_at": "2026-12-14T07:01:59+07:00",
+          "source_url": "https://query1.finance.yahoo.com/v8/finance/chart/NILI.V",
+          "quote": "$0.375 close on 2026-12-11 versus $0.405: -7.41% prior session; volume 853,210; adjacent valid Yahoo daily bars.",
+          "reason": "The 7.4% prior-session decline and large PFS optionality are not enough without post-name-change capitalization, treasury, BFS funding and execution evidence.",
+          "missing_fields": [
+            "dated basic and fully diluted capitalization after name change",
+            "latest cash and runway",
+            "BFS schedule and funding bridge",
+            "intended-size liquidity"
+          ]
+        },
+        {
+          "type": "equity",
+          "symbol": "CNC.V",
+          "canonical_key": "cnc|canada-nickel-company",
+          "status": "evidence_blocked",
+          "checked_at": "2026-12-14T07:01:59+07:00",
+          "source_url": "https://query1.finance.yahoo.com/v8/finance/chart/CNC.V",
+          "quote": "$0.82 close on 2026-12-11 versus $0.82: +0.00% prior session; volume 119,100; adjacent valid Yahoo daily bars.",
+          "reason": "Crawford offers strategic nickel optionality, but current fully diluted capitalization, cash burn, construction funding and permitting dates remain incomplete.",
+          "missing_fields": [
+            "dated basic and fully diluted capitalization",
+            "latest cash, burn and committed funding",
+            "dated permitting and construction milestones",
+            "intended-size liquidity"
+          ]
+        },
+        {
+          "type": "equity",
+          "symbol": "TMQ",
+          "canonical_key": "tmq|trilogy-metals",
+          "status": "economic_rejection",
+          "checked_at": "2026-12-14T07:01:59+07:00",
+          "source_url": "https://query1.finance.yahoo.com/v8/finance/chart/TMQ",
+          "quote": "US$1.23 close on 2026-12-11 versus US$1.29: -4.65% prior session; volume 1,269,700; adjacent valid Yahoo daily bars.",
+          "reason": "The 4.7% prior-session drop does not offset Alaska permitting, infrastructure and funding binary risk.",
+          "missing_fields": []
+        },
+        {
+          "type": "equity",
+          "symbol": "UROY",
+          "canonical_key": "uroy|uranium-royalty-corp",
+          "status": "portfolio_concentration",
+          "checked_at": "2026-12-14T07:01:59+07:00",
+          "source_url": "https://query1.finance.yahoo.com/v8/finance/chart/UROY",
+          "quote": "US$1.91 close on 2026-12-11 versus US$1.99: -4.02% prior session; volume 54,693,000; adjacent valid Yahoo daily bars.",
+          "reason": "Live personal, RRSP, Evolution definitions and Alpaca books already show substantial uranium exposure. It fails diversification before thesis promotion.",
+          "missing_fields": []
+        },
+        {
+          "type": "equity",
+          "symbol": "ERO",
+          "canonical_key": "ero|ero-copper",
+          "status": "economic_rejection",
+          "checked_at": "2026-12-14T07:01:59+07:00",
+          "source_url": "https://query1.finance.yahoo.com/v8/finance/chart/ERO",
+          "quote": "US$20.45 close on 2026-12-11 versus US$20.94: -2.34% prior session; volume 1,523,200; adjacent valid Yahoo daily bars.",
+          "reason": "An established producer down 2.3% in one session is not a depressed 10\u201330x-style setup; no valuation dislocation was verified.",
+          "missing_fields": []
+        },
+        {
+          "type": "equity",
+          "symbol": "NGEX.TO",
+          "canonical_key": "ngex|ngex-minerals",
+          "status": "economic_rejection",
+          "checked_at": "2026-12-14T07:01:59+07:00",
+          "source_url": "https://query1.finance.yahoo.com/v8/finance/chart/NGEX.TO",
+          "quote": "$17.14 close on 2026-12-11 versus $16.98: +0.94% prior session; volume 355,300; adjacent valid Yahoo daily bars.",
+          "reason": "A large advanced exploration story without a verified current fully diluted valuation or financing edge does not clear the entry bar.",
+          "missing_fields": []
+        }
+      ],
+      "accounts_checked": [
+        {
+          "account": "personal/TFSA",
+          "status": "live",
+          "source": "Google Sheet TFSA/WS fetched 2026-12-14T00:02:01.671201+00:00"
+        },
+        {
+          "account": "RRSP",
+          "status": "live",
+          "source": "Google Sheet RRSP fetched 2026-12-14T07:01:59+07:00"
+        },
+        {
+          "account": "Kraken",
+          "status": "live",
+          "source": "Google Sheet What's Kraken 2025 fetched 2026-12-14T07:01:59+07:00"
+        },
+        {
+          "account": "Alpaca",
+          "status": "live",
+          "source": "authenticated Alpaca API fetched 2026-12-14T07:01:59+07:00"
+        },
+        {
+          "account": "Evolution/TFSA",
+          "status": "evidence_blocked",
+          "source": "no retrievable live canonical holdings feed; static EVO_HOLDINGS/EVO_BTC generator definitions were inspected for concentration but are not live account evidence"
+        }
+      ],
+      "sources": [
+        {
+          "url": "https://api.coingecko.com/api/v3/coins/markets",
+          "checked_at": "2026-12-14T07:01:59+07:00",
+          "note": "Structured price, capitalization, FDV, supply, volume and one-year change for ten token candidates."
+        },
+        {
+          "url": "https://query1.finance.yahoo.com/v8/finance/chart/FFM.TO",
+          "checked_at": "2026-12-14T07:01:59+07:00",
+          "note": "Representative structured chart source; adjacent valid 2026-12-10 and 2026-12-11 daily bars verified for ten natural-resource equities."
+        },
+        {
+          "url": "https://docs.liquity.org/v2-faq/lqty-staking",
+          "checked_at": "2026-12-14T07:01:59+07:00",
+          "note": "Primary Liquity staking, voting and PIL mechanics."
+        },
+        {
+          "url": "https://docs.dydx.xyz/concepts/trading/rewards",
+          "checked_at": "2026-12-14T07:01:59+07:00",
+          "note": "Primary dYdX fee and staking-reward mechanics."
+        },
+        {
+          "url": "https://fireflymetals.com.au/ming-underground-mine/",
+          "checked_at": "2026-12-14T07:01:59+07:00",
+          "note": "Issuer Green Bay resource, infrastructure and feasibility-path evidence."
+        },
+        {
+          "url": "https://libertygold.ca/news/liberty-gold-reports-q3-2026-financial-and-operating-results/",
+          "checked_at": "2026-12-14T07:01:59+07:00",
+          "note": "Issuer Q3 page discovered; direct retrieval failed, so unresolved fields remain explicit."
+        }
+      ],
+      "blockers": [
+        "Evolution Fund holdings still have no retrievable live canonical account source; static generator quantities were not misrepresented as live evidence.",
+        "None of six WATCH candidates completed every required current fee/funding, dilution, dated-catalyst and executable-liquidity check.",
+        "Liberty Gold primary pages were discoverable but blocked direct extraction; unresolved fields remain WATCH requirements.",
+        "Search was used only to discover primary pages and catalysts; no search snippet supplied a quote or percentage."
+      ],
+      "notes": [
+        "This ledger records a real 20-candidate research run but an incomplete cross-account audit, not a completed no-opportunity scan.",
         "History exclusions use published prior editions only; unsurfaced research rejects are not permanent exclusions.",
         "Private quantities, account values and position weights are excluded.",
         "No trade was placed."

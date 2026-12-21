@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "as_of": "2026-12-14",
+  "as_of": "2026-12-21",
   "scan_status": "incomplete",
   "scan_completed_at": null,
   "status_message": "Research incomplete: 20 candidates were reviewed (10 tokens, 10 natural-resource equities) with structured timestamped quotes, but Evolution Fund holdings still lack a retrievable live canonical account feed. No fresh zero-opportunity claim is made.",
