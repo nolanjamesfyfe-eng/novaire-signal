@@ -2,16 +2,16 @@
   "sheet_id": "1rqRNI6z3rqXGCMlPbsbVEJUw82DCskU9qf9sKEXMnak",
   "sheet_gid": "527699504",
   "sheet_name": "TFSA/WS",
-  "fetched_at_utc": "2026-12-21T00:19:36.037343+00:00",
+  "fetched_at_utc": "2026-12-21T00:50:17.780653+00:00",
   "sector_allocation_total_pct": 100.0,
   "sector_allocations_pct": [
     [
       "Graphene",
-      68.45
+      68.42
     ],
     [
       "Uranium",
-      29.25
+      29.28
     ],
     [
       "Gold",
