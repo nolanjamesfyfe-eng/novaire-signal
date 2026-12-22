@@ -1,382 +1,223 @@
 {
-  "ok": false,
-  "status": "failed",
+  "ok": true,
+  "status": "ok",
   "diagnostics": {
-    "attemptedAt": "2026-12-22T00:50:33.712618+00:00",
+    "attemptedAt": "2026-12-22T21:15:31.862730+00:00",
     "provider": "FxTwitter public (free)",
     "identity": null,
     "accountsRequested": 16,
-    "accountsSucceeded": 1,
+    "accountsSucceeded": 16,
     "sources": {
       "zerohedge": {
-        "ok": false,
-        "posts": 0,
-        "checkedAt": "2026-12-22T00:50:39.877654+00:00",
-        "error": {
-          "code": "HTTPError",
-          "detail": "Free provider unavailable"
-        }
+        "ok": true,
+        "posts": 19,
+        "checkedAt": "2026-12-22T21:15:32.789150+00:00",
+        "error": null
       },
       "KobeissiLetter": {
-        "ok": false,
-        "posts": 0,
-        "checkedAt": "2026-12-22T00:50:47.153726+00:00",
-        "error": {
-          "code": "HTTPError",
-          "detail": "Free provider unavailable"
-        }
+        "ok": true,
+        "posts": 18,
+        "checkedAt": "2026-12-22T21:15:34.808109+00:00",
+        "error": null
       },
       "BambroughKevin": {
-        "ok": false,
-        "posts": 0,
-        "checkedAt": "2026-12-22T00:50:57.995092+00:00",
-        "error": {
-          "code": "HTTPError",
-          "detail": "Free provider unavailable"
-        }
+        "ok": true,
+        "posts": 11,
+        "checkedAt": "2026-12-22T21:15:36.952727+00:00",
+        "error": null
       },
       "hkuppy": {
-        "ok": false,
-        "posts": 0,
-        "checkedAt": "2026-12-22T00:51:08.673259+00:00",
-        "error": {
-          "code": "HTTPError",
-          "detail": "Free provider unavailable"
-        }
+        "ok": true,
+        "posts": 7,
+        "checkedAt": "2026-12-22T21:15:40.071183+00:00",
+        "error": null
       },
       "quakes99": {
-        "ok": false,
-        "posts": 0,
-        "checkedAt": "2026-12-22T00:51:15.284298+00:00",
-        "error": {
-          "code": "HTTPError",
-          "detail": "Free provider unavailable"
-        }
+        "ok": true,
+        "posts": 3,
+        "checkedAt": "2026-12-22T21:15:42.942889+00:00",
+        "error": null
       },
       "WatcherGuru": {
-        "ok": false,
-        "posts": 0,
-        "checkedAt": "2026-12-22T00:51:21.777197+00:00",
-        "error": {
-          "code": "HTTPError",
-          "detail": "Free provider unavailable"
-        }
+        "ok": true,
+        "posts": 16,
+        "checkedAt": "2026-12-22T21:15:48.220923+00:00",
+        "error": null
       },
       "nntaleb": {
         "ok": true,
-        "posts": 14,
-        "checkedAt": "2026-12-22T00:51:26.776493+00:00",
+        "posts": 16,
+        "checkedAt": "2026-12-22T21:15:50.781274+00:00",
         "error": null
       },
       "tferriss": {
-        "ok": false,
-        "posts": 0,
-        "checkedAt": "2026-12-22T00:51:33.982772+00:00",
-        "error": {
-          "code": "HTTPError",
-          "detail": "Free provider unavailable"
-        }
+        "ok": true,
+        "posts": 5,
+        "checkedAt": "2026-12-22T21:15:52.021384+00:00",
+        "error": null
       },
       "JohnPolomny": {
-        "ok": false,
-        "posts": 0,
-        "checkedAt": "2026-12-22T00:51:48.395055+00:00",
-        "error": {
-          "code": "HTTPError",
-          "detail": "Free provider unavailable"
-        }
+        "ok": true,
+        "posts": 1,
+        "checkedAt": "2026-12-22T21:15:54.801059+00:00",
+        "error": null
       },
       "SantiagoAuFund": {
-        "ok": false,
-        "posts": 0,
-        "checkedAt": "2026-12-22T00:51:55.703822+00:00",
-        "error": {
-          "code": "HTTPError",
-          "detail": "Free provider unavailable"
-        }
+        "ok": true,
+        "posts": 8,
+        "checkedAt": "2026-12-22T21:15:58.204846+00:00",
+        "error": null
       },
       "BarbarianCap": {
-        "ok": false,
-        "posts": 0,
-        "checkedAt": "2026-12-22T00:52:05.920198+00:00",
-        "error": {
-          "code": "HTTPError",
-          "detail": "Free provider unavailable"
-        }
+        "ok": true,
+        "posts": 15,
+        "checkedAt": "2026-12-22T21:16:01.317285+00:00",
+        "error": null
       },
       "JoshYoung": {
-        "ok": false,
-        "posts": 0,
-        "checkedAt": "2026-12-22T00:52:13.184188+00:00",
-        "error": {
-          "code": "HTTPError",
-          "detail": "Free provider unavailable"
-        }
+        "ok": true,
+        "posts": 9,
+        "checkedAt": "2026-12-22T21:16:03.351084+00:00",
+        "error": null
       },
       "wmiddelkoop": {
-        "ok": false,
-        "posts": 0,
-        "checkedAt": "2026-12-22T00:52:19.850087+00:00",
-        "error": {
-          "code": "HTTPError",
-          "detail": "Free provider unavailable"
-        }
+        "ok": true,
+        "posts": 7,
+        "checkedAt": "2026-12-22T21:16:05.304109+00:00",
+        "error": null
       },
       "White_Rabbit_OG": {
-        "ok": false,
-        "posts": 0,
-        "checkedAt": "2026-12-22T00:52:27.072119+00:00",
-        "error": {
-          "code": "HTTPError",
-          "detail": "Free provider unavailable"
-        }
+        "ok": true,
+        "posts": 13,
+        "checkedAt": "2026-12-22T21:16:08.841023+00:00",
+        "error": null
       },
       "colonelhomsi": {
-        "ok": false,
-        "posts": 0,
-        "checkedAt": "2026-12-22T00:52:41.317245+00:00",
-        "error": {
-          "code": "HTTPError",
-          "detail": "Free provider unavailable"
-        }
+        "ok": true,
+        "posts": 12,
+        "checkedAt": "2026-12-22T21:16:10.567592+00:00",
+        "error": null
       },
       "HydroGraphInc": {
-        "ok": false,
-        "posts": 0,
-        "checkedAt": "2026-12-22T00:52:48.682815+00:00",
-        "error": {
-          "code": "HTTPError",
-          "detail": "Free provider unavailable"
-        }
+        "ok": true,
+        "posts": 19,
+        "checkedAt": "2026-12-22T21:16:12.892144+00:00",
+        "error": null
       }
     },
-    "errors": [
-      "zerohedge",
-      "KobeissiLetter",
-      "BambroughKevin",
-      "hkuppy",
-      "quakes99",
-      "WatcherGuru",
-      "tferriss",
-      "JohnPolomny",
-      "SantiagoAuFund",
-      "BarbarianCap",
-      "JoshYoung",
-      "wmiddelkoop",
-      "White_Rabbit_OG",
-      "colonelhomsi",
-      "HydroGraphInc"
-    ],
-    "status": "failed"
+    "errors": [],
+    "status": "ok"
   },
   "count": 12,
   "accountsWithPosts": 12,
-  "fetchedAt": "2026-12-21T23:01:19.935911+00:00",
+  "fetchedAt": "2026-12-22T21:16:24.645646+00:00",
   "windowHours": 24,
   "curation": "top12_engagement_no_economist",
-  "errors": [
-    "zerohedge",
-    "KobeissiLetter",
-    "BambroughKevin",
-    "hkuppy",
-    "quakes99",
-    "WatcherGuru",
-    "tferriss",
-    "JohnPolomny",
-    "SantiagoAuFund",
-    "BarbarianCap",
-    "JoshYoung",
-    "wmiddelkoop",
-    "White_Rabbit_OG",
-    "colonelhomsi",
-    "HydroGraphInc"
-  ],
+  "errors": [],
   "posts": [
     {
-      "id": "2135036730050777423",
-      "text": "JUST IN: Anthropic $ANT crashes 11.5% in the first two hours of trading today.",
+      "id": "2135401174157455685",
+      "text": "JUST IN: \"Big Short\" investor Michael Burry says the AI bubble has popped.",
       "author": "WatcherGuru",
       "handle": "WatcherGuru",
-      "createdAt": "2026-12-21T15:36:38+00:00",
-      "createdAtMs": 1797867398000,
-      "likes": 8915,
-      "retweets": 705,
-      "url": "https://x.com/WatcherGuru/status/2135036730050777423",
+      "createdAt": "2026-12-22T15:44:48+00:00",
+      "createdAtMs": 1797954288000,
+      "likes": 5710,
+      "retweets": 446,
+      "url": "https://x.com/WatcherGuru/status/2135401174157455685",
       "avatar": null,
       "slot": "engagement",
       "slot_order": 1,
-      "engagementScore": 9620,
-      "views": 523918,
-      "media_url": "https://pbs.twimg.com/media/HaEsl03X0AEFWFd.jpg?name=orig",
+      "engagementScore": 6156,
+      "views": 562808,
+      "media_url": "https://pbs.twimg.com/media/HaJ4C00XgAEW8BO.jpg?name=orig",
       "media_alt": "Attached post media"
     },
     {
-      "id": "2134946309593301093",
-      "text": "BREAKING: Nvidia, $NVDA, rises over +3% and reclaims $145/share, now up +25% from its low seen 6 days ago.\n\nThe stock has now added +$700 billion worth of market cap since Tuesday’s low.",
+      "id": "2135366608218415508",
+      "text": "BREAKING: US oil prices surge +5% toward $85/barrel and Nasdaq 100 futures fall -1.7% amid reports that the US has assassinated Iranian \"elements\" in Iraq and that four oil tankers have come under fire from Iran's IRGC in the Strait of Hormuz today.",
       "author": "KobeissiLetter",
       "handle": "KobeissiLetter",
-      "createdAt": "2026-12-21T09:37:20+00:00",
-      "createdAtMs": 1797845840000,
-      "likes": 5667,
-      "retweets": 602,
-      "url": "https://x.com/KobeissiLetter/status/2134946309593301093",
+      "createdAt": "2026-12-22T13:27:27+00:00",
+      "createdAtMs": 1797946047000,
+      "likes": 4008,
+      "retweets": 463,
+      "url": "https://x.com/KobeissiLetter/status/2135366608218415508",
       "avatar": null,
       "slot": "engagement",
       "slot_order": 2,
-      "engagementScore": 6269
+      "engagementScore": 4471,
+      "views": 428053,
+      "media_url": "https://pbs.twimg.com/media/HaJYGPtXIAEOlYk.jpg?name=orig",
+      "media_alt": "Attached post media"
     },
     {
-      "id": "2135043040976818235",
-      "text": "Dutch water level rises only 3.2mm per year!\n\nThat’s +32cm in 2126!!\n\n… climate scare mongering continues …",
-      "author": "wmiddelkoop",
-      "handle": "wmiddelkoop",
-      "createdAt": "2026-12-21T16:01:42+00:00",
-      "createdAtMs": 1797868902000,
-      "likes": 397,
-      "retweets": 68,
-      "url": "https://x.com/wmiddelkoop/status/2135043040976818235",
+      "id": "2135144426808676756",
+      "text": "So looks like AI is replacing Wikipedia (after loading all its information).",
+      "author": "nntaleb",
+      "handle": "nntaleb",
+      "createdAt": "2026-12-21T22:44:35+00:00",
+      "createdAtMs": 1797893075000,
+      "likes": 1823,
+      "retweets": 167,
+      "url": "https://x.com/nntaleb/status/2135144426808676756",
       "avatar": null,
       "slot": "engagement",
       "slot_order": 3,
-      "engagementScore": 465,
-      "views": 16421,
-      "media_url": "https://pbs.twimg.com/media/HaEyVGTXoAAiMqj.jpg?name=orig",
+      "engagementScore": 1990,
+      "views": 110805,
+      "media_url": "https://pbs.twimg.com/media/HaGN8UWWoAA1amH.jpg?name=orig",
       "media_alt": "Attached post media"
     },
     {
-      "id": "2135130944113672288",
-      "text": "*NIKE TERMINATES PARTNERSHIP WITH KEVIN DURANT: ESPN",
+      "id": "2135458395612160414",
+      "text": "Watch Live: SpaceX Goes For \"Holy Grail Of Rocketry\" With Historic Starship Catch Attempt https://www.zerohedge.com/technology/watch-live-spacex-goes-holy-grail-rocketry-historic-starship-catch-attempt",
       "author": "zerohedge",
       "handle": "zerohedge",
-      "createdAt": "2026-12-21T21:51:00+00:00",
-      "createdAtMs": 1797889860000,
-      "likes": 375,
-      "retweets": 20,
-      "url": "https://x.com/zerohedge/status/2135130944113672288",
+      "createdAt": "2026-12-22T19:32:11+00:00",
+      "createdAtMs": 1797967931000,
+      "likes": 1262,
+      "retweets": 145,
+      "url": "https://x.com/zerohedge/status/2135458395612160414",
       "avatar": null,
       "slot": "engagement",
       "slot_order": 4,
-      "engagementScore": 395,
-      "views": 72936
+      "engagementScore": 1407,
+      "views": 205040
     },
     {
-      "id": "2135044373075353957",
-      "text": "HOW TWIN STUDIES OVERESTIMATE HEREDITY, for Comments\n\nFriends, redid the heritability paper with simplified 2-regimes for illustration.",
-      "author": "nntaleb",
-      "handle": "nntaleb",
-      "createdAt": "2026-12-21T16:07:00+00:00",
-      "createdAtMs": 1797869220000,
-      "likes": 278,
-      "retweets": 29,
-      "url": "https://x.com/nntaleb/status/2135044373075353957",
+      "id": "2135269126969163892",
+      "text": "Dutch Gov is Out of Control",
+      "author": "wmiddelkoop",
+      "handle": "wmiddelkoop",
+      "createdAt": "2026-12-22T07:00:05+00:00",
+      "createdAtMs": 1797922805000,
+      "likes": 861,
+      "retweets": 176,
+      "url": "https://x.com/wmiddelkoop/status/2135269126969163892",
       "avatar": null,
       "slot": "engagement",
       "slot_order": 5,
-      "engagementScore": 307,
-      "views": 33626,
-      "media_url": "https://pbs.twimg.com/media/HaEzWA_XwAAjT4C.jpg?name=orig",
-      "media_alt": "Attached post media"
+      "engagementScore": 1037,
+      "views": 32832
     },
     {
-      "id": "2135068772079968627",
-      "text": "Did you think that swap line came without any strings attached…?",
-      "author": "SantiagoAuFund",
-      "handle": "SantiagoAuFund",
-      "createdAt": "2026-12-21T17:43:57+00:00",
-      "createdAtMs": 1797875037000,
-      "likes": 233,
-      "retweets": 19,
-      "url": "https://x.com/SantiagoAuFund/status/2135068772079968627",
+      "id": "2135361400700543124",
+      "text": "Good morning oil bulls",
+      "author": "JoshYoung",
+      "handle": "JoshYoung",
+      "createdAt": "2026-12-22T13:06:45+00:00",
+      "createdAtMs": 1797944805000,
+      "likes": 438,
+      "retweets": 14,
+      "url": "https://x.com/JoshYoung/status/2135361400700543124",
       "avatar": null,
       "slot": "engagement",
       "slot_order": 6,
-      "engagementScore": 252,
-      "views": 14675
-    },
-    {
-      "id": "2135019851509014638",
-      "text": "Mamma Mia!🎆📰😲 In September, #Italy lifted its 40-year ban on using #Nuclear power, passing legislation to enable new reactor builds.📜🇮🇹⚛️⚡️✅ Now, Rome puts Nuclear power & data centres at the top of Italy’s 2027 industrial agenda🇮🇹⚛️💻🏗️🤠🐂#Uranium https://decode39.com/18021/rome-puts-nuclear-power-and-data-centres-at-the-top-of-italys-2027-industrial-agenda/",
-      "author": "quakes99",
-      "handle": "quakes99",
-      "createdAt": "2026-12-21T14:29:34+00:00",
-      "createdAtMs": 1797863374000,
-      "likes": 119,
-      "retweets": 29,
-      "url": "https://x.com/quakes99/status/2135019851509014638",
-      "avatar": null,
-      "slot": "engagement",
-      "slot_order": 7,
-      "engagementScore": 148,
-      "views": 4391,
-      "media_url": "https://pbs.twimg.com/media/HaEdPRia0AAwakz.jpg?name=orig",
+      "engagementScore": 452,
+      "views": 11594,
+      "media_url": "https://pbs.twimg.com/media/HaJT4LfX0AAXro0.jpg?name=orig",
       "media_alt": "Attached post media"
-    },
-    {
-      "id": "2135045146999738519",
-      "text": "How our economy actually operates…\n\nJust over a century ago major countries of the western world created a central banking system.  \n\nIt should be understood that this system was designed and developed by the elite banking community and the richest people in society. \n\nThey lobbied and pressured politicians to adopt this market system.  \n\n\"Permit me to issue and control the money of a nation, and I care not who makes its laws\"—commonly misattributed to Mayer Amschel Rothschild (1744–1812), but often quoted reflects the reality of thinking behind the designers.  \n\nEconomic cycles are inevitable.  Boom bust always occurs as it’s human nature and really all of nature that operates this way.  \n\nOne year there’s an over abundance of one bug so it’s predators flourish. The next year the balance shifts and the over abundance of predators dramatically reduces the population of prey and the cycle moves on. \n\nIt’s the same in the economy.  Too much wheat. Prices crash. People plant  crop in shortage with better margins, wheat rallies back and the other commodity drops.  \n\nWe’ve seen major boom bust cycles in nearly every industry, including y2k bubble and fiber optics,  computer chips. Etc.  \n\nThere’s also housing and all the related industries tied to it and here’s its worth getting to the point….the problem.\n\nThe central bank solution to inflation is hiking rates and reducing money supply.  The rich know this and the uber wealthy keep a balanced portfolio stocks, bonds, cash and some gold to prepare for it.  \n\nI’m writing all this cause I want people to understand the cruelty of this system. Because rich powerful people and a few politicians can take a country to war.  This causes inflation as energy prices have spiked.  \n\nThe central banker solution is to raise rates and fight inflation they say.  What they don’t explicitly ever say is the intent is to slow the economy, curb spending by lower income people.  Make debtors have higher interest expenses thereby giving the rich more interest income.  \n\nThey also are totally fine with causing vulnerable people to lose jobs.  Too high an employment rate leads to stronger negotiating power and a rise in wages do the working class. \n\nThey system is 100% designed such that the rich bankers and business owners benefit from the interest rate cycle.  They bankrupt the weakest in society. Toss them out of work,  make them lose homes, weaken there negotiating power and make them desperately accept lower wages.\n\nThe rich are then able to be patient and you can absolutely bet that many know early when the central bankers will be flipping to rate cuts and money creation. \n\nCentral bankers consult with the major banks of a nation to monitor their economic health.  They are okay to hurt the poor but don’t want to hurt the banking sector too much.  So they talk privately and these insiders get an early sense of when the policy change is coming.  They get there best clients to start rebalancing and preparing for the rebound that will be supported by the rate cuts and money creation.\n\nThis is our system in a basic sense. As business owners we need to prepare for this cycle and try to play it.  As stock investors it’s extremely profitable over the long run to take profits when sectors get white hot and buy them when they are being thrown in the garbage and written off at tax loss season.  \n\nIt’s might hope that we move to a more compassionate and frankly more hands off central banking system in time.   \n\nBailouts should be mainly for the too big to fail banking community.  With Ai and robotics set to cause huge disruptions in the workforce we need to be prepared for the social unrest that will accompany it.  \n\nWe need to develop better solutions to redistribute wealth and avoid the extreme concentration that’s only getting worse. Along with this concentration of wealth we have a concentration of political control.  Money buys politicians.\n\nI’m on my mid 50’s. Hoping for a real positive evolution ahead",
-      "author": "BambroughKevin",
-      "handle": "BambroughKevin",
-      "createdAt": "2026-12-21T16:10:04+00:00",
-      "createdAtMs": 1797869404000,
-      "likes": 75,
-      "retweets": 10,
-      "url": "https://x.com/BambroughKevin/status/2135045146999738519",
-      "avatar": null,
-      "slot": "engagement",
-      "slot_order": 8,
-      "engagementScore": 85,
-      "views": 7680
-    },
-    {
-      "id": "2134829720000659637",
-      "text": "Everything is bigger in Texas. Even the Christmas decorations.",
-      "author": "JoshYoung",
-      "handle": "JoshYoung",
-      "createdAt": "2026-12-21T01:54:03+00:00",
-      "createdAtMs": 1797818043000,
-      "likes": 62,
-      "retweets": 0,
-      "url": "https://x.com/JoshYoung/status/2134829720000659637",
-      "avatar": null,
-      "slot": "engagement",
-      "slot_order": 9,
-      "engagementScore": 62,
-      "views": 6455,
-      "media_url": "https://pbs.twimg.com/media/HaBwSa7XAAApgOx.jpg?name=orig",
-      "media_alt": "Attached post media"
-    },
-    {
-      "id": "2134823175640723718",
-      "text": "The State of AI deck from Battery Ventures (ht @AliKAfridi's weekly email)\nhttps://docs.google.com/viewerng/viewer?url=https://www.battery.com/wp-content/uploads/2026/12/Battery-Ventures_2026-State-of-AI-Report.pdf?1797813380&hl=en",
-      "author": "BarbarianCap",
-      "handle": "BarbarianCap",
-      "createdAt": "2026-12-21T01:28:02+00:00",
-      "createdAtMs": 1797816482000,
-      "likes": 48,
-      "retweets": 3,
-      "url": "https://x.com/BarbarianCap/status/2134823175640723718",
-      "avatar": null,
-      "slot": "engagement",
-      "slot_order": 10,
-      "engagementScore": 51,
-      "views": 6455,
-      "media_url": "https://pbs.twimg.com/media/HaBpJaNWcAAyKbZ.jpg?name=orig",
-      "media_alt": "Attached post media"
-    },
-    {
-      "id": "2135099888287547465",
-      "text": "This had better be the craziest El Nino in history, b/c I just spent 3 days building a firebreak along my ridge-line at Finca Kuppy…",
-      "author": "hkuppy",
-      "handle": "hkuppy",
-      "createdAt": "2026-12-21T19:47:36+00:00",
-      "createdAtMs": 1797882456000,
-      "likes": 42,
-      "retweets": 0,
-      "url": "https://x.com/hkuppy/status/2135099888287547465",
-      "avatar": null,
-      "slot": "engagement",
-      "slot_order": 11,
-      "engagementScore": 42
     },
     {
       "id": "2135144263973253538",
@@ -385,15 +226,100 @@
       "handle": "tferriss",
       "createdAt": "2026-12-21T22:43:56+00:00",
       "createdAtMs": 1797893036000,
-      "likes": 6,
-      "retweets": 1,
+      "likes": 303,
+      "retweets": 15,
       "url": "https://x.com/tferriss/status/2135144263973253538",
       "avatar": null,
       "slot": "engagement",
+      "slot_order": 7,
+      "engagementScore": 318,
+      "views": 66245
+    },
+    {
+      "id": "2135194552575357150",
+      "text": "Turns out that 8 years later there are still a lot of things the U.S. has been able to do in terms of weaponizing the USD and the acceleration of de-dollarization quite simply has not materialized.  \nThe world as it is…not as you think it should be.",
+      "author": "SantiagoAuFund",
+      "handle": "SantiagoAuFund",
+      "createdAt": "2026-12-22T02:03:45+00:00",
+      "createdAtMs": 1797905025000,
+      "likes": 212,
+      "retweets": 10,
+      "url": "https://x.com/SantiagoAuFund/status/2135194552575357150",
+      "avatar": null,
+      "slot": "engagement",
+      "slot_order": 8,
+      "engagementScore": 222,
+      "views": 15836,
+      "media_url": "https://pbs.twimg.com/media/HaG8INqWwAECWsK.jpg?name=orig",
+      "media_alt": "Attached post media"
+    },
+    {
+      "id": "2135389713745797448",
+      "text": "Europe remains a leader in “innovation”🤣",
+      "author": "hkuppy",
+      "handle": "hkuppy",
+      "createdAt": "2026-12-22T14:59:16+00:00",
+      "createdAtMs": 1797951556000,
+      "likes": 142,
+      "retweets": 6,
+      "url": "https://x.com/hkuppy/status/2135389713745797448",
+      "avatar": null,
+      "slot": "engagement",
+      "slot_order": 9,
+      "engagementScore": 148,
+      "views": 6860
+    },
+    {
+      "id": "2135200880861605950",
+      "text": "Out of home 2026/2027 EV/EBITDA (via Houlihan) \nhttps://cdn.hl.com/pdf/2026/out-of-home-entertainment-winter-2026.pdf",
+      "author": "BarbarianCap",
+      "handle": "BarbarianCap",
+      "createdAt": "2026-12-22T02:28:54+00:00",
+      "createdAtMs": 1797906534000,
+      "likes": 95,
+      "retweets": 2,
+      "url": "https://x.com/BarbarianCap/status/2135200880861605950",
+      "avatar": null,
+      "slot": "engagement",
+      "slot_order": 10,
+      "engagementScore": 97,
+      "views": 18792,
+      "media_url": "https://pbs.twimg.com/media/HaHBptMWgAAcNWq.jpg?name=orig",
+      "media_alt": "Attached post media"
+    },
+    {
+      "id": "2135435077777752384",
+      "text": "If U are shocked by how much upside Red Cloud is assigning to #Uranium #mining #stocks they cover🤯 don't be!😌 They are pointing out the massive disconnect between true intrinsic asset values of these companies tied to a record long-term #U3O8 price💎 and market price!💩↕️🤠🐂",
+      "author": "quakes99",
+      "handle": "quakes99",
+      "createdAt": "2026-12-22T17:59:31+00:00",
+      "createdAtMs": 1797962371000,
+      "likes": 39,
+      "retweets": 6,
+      "url": "https://x.com/quakes99/status/2135435077777752384",
+      "avatar": null,
+      "slot": "engagement",
+      "slot_order": 11,
+      "engagementScore": 45,
+      "views": 2926,
+      "media_url": "https://pbs.twimg.com/media/HaKW4v7bwAAUVig.jpg?name=orig",
+      "media_alt": "Attached post media"
+    },
+    {
+      "id": "2135460064802558314",
+      "text": "Krivoy Rog. This is what a desperately brave man can achieve!\nJust imagine driving more Ukrainian people to such extremes!",
+      "author": "colonelhomsi",
+      "handle": "colonelhomsi",
+      "createdAt": "2026-12-22T19:38:49+00:00",
+      "createdAtMs": 1797968329000,
+      "likes": 13,
+      "retweets": 5,
+      "url": "https://x.com/colonelhomsi/status/2135460064802558314",
+      "avatar": null,
+      "slot": "engagement",
       "slot_order": 12,
-      "engagementScore": 7,
-      "views": 3338
+      "engagementScore": 18,
+      "views": 822
     }
-  ],
-  "error": "FxTwitter public (free) HTTPError: Free provider unavailable"
+  ]
 }
