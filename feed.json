@@ -2,7 +2,7 @@
   "ok": true,
   "status": "ok",
   "diagnostics": {
-    "attemptedAt": "2026-12-23T21:15:30.347176+00:00",
+    "attemptedAt": "2026-12-23T23:00:35.479868+00:00",
     "provider": "FxTwitter public (free)",
     "identity": null,
     "accountsRequested": 16,
@@ -10,98 +10,98 @@
     "sources": {
       "zerohedge": {
         "ok": true,
-        "posts": 19,
-        "checkedAt": "2026-12-23T21:15:32.841525+00:00",
+        "posts": 20,
+        "checkedAt": "2026-12-23T23:00:38.067916+00:00",
         "error": null
       },
       "KobeissiLetter": {
         "ok": true,
         "posts": 19,
-        "checkedAt": "2026-12-23T21:15:34.771303+00:00",
+        "checkedAt": "2026-12-23T23:00:39.187867+00:00",
         "error": null
       },
       "BambroughKevin": {
         "ok": true,
         "posts": 9,
-        "checkedAt": "2026-12-23T21:15:36.737985+00:00",
+        "checkedAt": "2026-12-23T23:00:40.525818+00:00",
         "error": null
       },
       "hkuppy": {
         "ok": true,
         "posts": 7,
-        "checkedAt": "2026-12-23T21:15:38.279502+00:00",
+        "checkedAt": "2026-12-23T23:00:42.454980+00:00",
         "error": null
       },
       "quakes99": {
         "ok": true,
-        "posts": 3,
-        "checkedAt": "2026-12-23T21:15:44.081784+00:00",
+        "posts": 4,
+        "checkedAt": "2026-12-23T23:00:44.487489+00:00",
         "error": null
       },
       "WatcherGuru": {
         "ok": true,
         "posts": 13,
-        "checkedAt": "2026-12-23T21:15:45.654943+00:00",
+        "checkedAt": "2026-12-23T23:00:46.465370+00:00",
         "error": null
       },
       "nntaleb": {
         "ok": true,
         "posts": 12,
-        "checkedAt": "2026-12-23T21:15:48.688672+00:00",
+        "checkedAt": "2026-12-23T23:00:48.553781+00:00",
         "error": null
       },
       "tferriss": {
         "ok": true,
         "posts": 6,
-        "checkedAt": "2026-12-23T21:15:49.716030+00:00",
+        "checkedAt": "2026-12-23T23:00:49.993615+00:00",
         "error": null
       },
       "JohnPolomny": {
         "ok": true,
         "posts": 1,
-        "checkedAt": "2026-12-23T21:15:52.777045+00:00",
+        "checkedAt": "2026-12-23T23:00:51.447247+00:00",
         "error": null
       },
       "SantiagoAuFund": {
         "ok": true,
         "posts": 7,
-        "checkedAt": "2026-12-23T21:15:55.269049+00:00",
+        "checkedAt": "2026-12-23T23:00:53.367593+00:00",
         "error": null
       },
       "BarbarianCap": {
         "ok": true,
-        "posts": 17,
-        "checkedAt": "2026-12-23T21:15:57.136678+00:00",
+        "posts": 15,
+        "checkedAt": "2026-12-23T23:00:54.751691+00:00",
         "error": null
       },
       "JoshYoung": {
         "ok": true,
         "posts": 6,
-        "checkedAt": "2026-12-23T21:15:59.004740+00:00",
+        "checkedAt": "2026-12-23T23:00:56.827193+00:00",
         "error": null
       },
       "wmiddelkoop": {
         "ok": true,
         "posts": 10,
-        "checkedAt": "2026-12-23T21:16:01.019414+00:00",
+        "checkedAt": "2026-12-23T23:00:58.941820+00:00",
         "error": null
       },
       "White_Rabbit_OG": {
         "ok": true,
         "posts": 13,
-        "checkedAt": "2026-12-23T21:16:03.086711+00:00",
+        "checkedAt": "2026-12-23T23:01:00.071770+00:00",
         "error": null
       },
       "colonelhomsi": {
         "ok": true,
         "posts": 11,
-        "checkedAt": "2026-12-23T21:16:08.570290+00:00",
+        "checkedAt": "2026-12-23T23:01:01.809773+00:00",
         "error": null
       },
       "HydroGraphInc": {
         "ok": true,
         "posts": 19,
-        "checkedAt": "2026-12-23T21:16:10.916506+00:00",
+        "checkedAt": "2026-12-23T23:01:02.822843+00:00",
         "error": null
       }
     },
@@ -110,7 +110,7 @@
   },
   "count": 12,
   "accountsWithPosts": 12,
-  "fetchedAt": "2026-12-23T21:16:22.535237+00:00",
+  "fetchedAt": "2026-12-23T23:01:14.462269+00:00",
   "windowHours": 24,
   "curation": "top12_engagement_no_economist",
   "errors": [],
@@ -122,14 +122,14 @@
       "handle": "WatcherGuru",
       "createdAt": "2026-12-23T16:53:01+00:00",
       "createdAtMs": 1798044781000,
-      "likes": 5830,
-      "retweets": 919,
+      "likes": 6528,
+      "retweets": 1044,
       "url": "https://x.com/WatcherGuru/status/2135780728264958302",
       "avatar": null,
       "slot": "engagement",
       "slot_order": 1,
-      "engagementScore": 6749,
-      "views": 285534
+      "engagementScore": 7572,
+      "views": 320846
     },
     {
       "id": "2135763611784225106",
@@ -138,16 +138,32 @@
       "handle": "KobeissiLetter",
       "createdAt": "2026-12-23T15:45:00+00:00",
       "createdAtMs": 1798040700000,
-      "likes": 3836,
-      "retweets": 212,
+      "likes": 4129,
+      "retweets": 223,
       "url": "https://x.com/KobeissiLetter/status/2135763611784225106",
       "avatar": null,
       "slot": "engagement",
       "slot_order": 2,
-      "engagementScore": 4048,
-      "views": 271191,
+      "engagementScore": 4352,
+      "views": 297992,
       "media_url": "https://pbs.twimg.com/media/HaO5cG9WQAA9JPG.png?name=orig",
       "media_alt": "Attached post media"
+    },
+    {
+      "id": "2135841867870912558",
+      "text": "*US, CHINA AGREE TO EXTEND TRADE TRUCE FOR 6 MONTHS: BESSENT",
+      "author": "zerohedge",
+      "handle": "zerohedge",
+      "createdAt": "2026-12-23T20:55:57+00:00",
+      "createdAtMs": 1798059357000,
+      "likes": 695,
+      "retweets": 75,
+      "url": "https://x.com/zerohedge/status/2135841867870912558",
+      "avatar": null,
+      "slot": "engagement",
+      "slot_order": 3,
+      "engagementScore": 770,
+      "views": 74169
     },
     {
       "id": "2135529039825707323",
@@ -156,14 +172,14 @@
       "handle": "hkuppy",
       "createdAt": "2026-12-23T00:12:53+00:00",
       "createdAtMs": 1797984773000,
-      "likes": 587,
+      "likes": 602,
       "retweets": 50,
       "url": "https://x.com/hkuppy/status/2135529039825707323",
       "avatar": null,
       "slot": "engagement",
-      "slot_order": 3,
-      "engagementScore": 637,
-      "views": 79757
+      "slot_order": 4,
+      "engagementScore": 652,
+      "views": 80634
     },
     {
       "id": "2135794417713787005",
@@ -172,14 +188,14 @@
       "handle": "nntaleb",
       "createdAt": "2026-12-23T17:47:24+00:00",
       "createdAtMs": 1798048044000,
-      "likes": 420,
-      "retweets": 29,
+      "likes": 490,
+      "retweets": 32,
       "url": "https://x.com/nntaleb/status/2135794417713787005",
       "avatar": null,
       "slot": "engagement",
-      "slot_order": 4,
-      "engagementScore": 449,
-      "views": 29289,
+      "slot_order": 5,
+      "engagementScore": 522,
+      "views": 34049,
       "media_url": "https://pbs.twimg.com/media/HaPdQbHWAAAGPao.png?name=orig",
       "media_alt": "Attached post media"
     },
@@ -190,30 +206,14 @@
       "handle": "tferriss",
       "createdAt": "2026-12-23T12:38:03+00:00",
       "createdAtMs": 1798029483000,
-      "likes": 320,
-      "retweets": 24,
+      "likes": 360,
+      "retweets": 26,
       "url": "https://x.com/tferriss/status/2135716564343423299",
       "avatar": null,
       "slot": "engagement",
-      "slot_order": 5,
-      "engagementScore": 344,
-      "views": 35583
-    },
-    {
-      "id": "2135824053445259679",
-      "text": "Brazilian Congresswoman Goes Viral After Posting Sizzling Thong Bikini Photo That Leaves Critics Fuming https://www.zerohedge.com/geopolitical/brazilian-congresswoman-goes-viral-after-posting-sizzling-thong-bikini-photo-leaves",
-      "author": "zerohedge",
-      "handle": "zerohedge",
-      "createdAt": "2026-12-23T19:45:10+00:00",
-      "createdAtMs": 1798055110000,
-      "likes": 293,
-      "retweets": 11,
-      "url": "https://x.com/zerohedge/status/2135824053445259679",
-      "avatar": null,
-      "slot": "engagement",
       "slot_order": 6,
-      "engagementScore": 304,
-      "views": 117749
+      "engagementScore": 386,
+      "views": 41775
     },
     {
       "id": "2135555853717483980",
@@ -222,14 +222,14 @@
       "handle": "SantiagoAuFund",
       "createdAt": "2026-12-23T01:59:26+00:00",
       "createdAtMs": 1797991166000,
-      "likes": 276,
+      "likes": 284,
       "retweets": 27,
       "url": "https://x.com/SantiagoAuFund/status/2135555853717483980",
       "avatar": null,
       "slot": "engagement",
       "slot_order": 7,
-      "engagementScore": 303,
-      "views": 13750
+      "engagementScore": 311,
+      "views": 13945
     },
     {
       "id": "2135624606484693176",
@@ -238,14 +238,13 @@
       "handle": "wmiddelkoop",
       "createdAt": "2026-12-23T06:32:38+00:00",
       "createdAtMs": 1798007558000,
-      "likes": 243,
-      "retweets": 22,
+      "likes": 249,
+      "retweets": 23,
       "url": "https://x.com/wmiddelkoop/status/2135624606484693176",
       "avatar": null,
       "slot": "engagement",
       "slot_order": 8,
-      "engagementScore": 265,
-      "views": 25166
+      "engagementScore": 272
     },
     {
       "id": "2135746670058971519",
@@ -254,14 +253,14 @@
       "handle": "JoshYoung",
       "createdAt": "2026-12-23T14:37:41+00:00",
       "createdAtMs": 1798036661000,
-      "likes": 209,
+      "likes": 218,
       "retweets": 0,
       "url": "https://x.com/JoshYoung/status/2135746670058971519",
       "avatar": null,
       "slot": "engagement",
       "slot_order": 9,
-      "engagementScore": 209,
-      "views": 10100,
+      "engagementScore": 218,
+      "views": 10776,
       "media_url": "https://pbs.twimg.com/media/HaOyRxKW8AANZ7p.jpg?name=orig",
       "media_alt": "Attached post media"
     },
@@ -272,30 +271,14 @@
       "handle": "colonelhomsi",
       "createdAt": "2026-12-23T00:45:53+00:00",
       "createdAtMs": 1797986753000,
-      "likes": 94,
+      "likes": 95,
       "retweets": 3,
       "url": "https://x.com/colonelhomsi/status/2135537342676947048",
       "avatar": null,
       "slot": "engagement",
       "slot_order": 10,
-      "engagementScore": 97,
-      "views": 3118
-    },
-    {
-      "id": "2135747397238100320",
-      "text": "I think 2027 will see a similar technology advancement as nanotech engineering is finally adopted mainstream via graphene.  Everything can be manufactured much better, fast, more efficient, safer, longer lasting and more recyclable… not just a little either dramatically so. \n\nIt’s my hope that 2027 becomes the year the world stops focusing on making disposable crap and instead we build things that last generations.",
-      "author": "BambroughKevin",
-      "handle": "BambroughKevin",
-      "createdAt": "2026-12-23T14:40:34+00:00",
-      "createdAtMs": 1798036834000,
-      "likes": 64,
-      "retweets": 3,
-      "url": "https://x.com/BambroughKevin/status/2135747397238100320",
-      "avatar": null,
-      "slot": "engagement",
-      "slot_order": 11,
-      "engagementScore": 67,
-      "views": 3696
+      "engagementScore": 98,
+      "views": 3170
     },
     {
       "id": "2135768902265356690",
@@ -304,16 +287,32 @@
       "handle": "quakes99",
       "createdAt": "2026-12-23T16:06:01+00:00",
       "createdAtMs": 1798041961000,
-      "likes": 52,
-      "retweets": 10,
+      "likes": 61,
+      "retweets": 13,
       "url": "https://x.com/quakes99/status/2135768902265356690",
       "avatar": null,
       "slot": "engagement",
-      "slot_order": 12,
-      "engagementScore": 62,
-      "views": 5505,
+      "slot_order": 11,
+      "engagementScore": 74,
+      "views": 6116,
       "media_url": "https://pbs.twimg.com/media/HaPFqjVagAAOwCR.png?name=orig",
       "media_alt": "Attached post media"
+    },
+    {
+      "id": "2135747397238100320",
+      "text": "I think 2027 will see a similar technology advancement as nanotech engineering is finally adopted mainstream via graphene.  Everything can be manufactured much better, fast, more efficient, safer, longer lasting and more recyclable… not just a little either dramatically so. \n\nIt’s my hope that 2027 becomes the year the world stops focusing on making disposable crap and instead we build things that last generations.",
+      "author": "BambroughKevin",
+      "handle": "BambroughKevin",
+      "createdAt": "2026-12-23T14:40:34+00:00",
+      "createdAtMs": 1798036834000,
+      "likes": 65,
+      "retweets": 3,
+      "url": "https://x.com/BambroughKevin/status/2135747397238100320",
+      "avatar": null,
+      "slot": "engagement",
+      "slot_order": 12,
+      "engagementScore": 68,
+      "views": 4053
     }
   ]
 }
