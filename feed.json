@@ -2,7 +2,7 @@
   "ok": true,
   "status": "ok",
   "diagnostics": {
-    "attemptedAt": "2026-12-24T02:00:42.456841+00:00",
+    "attemptedAt": "2026-12-24T02:02:59.970413+00:00",
     "provider": "FxTwitter public (free)",
     "identity": null,
     "accountsRequested": 16,
@@ -11,97 +11,97 @@
       "zerohedge": {
         "ok": true,
         "posts": 19,
-        "checkedAt": "2026-12-24T02:00:47.613229+00:00",
+        "checkedAt": "2026-12-24T02:03:02.705922+00:00",
         "error": null
       },
       "KobeissiLetter": {
         "ok": true,
         "posts": 20,
-        "checkedAt": "2026-12-24T02:00:48.070374+00:00",
+        "checkedAt": "2026-12-24T02:03:04.902216+00:00",
         "error": null
       },
       "BambroughKevin": {
         "ok": true,
         "posts": 9,
-        "checkedAt": "2026-12-24T02:00:50.451954+00:00",
+        "checkedAt": "2026-12-24T02:03:06.398429+00:00",
         "error": null
       },
       "hkuppy": {
         "ok": true,
         "posts": 9,
-        "checkedAt": "2026-12-24T02:00:55.800908+00:00",
+        "checkedAt": "2026-12-24T02:03:08.908615+00:00",
         "error": null
       },
       "quakes99": {
         "ok": true,
         "posts": 3,
-        "checkedAt": "2026-12-24T02:01:01.893879+00:00",
+        "checkedAt": "2026-12-24T02:03:11.103847+00:00",
         "error": null
       },
       "WatcherGuru": {
         "ok": true,
         "posts": 14,
-        "checkedAt": "2026-12-24T02:01:02.999908+00:00",
+        "checkedAt": "2026-12-24T02:03:11.558997+00:00",
         "error": null
       },
       "nntaleb": {
         "ok": true,
         "posts": 12,
-        "checkedAt": "2026-12-24T02:01:04.038395+00:00",
+        "checkedAt": "2026-12-24T02:03:14.793360+00:00",
         "error": null
       },
       "tferriss": {
         "ok": true,
         "posts": 6,
-        "checkedAt": "2026-12-24T02:01:10.131512+00:00",
+        "checkedAt": "2026-12-24T02:03:16.835938+00:00",
         "error": null
       },
       "JohnPolomny": {
         "ok": true,
         "posts": 1,
-        "checkedAt": "2026-12-24T02:01:15.697713+00:00",
+        "checkedAt": "2026-12-24T02:03:19.302203+00:00",
         "error": null
       },
       "SantiagoAuFund": {
         "ok": true,
         "posts": 6,
-        "checkedAt": "2026-12-24T02:01:19.561260+00:00",
+        "checkedAt": "2026-12-24T02:03:21.533132+00:00",
         "error": null
       },
       "BarbarianCap": {
         "ok": true,
-        "posts": 13,
-        "checkedAt": "2026-12-24T02:01:25.625616+00:00",
+        "posts": 11,
+        "checkedAt": "2026-12-24T02:03:24.139072+00:00",
         "error": null
       },
       "JoshYoung": {
         "ok": true,
         "posts": 6,
-        "checkedAt": "2026-12-24T02:01:28.825539+00:00",
+        "checkedAt": "2026-12-24T02:03:25.676212+00:00",
         "error": null
       },
       "wmiddelkoop": {
         "ok": true,
         "posts": 10,
-        "checkedAt": "2026-12-24T02:01:30.555834+00:00",
+        "checkedAt": "2026-12-24T02:03:28.028594+00:00",
         "error": null
       },
       "White_Rabbit_OG": {
         "ok": true,
         "posts": 13,
-        "checkedAt": "2026-12-24T02:01:33.767022+00:00",
+        "checkedAt": "2026-12-24T02:03:30.171794+00:00",
         "error": null
       },
       "colonelhomsi": {
         "ok": true,
         "posts": 11,
-        "checkedAt": "2026-12-24T02:01:34.604254+00:00",
+        "checkedAt": "2026-12-24T02:03:31.740248+00:00",
         "error": null
       },
       "HydroGraphInc": {
         "ok": true,
         "posts": 19,
-        "checkedAt": "2026-12-24T02:01:36.369913+00:00",
+        "checkedAt": "2026-12-24T02:03:33.762143+00:00",
         "error": null
       }
     },
@@ -110,7 +110,7 @@
   },
   "count": 12,
   "accountsWithPosts": 12,
-  "fetchedAt": "2026-12-24T02:01:47.588850+00:00",
+  "fetchedAt": "2026-12-24T02:03:47.958147+00:00",
   "windowHours": 24,
   "curation": "top12_engagement_no_economist",
   "errors": [],
@@ -122,14 +122,14 @@
       "handle": "WatcherGuru",
       "createdAt": "2026-12-23T16:53:01+00:00",
       "createdAtMs": 1798044781000,
-      "likes": 7303,
+      "likes": 7308,
       "retweets": 1172,
       "url": "https://x.com/WatcherGuru/status/2135780728264958302",
       "avatar": null,
       "slot": "engagement",
       "slot_order": 1,
-      "engagementScore": 8475,
-      "views": 360153
+      "engagementScore": 8480,
+      "views": 360378
     },
     {
       "id": "2135763611784225106",
@@ -138,16 +138,13 @@
       "handle": "KobeissiLetter",
       "createdAt": "2026-12-23T15:45:00+00:00",
       "createdAtMs": 1798040700000,
-      "likes": 4475,
+      "likes": 4480,
       "retweets": 246,
       "url": "https://x.com/KobeissiLetter/status/2135763611784225106",
       "avatar": null,
       "slot": "engagement",
       "slot_order": 2,
-      "engagementScore": 4721,
-      "views": 332126,
-      "media_url": "https://pbs.twimg.com/media/HaO5cG9WQAA9JPG.png?name=orig",
-      "media_alt": "Attached post media"
+      "engagementScore": 4726
     },
     {
       "id": "2135794417713787005",
@@ -163,7 +160,7 @@
       "slot": "engagement",
       "slot_order": 3,
       "engagementScore": 616,
-      "views": 38568,
+      "views": 38601,
       "media_url": "https://pbs.twimg.com/media/HaPdQbHWAAAGPao.png?name=orig",
       "media_alt": "Attached post media"
     },
@@ -174,14 +171,14 @@
       "handle": "zerohedge",
       "createdAt": "2026-12-23T22:20:10+00:00",
       "createdAtMs": 1798064410000,
-      "likes": 440,
-      "retweets": 133,
+      "likes": 443,
+      "retweets": 134,
       "url": "https://x.com/zerohedge/status/2135863060078207281",
       "avatar": null,
       "slot": "engagement",
       "slot_order": 4,
-      "engagementScore": 573,
-      "views": 77393
+      "engagementScore": 577,
+      "views": 77633
     },
     {
       "id": "2135716564343423299",
@@ -197,7 +194,7 @@
       "slot": "engagement",
       "slot_order": 5,
       "engagementScore": 425,
-      "views": 46989
+      "views": 47016
     },
     {
       "id": "2135799887836893404",
@@ -206,14 +203,14 @@
       "handle": "SantiagoAuFund",
       "createdAt": "2026-12-23T18:09:09+00:00",
       "createdAtMs": 1798049349000,
-      "likes": 336,
+      "likes": 337,
       "retweets": 25,
       "url": "https://x.com/SantiagoAuFund/status/2135799887836893404",
       "avatar": null,
       "slot": "engagement",
       "slot_order": 6,
-      "engagementScore": 361,
-      "views": 10017
+      "engagementScore": 362,
+      "views": 10028
     },
     {
       "id": "2135624606484693176",
@@ -228,8 +225,7 @@
       "avatar": null,
       "slot": "engagement",
       "slot_order": 7,
-      "engagementScore": 282,
-      "views": 27212
+      "engagementScore": 282
     },
     {
       "id": "2135746670058971519",
@@ -245,7 +241,7 @@
       "slot": "engagement",
       "slot_order": 8,
       "engagementScore": 226,
-      "views": 11479,
+      "views": 11487,
       "media_url": "https://pbs.twimg.com/media/HaOyRxKW8AANZ7p.jpg?name=orig",
       "media_alt": "Attached post media"
     },
@@ -263,7 +259,7 @@
       "slot": "engagement",
       "slot_order": 9,
       "engagementScore": 211,
-      "views": 11061
+      "views": 11069
     },
     {
       "id": "2135837666394743272",
@@ -279,7 +275,7 @@
       "slot": "engagement",
       "slot_order": 10,
       "engagementScore": 100,
-      "views": 3313,
+      "views": 3320,
       "media_url": "https://pbs.twimg.com/media/HaQEyt5agAAiCLF.jpg?name=orig",
       "media_alt": "Attached post media"
     },
@@ -297,7 +293,7 @@
       "slot": "engagement",
       "slot_order": 11,
       "engagementScore": 78,
-      "views": 4507
+      "views": 4511
     },
     {
       "id": "2135803145037210073",
@@ -313,7 +309,7 @@
       "slot": "engagement",
       "slot_order": 12,
       "engagementScore": 55,
-      "views": 1526
+      "views": 1528
     }
   ]
 }
