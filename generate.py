@@ -3703,7 +3703,7 @@ def render_html(weather, bangkok_news, zh_news, portfolio_data, catalysts,
     # ── Personal countdowns ──
     trip_date = _date(2026, 9, 29)
     latam_date = _date(2027, 8, 20)
-    edc_thailand_date = _date(2026, 12, 18)
+    edc_thailand_date = _date(2027, 12, 17)  # EDC Thailand 2027, Phuket, Dec 17–19 (confirmed)
     wonderfruit_date = _date(2027, 12, 9)  # 2027 edition; dates TBC (2026 ran Dec 3–7)
     mastermind_retreat_date = _date(2027, 1, 19)
     trip_countdown_text = countdown_label(trip_date, "since departure")
@@ -4852,11 +4852,6 @@ def render_html(weather, bangkok_news, zh_news, portfolio_data, catalysts,
   <details class="card signal-accordion countdown-strip daily-signal-card" id="world-tour-card" data-edition="{daily_edition}" data-daily-edition open>
     <summary><span class="card-title">🧭 Flâneur Life</span></summary>
     <div class="signal-accordion-body"><div class="countdown-strip-grid">
-      <a class="countdown-item" data-date="2026-12-18" href="https://thailand.edc.com/en/" target="_blank" rel="noopener noreferrer" aria-label="Open the EDC Thailand website">
-        <div class="countdown-label">EDC PHUKET 🎡</div>
-        <div class="countdown-days">{edc_countdown_text}</div>
-        <div class="countdown-date">Dec 18</div>
-      </a>
       <a class="countdown-item" data-date="2027-01-19" href="https://manontherise.com/retreat" target="_blank" rel="noopener noreferrer" aria-label="Open the Man On The Rise Retreat landing page">
         <div class="countdown-label">MAN ON THE RISE 🏝️</div>
         <div class="countdown-days">{retreat_countdown_text}</div>
@@ -4871,6 +4866,11 @@ def render_html(weather, bangkok_news, zh_news, portfolio_data, catalysts,
         <div class="countdown-label">WONDERFRUIT 2027 🔮</div>
         <div class="countdown-days">{wonderfruit_countdown_text}</div>
         <div class="countdown-date">Dec 9–13 · TBC</div>
+      </a>
+      <a class="countdown-item" data-date="2027-12-17" href="https://thailand.edc.com/en/" target="_blank" rel="noopener noreferrer" aria-label="Open the EDC Thailand website">
+        <div class="countdown-label">EDC 2027 🎡</div>
+        <div class="countdown-days">{edc_countdown_text}</div>
+        <div class="countdown-date">Dec 17–19</div>
       </a>
     </div></div>
   </details>
