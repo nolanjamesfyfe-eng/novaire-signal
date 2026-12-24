@@ -1,196 +1,119 @@
 {
-  "ok": false,
-  "status": "failed",
+  "ok": true,
+  "status": "ok",
   "diagnostics": {
-    "attemptedAt": "2026-12-24T00:50:29.324942+00:00",
+    "attemptedAt": "2026-12-24T02:00:42.456841+00:00",
     "provider": "FxTwitter public (free)",
     "identity": null,
     "accountsRequested": 16,
-    "accountsSucceeded": 1,
+    "accountsSucceeded": 16,
     "sources": {
       "zerohedge": {
-        "ok": false,
-        "posts": 0,
-        "checkedAt": "2026-12-24T00:50:36.165571+00:00",
-        "error": {
-          "code": "HTTPError",
-          "detail": "Free provider unavailable"
-        }
+        "ok": true,
+        "posts": 19,
+        "checkedAt": "2026-12-24T02:00:47.613229+00:00",
+        "error": null
       },
       "KobeissiLetter": {
-        "ok": false,
-        "posts": 0,
-        "checkedAt": "2026-12-24T00:50:43.366641+00:00",
-        "error": {
-          "code": "HTTPError",
-          "detail": "Free provider unavailable"
-        }
+        "ok": true,
+        "posts": 20,
+        "checkedAt": "2026-12-24T02:00:48.070374+00:00",
+        "error": null
       },
       "BambroughKevin": {
-        "ok": false,
-        "posts": 0,
-        "checkedAt": "2026-12-24T00:50:50.700499+00:00",
-        "error": {
-          "code": "HTTPError",
-          "detail": "Free provider unavailable"
-        }
+        "ok": true,
+        "posts": 9,
+        "checkedAt": "2026-12-24T02:00:50.451954+00:00",
+        "error": null
       },
       "hkuppy": {
-        "ok": false,
-        "posts": 0,
-        "checkedAt": "2026-12-24T00:50:57.438895+00:00",
-        "error": {
-          "code": "HTTPError",
-          "detail": "Free provider unavailable"
-        }
+        "ok": true,
+        "posts": 9,
+        "checkedAt": "2026-12-24T02:00:55.800908+00:00",
+        "error": null
       },
       "quakes99": {
-        "ok": false,
-        "posts": 0,
-        "checkedAt": "2026-12-24T00:51:04.721439+00:00",
-        "error": {
-          "code": "HTTPError",
-          "detail": "Free provider unavailable"
-        }
+        "ok": true,
+        "posts": 3,
+        "checkedAt": "2026-12-24T02:01:01.893879+00:00",
+        "error": null
       },
       "WatcherGuru": {
-        "ok": false,
-        "posts": 0,
-        "checkedAt": "2026-12-24T00:51:11.290147+00:00",
-        "error": {
-          "code": "HTTPError",
-          "detail": "Free provider unavailable"
-        }
+        "ok": true,
+        "posts": 14,
+        "checkedAt": "2026-12-24T02:01:02.999908+00:00",
+        "error": null
       },
       "nntaleb": {
-        "ok": false,
-        "posts": 0,
-        "checkedAt": "2026-12-24T00:51:20.566485+00:00",
-        "error": {
-          "code": "HTTPError",
-          "detail": "Free provider unavailable"
-        }
+        "ok": true,
+        "posts": 12,
+        "checkedAt": "2026-12-24T02:01:04.038395+00:00",
+        "error": null
       },
       "tferriss": {
-        "ok": false,
-        "posts": 0,
-        "checkedAt": "2026-12-24T00:51:31.413822+00:00",
-        "error": {
-          "code": "HTTPError",
-          "detail": "Free provider unavailable"
-        }
+        "ok": true,
+        "posts": 6,
+        "checkedAt": "2026-12-24T02:01:10.131512+00:00",
+        "error": null
       },
       "JohnPolomny": {
-        "ok": false,
-        "posts": 0,
-        "checkedAt": "2026-12-24T00:51:38.727298+00:00",
-        "error": {
-          "code": "HTTPError",
-          "detail": "Free provider unavailable"
-        }
+        "ok": true,
+        "posts": 1,
+        "checkedAt": "2026-12-24T02:01:15.697713+00:00",
+        "error": null
       },
       "SantiagoAuFund": {
-        "ok": false,
-        "posts": 0,
-        "checkedAt": "2026-12-24T00:51:45.934367+00:00",
-        "error": {
-          "code": "HTTPError",
-          "detail": "Free provider unavailable"
-        }
+        "ok": true,
+        "posts": 6,
+        "checkedAt": "2026-12-24T02:01:19.561260+00:00",
+        "error": null
       },
       "BarbarianCap": {
-        "ok": false,
-        "posts": 0,
-        "checkedAt": "2026-12-24T00:51:53.067064+00:00",
-        "error": {
-          "code": "HTTPError",
-          "detail": "Free provider unavailable"
-        }
+        "ok": true,
+        "posts": 13,
+        "checkedAt": "2026-12-24T02:01:25.625616+00:00",
+        "error": null
       },
       "JoshYoung": {
-        "ok": false,
-        "posts": 0,
-        "checkedAt": "2026-12-24T00:52:00.370404+00:00",
-        "error": {
-          "code": "HTTPError",
-          "detail": "Free provider unavailable"
-        }
+        "ok": true,
+        "posts": 6,
+        "checkedAt": "2026-12-24T02:01:28.825539+00:00",
+        "error": null
       },
       "wmiddelkoop": {
-        "ok": false,
-        "posts": 0,
-        "checkedAt": "2026-12-24T00:52:07.572519+00:00",
-        "error": {
-          "code": "HTTPError",
-          "detail": "Free provider unavailable"
-        }
+        "ok": true,
+        "posts": 10,
+        "checkedAt": "2026-12-24T02:01:30.555834+00:00",
+        "error": null
       },
       "White_Rabbit_OG": {
-        "ok": false,
-        "posts": 0,
-        "checkedAt": "2026-12-24T00:52:18.230190+00:00",
-        "error": {
-          "code": "HTTPError",
-          "detail": "Free provider unavailable"
-        }
+        "ok": true,
+        "posts": 13,
+        "checkedAt": "2026-12-24T02:01:33.767022+00:00",
+        "error": null
       },
       "colonelhomsi": {
-        "ok": false,
-        "posts": 0,
-        "checkedAt": "2026-12-24T00:52:33.656769+00:00",
-        "error": {
-          "code": "TimeoutError",
-          "detail": "Free provider unavailable"
-        }
+        "ok": true,
+        "posts": 11,
+        "checkedAt": "2026-12-24T02:01:34.604254+00:00",
+        "error": null
       },
       "HydroGraphInc": {
         "ok": true,
         "posts": 19,
-        "checkedAt": "2026-12-24T00:52:38.550268+00:00",
+        "checkedAt": "2026-12-24T02:01:36.369913+00:00",
         "error": null
       }
     },
-    "errors": [
-      "zerohedge",
-      "KobeissiLetter",
-      "BambroughKevin",
-      "hkuppy",
-      "quakes99",
-      "WatcherGuru",
-      "nntaleb",
-      "tferriss",
-      "JohnPolomny",
-      "SantiagoAuFund",
-      "BarbarianCap",
-      "JoshYoung",
-      "wmiddelkoop",
-      "White_Rabbit_OG",
-      "colonelhomsi"
-    ],
-    "status": "failed"
+    "errors": [],
+    "status": "ok"
   },
   "count": 12,
   "accountsWithPosts": 12,
-  "fetchedAt": "2026-12-23T23:01:14.462269+00:00",
+  "fetchedAt": "2026-12-24T02:01:47.588850+00:00",
   "windowHours": 24,
   "curation": "top12_engagement_no_economist",
-  "errors": [
-    "zerohedge",
-    "KobeissiLetter",
-    "BambroughKevin",
-    "hkuppy",
-    "quakes99",
-    "WatcherGuru",
-    "nntaleb",
-    "tferriss",
-    "JohnPolomny",
-    "SantiagoAuFund",
-    "BarbarianCap",
-    "JoshYoung",
-    "wmiddelkoop",
-    "White_Rabbit_OG",
-    "colonelhomsi"
-  ],
+  "errors": [],
   "posts": [
     {
       "id": "2135780728264958302",
@@ -199,14 +122,14 @@
       "handle": "WatcherGuru",
       "createdAt": "2026-12-23T16:53:01+00:00",
       "createdAtMs": 1798044781000,
-      "likes": 6528,
-      "retweets": 1044,
+      "likes": 7303,
+      "retweets": 1172,
       "url": "https://x.com/WatcherGuru/status/2135780728264958302",
       "avatar": null,
       "slot": "engagement",
       "slot_order": 1,
-      "engagementScore": 7572,
-      "views": 320846
+      "engagementScore": 8475,
+      "views": 360153
     },
     {
       "id": "2135763611784225106",
@@ -215,48 +138,16 @@
       "handle": "KobeissiLetter",
       "createdAt": "2026-12-23T15:45:00+00:00",
       "createdAtMs": 1798040700000,
-      "likes": 4129,
-      "retweets": 223,
+      "likes": 4475,
+      "retweets": 246,
       "url": "https://x.com/KobeissiLetter/status/2135763611784225106",
       "avatar": null,
       "slot": "engagement",
       "slot_order": 2,
-      "engagementScore": 4352,
-      "views": 297992,
+      "engagementScore": 4721,
+      "views": 332126,
       "media_url": "https://pbs.twimg.com/media/HaO5cG9WQAA9JPG.png?name=orig",
       "media_alt": "Attached post media"
-    },
-    {
-      "id": "2135841867870912558",
-      "text": "*US, CHINA AGREE TO EXTEND TRADE TRUCE FOR 6 MONTHS: BESSENT",
-      "author": "zerohedge",
-      "handle": "zerohedge",
-      "createdAt": "2026-12-23T20:55:57+00:00",
-      "createdAtMs": 1798059357000,
-      "likes": 695,
-      "retweets": 75,
-      "url": "https://x.com/zerohedge/status/2135841867870912558",
-      "avatar": null,
-      "slot": "engagement",
-      "slot_order": 3,
-      "engagementScore": 770,
-      "views": 74169
-    },
-    {
-      "id": "2135529039825707323",
-      "text": "This is soooooo good👇👇",
-      "author": "hkuppy",
-      "handle": "hkuppy",
-      "createdAt": "2026-12-23T00:12:53+00:00",
-      "createdAtMs": 1797984773000,
-      "likes": 602,
-      "retweets": 50,
-      "url": "https://x.com/hkuppy/status/2135529039825707323",
-      "avatar": null,
-      "slot": "engagement",
-      "slot_order": 4,
-      "engagementScore": 652,
-      "views": 80634
     },
     {
       "id": "2135794417713787005",
@@ -265,16 +156,32 @@
       "handle": "nntaleb",
       "createdAt": "2026-12-23T17:47:24+00:00",
       "createdAtMs": 1798048044000,
-      "likes": 490,
-      "retweets": 32,
+      "likes": 577,
+      "retweets": 39,
       "url": "https://x.com/nntaleb/status/2135794417713787005",
       "avatar": null,
       "slot": "engagement",
-      "slot_order": 5,
-      "engagementScore": 522,
-      "views": 34049,
+      "slot_order": 3,
+      "engagementScore": 616,
+      "views": 38568,
       "media_url": "https://pbs.twimg.com/media/HaPdQbHWAAAGPao.png?name=orig",
       "media_alt": "Attached post media"
+    },
+    {
+      "id": "2135863060078207281",
+      "text": "\"How Can The Bank Be Out Of Money?\" Canadian Branches Run Dry After Ottawa Tells Everyone To Stash Cash https://www.zerohedge.com/geopolitical/how-can-bank-be-out-money-canadian-branches-run-dry-after-ottawa-tells-everyone-stash",
+      "author": "zerohedge",
+      "handle": "zerohedge",
+      "createdAt": "2026-12-23T22:20:10+00:00",
+      "createdAtMs": 1798064410000,
+      "likes": 440,
+      "retweets": 133,
+      "url": "https://x.com/zerohedge/status/2135863060078207281",
+      "avatar": null,
+      "slot": "engagement",
+      "slot_order": 4,
+      "engagementScore": 573,
+      "views": 77393
     },
     {
       "id": "2135716564343423299",
@@ -283,30 +190,30 @@
       "handle": "tferriss",
       "createdAt": "2026-12-23T12:38:03+00:00",
       "createdAtMs": 1798029483000,
-      "likes": 360,
-      "retweets": 26,
+      "likes": 398,
+      "retweets": 27,
       "url": "https://x.com/tferriss/status/2135716564343423299",
       "avatar": null,
       "slot": "engagement",
-      "slot_order": 6,
-      "engagementScore": 386,
-      "views": 41775
+      "slot_order": 5,
+      "engagementScore": 425,
+      "views": 46989
     },
     {
-      "id": "2135555853717483980",
-      "text": "Who among us…",
+      "id": "2135799887836893404",
+      "text": "If you think this is \"just in\" you have not been paying attention...",
       "author": "SantiagoAuFund",
       "handle": "SantiagoAuFund",
-      "createdAt": "2026-12-23T01:59:26+00:00",
-      "createdAtMs": 1797991166000,
-      "likes": 284,
-      "retweets": 27,
-      "url": "https://x.com/SantiagoAuFund/status/2135555853717483980",
+      "createdAt": "2026-12-23T18:09:09+00:00",
+      "createdAtMs": 1798049349000,
+      "likes": 336,
+      "retweets": 25,
+      "url": "https://x.com/SantiagoAuFund/status/2135799887836893404",
       "avatar": null,
       "slot": "engagement",
-      "slot_order": 7,
-      "engagementScore": 311,
-      "views": 13945
+      "slot_order": 6,
+      "engagementScore": 361,
+      "views": 10017
     },
     {
       "id": "2135624606484693176",
@@ -315,13 +222,14 @@
       "handle": "wmiddelkoop",
       "createdAt": "2026-12-23T06:32:38+00:00",
       "createdAtMs": 1798007558000,
-      "likes": 249,
+      "likes": 259,
       "retweets": 23,
       "url": "https://x.com/wmiddelkoop/status/2135624606484693176",
       "avatar": null,
       "slot": "engagement",
-      "slot_order": 8,
-      "engagementScore": 272
+      "slot_order": 7,
+      "engagementScore": 282,
+      "views": 27212
     },
     {
       "id": "2135746670058971519",
@@ -330,49 +238,49 @@
       "handle": "JoshYoung",
       "createdAt": "2026-12-23T14:37:41+00:00",
       "createdAtMs": 1798036661000,
-      "likes": 218,
+      "likes": 226,
       "retweets": 0,
       "url": "https://x.com/JoshYoung/status/2135746670058971519",
       "avatar": null,
       "slot": "engagement",
-      "slot_order": 9,
-      "engagementScore": 218,
-      "views": 10776,
+      "slot_order": 8,
+      "engagementScore": 226,
+      "views": 11479,
       "media_url": "https://pbs.twimg.com/media/HaOyRxKW8AANZ7p.jpg?name=orig",
       "media_alt": "Attached post media"
     },
     {
-      "id": "2135537342676947048",
-      "text": "Waves of missiles strike Kiev! The city is left without electricity or water!",
-      "author": "colonelhomsi",
-      "handle": "colonelhomsi",
-      "createdAt": "2026-12-23T00:45:53+00:00",
-      "createdAtMs": 1797986753000,
-      "likes": 95,
-      "retweets": 3,
-      "url": "https://x.com/colonelhomsi/status/2135537342676947048",
+      "id": "2135769013649297614",
+      "text": "Are any of you guys actually plugged in and trading today?? Or is it just me vs Citadel..??🤦‍♂️",
+      "author": "hkuppy",
+      "handle": "hkuppy",
+      "createdAt": "2026-12-23T16:06:28+00:00",
+      "createdAtMs": 1798041988000,
+      "likes": 209,
+      "retweets": 2,
+      "url": "https://x.com/hkuppy/status/2135769013649297614",
+      "avatar": null,
+      "slot": "engagement",
+      "slot_order": 9,
+      "engagementScore": 211,
+      "views": 11061
+    },
+    {
+      "id": "2135837666394743272",
+      "text": "🤣 #Uranium 🧦🎄🎁🎅",
+      "author": "quakes99",
+      "handle": "quakes99",
+      "createdAt": "2026-12-23T20:39:16+00:00",
+      "createdAtMs": 1798058356000,
+      "likes": 89,
+      "retweets": 11,
+      "url": "https://x.com/quakes99/status/2135837666394743272",
       "avatar": null,
       "slot": "engagement",
       "slot_order": 10,
-      "engagementScore": 98,
-      "views": 3170
-    },
-    {
-      "id": "2135768902265356690",
-      "text": "⚡️⚛️⬆️⛽️ #Uranium fuel demand continues to increase this year, with the World #Nuclear Association raising its reactor numbers again ahead of its Christmas break.🎁🎄⚛️🏗️👷  So far in 2026:\n\n⬆️⚛️⚡️ 8 new reactors have come online (+8.5GW) bringing the global total to 445 operable (408GW), highest net reactor additions in 33 years!  For the first time in 25 years, NO reactors were permanently shut down this year!😊\n\n⬆️⚛️🏗️ With 8 reactors previously listed as \"under construction\" having moved to the \"operable\" category, 16 more reactors have launched construction this year to bring the total to 81 reactors now under construction worldwide (89GW).🎆\n\n⬆️⚛️👷 23 previously proposed reactors have entered the pipeline of planned & approved reactors awaiting construction now at 124 (116 GW).✅ \n\n⏫⚛️🌍 With 23 reactors having graduated to the planned/approved reactor pipeline from being proposed, 60 more reactors have been added to the list of new units being proposed worldwide, now at 355 (319 GW)! 😊\n🤠🐂 #RideTheNuclearWave 🌊🏄",
-      "author": "quakes99",
-      "handle": "quakes99",
-      "createdAt": "2026-12-23T16:06:01+00:00",
-      "createdAtMs": 1798041961000,
-      "likes": 61,
-      "retweets": 13,
-      "url": "https://x.com/quakes99/status/2135768902265356690",
-      "avatar": null,
-      "slot": "engagement",
-      "slot_order": 11,
-      "engagementScore": 74,
-      "views": 6116,
-      "media_url": "https://pbs.twimg.com/media/HaPFqjVagAAOwCR.png?name=orig",
+      "engagementScore": 100,
+      "views": 3313,
+      "media_url": "https://pbs.twimg.com/media/HaQEyt5agAAiCLF.jpg?name=orig",
       "media_alt": "Attached post media"
     },
     {
@@ -382,15 +290,30 @@
       "handle": "BambroughKevin",
       "createdAt": "2026-12-23T14:40:34+00:00",
       "createdAtMs": 1798036834000,
-      "likes": 65,
+      "likes": 75,
       "retweets": 3,
       "url": "https://x.com/BambroughKevin/status/2135747397238100320",
       "avatar": null,
       "slot": "engagement",
+      "slot_order": 11,
+      "engagementScore": 78,
+      "views": 4507
+    },
+    {
+      "id": "2135803145037210073",
+      "text": "A man, while fleeing from Ukrainian border guards, was rescued by Moldovans and reunited with his wife and daughters!",
+      "author": "colonelhomsi",
+      "handle": "colonelhomsi",
+      "createdAt": "2026-12-23T18:22:05+00:00",
+      "createdAtMs": 1798050125000,
+      "likes": 42,
+      "retweets": 13,
+      "url": "https://x.com/colonelhomsi/status/2135803145037210073",
+      "avatar": null,
+      "slot": "engagement",
       "slot_order": 12,
-      "engagementScore": 68,
-      "views": 4053
+      "engagementScore": 55,
+      "views": 1526
     }
-  ],
-  "error": "FxTwitter public (free) HTTPError: Free provider unavailable"
+  ]
 }
