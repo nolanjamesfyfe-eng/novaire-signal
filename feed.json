@@ -1,401 +1,309 @@
 {
-  "ok": false,
-  "status": "failed",
+  "ok": true,
+  "status": "partial",
   "diagnostics": {
-    "attemptedAt": "2026-12-25T00:50:30.907498+00:00",
+    "attemptedAt": "2026-12-25T21:15:31.938804+00:00",
     "provider": "FxTwitter public (free)",
     "identity": null,
     "accountsRequested": 16,
-    "accountsSucceeded": 0,
+    "accountsSucceeded": 15,
     "sources": {
       "zerohedge": {
-        "ok": false,
-        "posts": 0,
-        "checkedAt": "2026-12-25T00:50:37.848223+00:00",
-        "error": {
-          "code": "HTTPError",
-          "detail": "Free provider unavailable"
-        }
+        "ok": true,
+        "posts": 20,
+        "checkedAt": "2026-12-25T21:15:35.114882+00:00",
+        "error": null
       },
       "KobeissiLetter": {
-        "ok": false,
-        "posts": 0,
-        "checkedAt": "2026-12-25T00:50:45.034116+00:00",
-        "error": {
-          "code": "HTTPError",
-          "detail": "Free provider unavailable"
-        }
+        "ok": true,
+        "posts": 17,
+        "checkedAt": "2026-12-25T21:15:37.711370+00:00",
+        "error": null
       },
       "BambroughKevin": {
-        "ok": false,
-        "posts": 0,
-        "checkedAt": "2026-12-25T00:50:55.737069+00:00",
-        "error": {
-          "code": "HTTPError",
-          "detail": "Free provider unavailable"
-        }
+        "ok": true,
+        "posts": 10,
+        "checkedAt": "2026-12-25T21:15:38.673064+00:00",
+        "error": null
       },
       "hkuppy": {
+        "ok": true,
+        "posts": 10,
+        "checkedAt": "2026-12-25T21:15:40.751607+00:00",
+        "error": null
+      },
+      "quakes99": {
+        "ok": true,
+        "posts": 5,
+        "checkedAt": "2026-12-25T21:15:44.014090+00:00",
+        "error": null
+      },
+      "WatcherGuru": {
+        "ok": true,
+        "posts": 11,
+        "checkedAt": "2026-12-25T21:15:44.463300+00:00",
+        "error": null
+      },
+      "nntaleb": {
+        "ok": true,
+        "posts": 9,
+        "checkedAt": "2026-12-25T21:15:45.906388+00:00",
+        "error": null
+      },
+      "tferriss": {
+        "ok": true,
+        "posts": 5,
+        "checkedAt": "2026-12-25T21:15:48.337321+00:00",
+        "error": null
+      },
+      "JohnPolomny": {
+        "ok": true,
+        "posts": 1,
+        "checkedAt": "2026-12-25T21:15:57.087856+00:00",
+        "error": null
+      },
+      "SantiagoAuFund": {
+        "ok": true,
+        "posts": 8,
+        "checkedAt": "2026-12-25T21:15:59.123680+00:00",
+        "error": null
+      },
+      "BarbarianCap": {
+        "ok": true,
+        "posts": 13,
+        "checkedAt": "2026-12-25T21:16:04.365999+00:00",
+        "error": null
+      },
+      "JoshYoung": {
+        "ok": true,
+        "posts": 8,
+        "checkedAt": "2026-12-25T21:16:09.760959+00:00",
+        "error": null
+      },
+      "wmiddelkoop": {
+        "ok": true,
+        "posts": 7,
+        "checkedAt": "2026-12-25T21:16:13.071731+00:00",
+        "error": null
+      },
+      "White_Rabbit_OG": {
         "ok": false,
         "posts": 0,
-        "checkedAt": "2026-12-25T00:51:11.170702+00:00",
+        "checkedAt": "2026-12-25T21:16:28.510458+00:00",
         "error": {
           "code": "TimeoutError",
           "detail": "Free provider unavailable"
         }
       },
-      "quakes99": {
-        "ok": false,
-        "posts": 0,
-        "checkedAt": "2026-12-25T00:51:17.744930+00:00",
-        "error": {
-          "code": "HTTPError",
-          "detail": "Free provider unavailable"
-        }
-      },
-      "WatcherGuru": {
-        "ok": false,
-        "posts": 0,
-        "checkedAt": "2026-12-25T00:51:24.360964+00:00",
-        "error": {
-          "code": "HTTPError",
-          "detail": "Free provider unavailable"
-        }
-      },
-      "nntaleb": {
-        "ok": false,
-        "posts": 0,
-        "checkedAt": "2026-12-25T00:51:30.952769+00:00",
-        "error": {
-          "code": "HTTPError",
-          "detail": "Free provider unavailable"
-        }
-      },
-      "tferriss": {
-        "ok": false,
-        "posts": 0,
-        "checkedAt": "2026-12-25T00:51:38.177552+00:00",
-        "error": {
-          "code": "HTTPError",
-          "detail": "Free provider unavailable"
-        }
-      },
-      "JohnPolomny": {
-        "ok": false,
-        "posts": 0,
-        "checkedAt": "2026-12-25T00:51:44.780866+00:00",
-        "error": {
-          "code": "HTTPError",
-          "detail": "Free provider unavailable"
-        }
-      },
-      "SantiagoAuFund": {
-        "ok": false,
-        "posts": 0,
-        "checkedAt": "2026-12-25T00:51:52.227446+00:00",
-        "error": {
-          "code": "HTTPError",
-          "detail": "Free provider unavailable"
-        }
-      },
-      "BarbarianCap": {
-        "ok": false,
-        "posts": 0,
-        "checkedAt": "2026-12-25T00:51:58.700975+00:00",
-        "error": {
-          "code": "HTTPError",
-          "detail": "Free provider unavailable"
-        }
-      },
-      "JoshYoung": {
-        "ok": false,
-        "posts": 0,
-        "checkedAt": "2026-12-25T00:52:05.538979+00:00",
-        "error": {
-          "code": "HTTPError",
-          "detail": "Free provider unavailable"
-        }
-      },
-      "wmiddelkoop": {
-        "ok": false,
-        "posts": 0,
-        "checkedAt": "2026-12-25T00:52:12.018887+00:00",
-        "error": {
-          "code": "HTTPError",
-          "detail": "Free provider unavailable"
-        }
-      },
-      "White_Rabbit_OG": {
-        "ok": false,
-        "posts": 0,
-        "checkedAt": "2026-12-25T00:52:19.324020+00:00",
-        "error": {
-          "code": "HTTPError",
-          "detail": "Free provider unavailable"
-        }
-      },
       "colonelhomsi": {
-        "ok": false,
-        "posts": 0,
-        "checkedAt": "2026-12-25T00:52:25.965383+00:00",
-        "error": {
-          "code": "HTTPError",
-          "detail": "Free provider unavailable"
-        }
+        "ok": true,
+        "posts": 10,
+        "checkedAt": "2026-12-25T21:16:35.025341+00:00",
+        "error": null
       },
       "HydroGraphInc": {
-        "ok": false,
-        "posts": 0,
-        "checkedAt": "2026-12-25T00:52:36.694138+00:00",
-        "error": {
-          "code": "HTTPError",
-          "detail": "Free provider unavailable"
-        }
+        "ok": true,
+        "posts": 19,
+        "checkedAt": "2026-12-25T21:16:37.237080+00:00",
+        "error": null
       }
     },
     "errors": [
-      "zerohedge",
-      "KobeissiLetter",
-      "BambroughKevin",
-      "hkuppy",
-      "quakes99",
-      "WatcherGuru",
-      "nntaleb",
-      "tferriss",
-      "JohnPolomny",
-      "SantiagoAuFund",
-      "BarbarianCap",
-      "JoshYoung",
-      "wmiddelkoop",
-      "White_Rabbit_OG",
-      "colonelhomsi",
-      "HydroGraphInc"
+      "White_Rabbit_OG"
     ],
-    "status": "failed"
+    "status": "partial"
   },
-  "count": 12,
-  "accountsWithPosts": 12,
-  "fetchedAt": "2026-12-24T23:01:29.949863+00:00",
+  "count": 11,
+  "accountsWithPosts": 11,
+  "fetchedAt": "2026-12-25T21:16:46.995490+00:00",
   "windowHours": 24,
   "curation": "top12_engagement_no_economist",
   "errors": [
-    "zerohedge",
-    "KobeissiLetter",
-    "BambroughKevin",
-    "hkuppy",
-    "quakes99",
-    "WatcherGuru",
-    "nntaleb",
-    "tferriss",
-    "JohnPolomny",
-    "SantiagoAuFund",
-    "BarbarianCap",
-    "JoshYoung",
-    "wmiddelkoop",
-    "White_Rabbit_OG",
-    "colonelhomsi",
-    "HydroGraphInc"
+    "White_Rabbit_OG"
   ],
   "posts": [
     {
-      "id": "2135884452144283707",
-      "text": "JUST IN: 🇺🇸🇨🇳 President Trump says the Federal Reserve is a bigger problem for US than China.\n\n\"The biggest problem we have isn't China, it's the Fed.\"",
+      "id": "2136331600355053870",
+      "text": "JUST IN: Elon Musk says AI will outperform all humans at everything in 2027.",
       "author": "WatcherGuru",
       "handle": "WatcherGuru",
-      "createdAt": "2026-12-23T23:45:10+00:00",
-      "createdAtMs": 1798069510000,
-      "likes": 9431,
-      "retweets": 1058,
-      "url": "https://x.com/WatcherGuru/status/2135884452144283707",
+      "createdAt": "2026-12-25T05:21:59+00:00",
+      "createdAtMs": 1798176119000,
+      "likes": 8016,
+      "retweets": 731,
+      "url": "https://x.com/WatcherGuru/status/2136331600355053870",
       "avatar": null,
       "slot": "engagement",
       "slot_order": 1,
-      "engagementScore": 10489,
-      "views": 511671
+      "engagementScore": 8747,
+      "views": 535446,
+      "media_url": "https://pbs.twimg.com/media/HaXGATmWkAAG6Hk.jpg?name=orig",
+      "media_alt": "Attached post media"
     },
     {
-      "id": "2135882884821192821",
-      "text": "BREAKING: President Trump says the Fed is a bigger “problem” than China.",
-      "author": "KobeissiLetter",
-      "handle": "KobeissiLetter",
-      "createdAt": "2026-12-23T23:38:57+00:00",
-      "createdAtMs": 1798069137000,
-      "likes": 6198,
-      "retweets": 582,
-      "url": "https://x.com/KobeissiLetter/status/2135882884821192821",
+      "id": "2136443354091299076",
+      "text": "Friends watching these Ziosociopaths uproot & destroy olive trees, don’t worry. When they're gone, so long as the land exists, the olive trees will grow back. All it takes is ten (patient) years.\n\nActually old trees may yield more but their oil is not > than younger ones.",
+      "author": "nntaleb",
+      "handle": "nntaleb",
+      "createdAt": "2026-12-25T12:46:03+00:00",
+      "createdAtMs": 1798202763000,
+      "likes": 1513,
+      "retweets": 143,
+      "url": "https://x.com/nntaleb/status/2136443354091299076",
       "avatar": null,
       "slot": "engagement",
       "slot_order": 2,
-      "engagementScore": 6780,
-      "views": 414970,
-      "media_url": "https://pbs.twimg.com/media/HaQuKfRX0AAeVFG.jpg?name=orig",
-      "media_alt": "Attached post media"
+      "engagementScore": 1656,
+      "views": 55328
     },
     {
-      "id": "2136144370654953621",
-      "text": "The 2026 production. I watched these trees grow over a decade.\nNothing comes close: ultra low acidity, phenomenal taste, one plot, monovarietal, etc. \nThe perfect soil, perfect weather: olive trees were domesticated in that narrow strip in the Northern Levant-Southern Anatolia.",
-      "author": "nntaleb",
-      "handle": "nntaleb",
-      "createdAt": "2026-12-24T16:58:00+00:00",
-      "createdAtMs": 1798131480000,
-      "likes": 2874,
-      "retweets": 85,
-      "url": "https://x.com/nntaleb/status/2136144370654953621",
+      "id": "2136218463387501036",
+      "text": "BREAKING: US new home sales dropped -11.1% in November, to an annualized rate of 562,000 units, the lowest since September 2022.\n\nThis marks the largest monthly decline since January 2026.\n\nAt the same time, October's initially reported +14.2% MoM increase to an annualized rate of 701,000 units, was revised down to +2.8%, to 632,000 units.\n\nSince June, US new home sales have fallen -17.4%, or -118,000 units.\n\nNovember's decline was driven by sales in the South, the largest home-selling region, which dropped -22.5%, to an annualized rate of 341,000 units, the 3rd-lowest since April 2020.\n\nThis also marks the region's largest monthly decline since July 2013.\n\nUS housing demand is weakening rapidly.",
+      "author": "KobeissiLetter",
+      "handle": "KobeissiLetter",
+      "createdAt": "2026-12-24T21:52:25+00:00",
+      "createdAtMs": 1798149145000,
+      "likes": 1324,
+      "retweets": 140,
+      "url": "https://x.com/KobeissiLetter/status/2136218463387501036",
       "avatar": null,
       "slot": "engagement",
       "slot_order": 3,
-      "engagementScore": 2959,
-      "views": 98846,
-      "media_url": "https://pbs.twimg.com/media/HaUaxeRXQAA67Z1.jpg?name=orig",
+      "engagementScore": 1464,
+      "views": 183453,
+      "media_url": "https://pbs.twimg.com/media/HaUFxuIXwAAe-0F.jpg?name=orig",
       "media_alt": "Attached post media"
     },
     {
-      "id": "2136152468870328544",
-      "text": "Trump Wants States To Pay Back Every Dollar In SNAP Benefits Lost To Fraud Or Negligence https://www.zerohedge.com/political/trump-wants-states-pay-back-every-dollar-snap-benefits-lost-fraud-or-negligence",
-      "author": "zerohedge",
-      "handle": "zerohedge",
-      "createdAt": "2026-12-24T17:30:11+00:00",
-      "createdAtMs": 1798133411000,
-      "likes": 978,
-      "retweets": 96,
-      "url": "https://x.com/zerohedge/status/2136152468870328544",
+      "id": "2136282027817341183",
+      "text": "Third world corruption levels \nTaxation in NY is not just confiscatory, it is literally theft",
+      "author": "BarbarianCap",
+      "handle": "BarbarianCap",
+      "createdAt": "2026-12-25T02:05:00+00:00",
+      "createdAtMs": 1798164300000,
+      "likes": 649,
+      "retweets": 37,
+      "url": "https://x.com/BarbarianCap/status/2136282027817341183",
       "avatar": null,
       "slot": "engagement",
       "slot_order": 4,
-      "engagementScore": 1074,
-      "views": 62294
+      "engagementScore": 686,
+      "views": 13292
     },
     {
-      "id": "2135909394093158660",
-      "text": "This whole genre is the best thing to hit fintwit all year…👇👇",
-      "author": "hkuppy",
-      "handle": "hkuppy",
-      "createdAt": "2026-12-24T01:24:17+00:00",
-      "createdAtMs": 1798075457000,
-      "likes": 225,
-      "retweets": 10,
-      "url": "https://x.com/hkuppy/status/2135909394093158660",
+      "id": "2136545052755206296",
+      "text": "CIA Can Topple Foreign Gov'ts But Too Scared To Say \"Merry Christmas\" https://www.zerohedge.com/political/cia-can-topple-foreign-govts-too-scared-say-merry-christmas",
+      "author": "zerohedge",
+      "handle": "zerohedge",
+      "createdAt": "2026-12-25T19:30:10+00:00",
+      "createdAtMs": 1798227010000,
+      "likes": 587,
+      "retweets": 97,
+      "url": "https://x.com/zerohedge/status/2136545052755206296",
       "avatar": null,
       "slot": "engagement",
       "slot_order": 5,
-      "engagementScore": 235,
-      "views": 28914
+      "engagementScore": 684,
+      "views": 62314
     },
     {
-      "id": "2136183686546575415",
-      "text": "It sounds like Iran's attacks on oil tankers in the Strait of Hormuz are starting to bother the US Treasury Secretary.\n\nInteresting.",
-      "author": "JoshYoung",
-      "handle": "JoshYoung",
-      "createdAt": "2026-12-24T19:34:13+00:00",
-      "createdAtMs": 1798140853000,
-      "likes": 196,
-      "retweets": 17,
-      "url": "https://x.com/JoshYoung/status/2136183686546575415",
+      "id": "2136364634131288485",
+      "text": "Bitcoin: Buy under $35k",
+      "author": "wmiddelkoop",
+      "handle": "wmiddelkoop",
+      "createdAt": "2026-12-25T07:33:15+00:00",
+      "createdAtMs": 1798183995000,
+      "likes": 349,
+      "retweets": 27,
+      "url": "https://x.com/wmiddelkoop/status/2136364634131288485",
       "avatar": null,
       "slot": "engagement",
       "slot_order": 6,
-      "engagementScore": 213
+      "engagementScore": 376,
+      "views": 44293,
+      "media_url": "https://pbs.twimg.com/media/HaXkRFcWIAA85e5.jpg?name=orig",
+      "media_alt": "Attached post media"
     },
     {
-      "id": "2135913515277811832",
-      "text": "The Venn diagram of the China Always Wins crowd and the American Fatalist crowd is basically a perfect circle.  \n⭕️",
+      "id": "2136271639264501926",
+      "text": "Weird that Turkey would get rid of Russian weapons systems in order to get American weapons systems.  Very weird.",
       "author": "SantiagoAuFund",
       "handle": "SantiagoAuFund",
-      "createdAt": "2026-12-24T01:40:40+00:00",
-      "createdAtMs": 1798076440000,
-      "likes": 161,
-      "retweets": 9,
-      "url": "https://x.com/SantiagoAuFund/status/2135913515277811832",
+      "createdAt": "2026-12-25T01:23:43+00:00",
+      "createdAtMs": 1798161823000,
+      "likes": 259,
+      "retweets": 7,
+      "url": "https://x.com/SantiagoAuFund/status/2136271639264501926",
       "avatar": null,
       "slot": "engagement",
       "slot_order": 7,
-      "engagementScore": 170,
-      "views": 11877
+      "engagementScore": 266,
+      "views": 21626
     },
     {
-      "id": "2136165476497785200",
-      "text": "🤠🐂 Wishing everyone in our fabulous Galaxy #U3O8💫 community of #Uranium & #Nuclear #energy enthusiasts👾 a very Merry Christmas!🥳🎄🎁🎅🍾 May U & your families have a safe & happy holiday as we head towards what is shaping up to be a very exciting & prosperous 2027!🌄⚛️🌈💰🥂",
-      "author": "quakes99",
-      "handle": "quakes99",
-      "createdAt": "2026-12-24T18:21:52+00:00",
-      "createdAtMs": 1798136512000,
-      "likes": 159,
-      "retweets": 7,
-      "url": "https://x.com/quakes99/status/2136165476497785200",
+      "id": "2136317083449188432",
+      "text": "Because of the amount of crude abusive replies and insults frequently on X,  I’ve set up my Grok bot AI assistant to automatically block crude or insulting comments. \n\nEvery hour, it checks replies to my posts and quote reposts of them. If a comment is clearly crude or insulting, it blocks that account. \n\nOrdinary disagreement and criticism aren't blocked. Once a month it sends me the list of who was blocked and why, so I can undo any block I disagree with.\n\nMerry Christmas and Happy Holidays. \n\nHoping this feature results in a more peaceful 2027",
+      "author": "BambroughKevin",
+      "handle": "BambroughKevin",
+      "createdAt": "2026-12-25T04:24:18+00:00",
+      "createdAtMs": 1798172658000,
+      "likes": 228,
+      "retweets": 0,
+      "url": "https://x.com/BambroughKevin/status/2136317083449188432",
       "avatar": null,
       "slot": "engagement",
       "slot_order": 8,
-      "engagementScore": 166,
-      "views": 3337,
-      "media_url": "https://pbs.twimg.com/media/HaUvLgbbcAAjA9y.png?name=orig",
-      "media_alt": "Attached post media"
+      "engagementScore": 228,
+      "views": 7935
     },
     {
-      "id": "2136145183452307760",
-      "text": "Happy Holidays!",
-      "author": "BambroughKevin",
-      "handle": "BambroughKevin",
-      "createdAt": "2026-12-24T17:01:14+00:00",
-      "createdAtMs": 1798131674000,
-      "likes": 149,
-      "retweets": 2,
-      "url": "https://x.com/BambroughKevin/status/2136145183452307760",
+      "id": "2136210674116354063",
+      "text": "🚨#Russia's Rosatom expects the first of 4 x 1.2GW VVER-1200 reactors being built at #Türkiye's Akkuyu #Nuclear Power Plant to begin initial startup 'within days'⌛️ as the nation's first reactor readies for electricity generation🇹🇷⚛️⚡️🏗️👷🤠🐂 #Uranium 🌊🏄https://www.turkiyetoday.com/business/rosatom-sets-turkiyes-first-nuclear-reactor-for-physical-startup-within-days-3235183?s=1",
+      "author": "quakes99",
+      "handle": "quakes99",
+      "createdAt": "2026-12-24T21:21:28+00:00",
+      "createdAtMs": 1798147288000,
+      "likes": 52,
+      "retweets": 7,
+      "url": "https://x.com/quakes99/status/2136210674116354063",
       "avatar": null,
       "slot": "engagement",
       "slot_order": 9,
-      "engagementScore": 151,
-      "views": 4218
+      "engagementScore": 59
     },
     {
-      "id": "2135957703302488347",
-      "text": "‘a foreign billionaire funnels money to a high government official through “consulting” payments to his wife in order to influence policy decisions’",
-      "author": "wmiddelkoop",
-      "handle": "wmiddelkoop",
-      "createdAt": "2026-12-24T04:36:15+00:00",
-      "createdAtMs": 1798086975000,
-      "likes": 95,
-      "retweets": 14,
-      "url": "https://x.com/wmiddelkoop/status/2135957703302488347",
+      "id": "2136261743387050415",
+      "text": "Christmas in Ukraine..",
+      "author": "colonelhomsi",
+      "handle": "colonelhomsi",
+      "createdAt": "2026-12-25T00:44:24+00:00",
+      "createdAtMs": 1798159464000,
+      "likes": 8,
+      "retweets": 2,
+      "url": "https://x.com/colonelhomsi/status/2136261743387050415",
       "avatar": null,
       "slot": "engagement",
       "slot_order": 10,
-      "engagementScore": 109,
-      "views": 10599
+      "engagementScore": 10,
+      "views": 1383
     },
     {
-      "id": "2136075660271710297",
-      "text": "A pregnant woman blind in one eye after bleach powder attack on the subway\nCongrats on your latest success, @nydems",
-      "author": "BarbarianCap",
-      "handle": "BarbarianCap",
-      "createdAt": "2026-12-24T12:24:58+00:00",
-      "createdAtMs": 1798115098000,
-      "likes": 82,
-      "retweets": 3,
-      "url": "https://x.com/BarbarianCap/status/2136075660271710297",
+      "id": "2136503667712790575",
+      "text": "Collectivists came for Santa!",
+      "author": "JoshYoung",
+      "handle": "JoshYoung",
+      "createdAt": "2026-12-25T16:45:43+00:00",
+      "createdAtMs": 1798217143000,
+      "likes": 3,
+      "retweets": 1,
+      "url": "https://x.com/JoshYoung/status/2136503667712790575",
       "avatar": null,
       "slot": "engagement",
       "slot_order": 11,
-      "engagementScore": 85,
-      "views": 4902
-    },
-    {
-      "id": "2135890584032137282",
-      "text": "A frame captured one second before a 9M723 Iskander-M ballistic missile strikes the Podilskyi Bridge in Kiev!\n\nThe bridge was not closed during the missile alert!",
-      "author": "colonelhomsi",
-      "handle": "colonelhomsi",
-      "createdAt": "2026-12-24T00:09:32+00:00",
-      "createdAtMs": 1798070972000,
-      "likes": 43,
-      "retweets": 5,
-      "url": "https://x.com/colonelhomsi/status/2135890584032137282",
-      "avatar": null,
-      "slot": "engagement",
-      "slot_order": 12,
-      "engagementScore": 48,
-      "views": 1663,
-      "media_url": "https://pbs.twimg.com/media/HaQ1JLLXsAAdp7x.jpg?name=orig",
+      "engagementScore": 4,
+      "views": 1679,
+      "media_url": "https://pbs.twimg.com/media/HaYsP9FXgAE_cAm.jpg",
       "media_alt": "Attached post media"
     }
-  ],
-  "error": "FxTwitter public (free) HTTPError: Free provider unavailable"
+  ]
 }
