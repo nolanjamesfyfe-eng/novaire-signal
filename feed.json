@@ -1,126 +1,119 @@
 {
   "ok": true,
-  "status": "partial",
+  "status": "ok",
   "diagnostics": {
-    "attemptedAt": "2026-12-25T21:15:31.938804+00:00",
+    "attemptedAt": "2026-12-25T23:00:40.147801+00:00",
     "provider": "FxTwitter public (free)",
     "identity": null,
     "accountsRequested": 16,
-    "accountsSucceeded": 15,
+    "accountsSucceeded": 16,
     "sources": {
       "zerohedge": {
         "ok": true,
         "posts": 20,
-        "checkedAt": "2026-12-25T21:15:35.114882+00:00",
+        "checkedAt": "2026-12-25T23:00:41.872624+00:00",
         "error": null
       },
       "KobeissiLetter": {
         "ok": true,
         "posts": 17,
-        "checkedAt": "2026-12-25T21:15:37.711370+00:00",
+        "checkedAt": "2026-12-25T23:00:44.305286+00:00",
         "error": null
       },
       "BambroughKevin": {
         "ok": true,
         "posts": 10,
-        "checkedAt": "2026-12-25T21:15:38.673064+00:00",
+        "checkedAt": "2026-12-25T23:00:46.327092+00:00",
         "error": null
       },
       "hkuppy": {
         "ok": true,
         "posts": 10,
-        "checkedAt": "2026-12-25T21:15:40.751607+00:00",
+        "checkedAt": "2026-12-25T23:00:52.047726+00:00",
         "error": null
       },
       "quakes99": {
         "ok": true,
         "posts": 5,
-        "checkedAt": "2026-12-25T21:15:44.014090+00:00",
+        "checkedAt": "2026-12-25T23:00:54.543542+00:00",
         "error": null
       },
       "WatcherGuru": {
         "ok": true,
         "posts": 11,
-        "checkedAt": "2026-12-25T21:15:44.463300+00:00",
+        "checkedAt": "2026-12-25T23:00:55.003946+00:00",
         "error": null
       },
       "nntaleb": {
         "ok": true,
         "posts": 9,
-        "checkedAt": "2026-12-25T21:15:45.906388+00:00",
+        "checkedAt": "2026-12-25T23:00:57.001337+00:00",
         "error": null
       },
       "tferriss": {
         "ok": true,
         "posts": 5,
-        "checkedAt": "2026-12-25T21:15:48.337321+00:00",
+        "checkedAt": "2026-12-25T23:00:58.404717+00:00",
         "error": null
       },
       "JohnPolomny": {
         "ok": true,
         "posts": 1,
-        "checkedAt": "2026-12-25T21:15:57.087856+00:00",
+        "checkedAt": "2026-12-25T23:01:00.434640+00:00",
         "error": null
       },
       "SantiagoAuFund": {
         "ok": true,
         "posts": 8,
-        "checkedAt": "2026-12-25T21:15:59.123680+00:00",
+        "checkedAt": "2026-12-25T23:01:02.516349+00:00",
         "error": null
       },
       "BarbarianCap": {
         "ok": true,
         "posts": 13,
-        "checkedAt": "2026-12-25T21:16:04.365999+00:00",
+        "checkedAt": "2026-12-25T23:01:03.695644+00:00",
         "error": null
       },
       "JoshYoung": {
         "ok": true,
         "posts": 8,
-        "checkedAt": "2026-12-25T21:16:09.760959+00:00",
+        "checkedAt": "2026-12-25T23:01:05.687441+00:00",
         "error": null
       },
       "wmiddelkoop": {
         "ok": true,
         "posts": 7,
-        "checkedAt": "2026-12-25T21:16:13.071731+00:00",
+        "checkedAt": "2026-12-25T23:01:06.852937+00:00",
         "error": null
       },
       "White_Rabbit_OG": {
-        "ok": false,
-        "posts": 0,
-        "checkedAt": "2026-12-25T21:16:28.510458+00:00",
-        "error": {
-          "code": "TimeoutError",
-          "detail": "Free provider unavailable"
-        }
+        "ok": true,
+        "posts": 13,
+        "checkedAt": "2026-12-25T23:01:07.966012+00:00",
+        "error": null
       },
       "colonelhomsi": {
         "ok": true,
         "posts": 10,
-        "checkedAt": "2026-12-25T21:16:35.025341+00:00",
+        "checkedAt": "2026-12-25T23:01:09.377569+00:00",
         "error": null
       },
       "HydroGraphInc": {
         "ok": true,
         "posts": 19,
-        "checkedAt": "2026-12-25T21:16:37.237080+00:00",
+        "checkedAt": "2026-12-25T23:01:11.426879+00:00",
         "error": null
       }
     },
-    "errors": [
-      "White_Rabbit_OG"
-    ],
-    "status": "partial"
+    "errors": [],
+    "status": "ok"
   },
-  "count": 11,
-  "accountsWithPosts": 11,
-  "fetchedAt": "2026-12-25T21:16:46.995490+00:00",
+  "count": 10,
+  "accountsWithPosts": 10,
+  "fetchedAt": "2026-12-25T23:01:21.092102+00:00",
   "windowHours": 24,
   "curation": "top12_engagement_no_economist",
-  "errors": [
-    "White_Rabbit_OG"
-  ],
+  "errors": [],
   "posts": [
     {
       "id": "2136331600355053870",
@@ -129,14 +122,14 @@
       "handle": "WatcherGuru",
       "createdAt": "2026-12-25T05:21:59+00:00",
       "createdAtMs": 1798176119000,
-      "likes": 8016,
-      "retweets": 731,
+      "likes": 8318,
+      "retweets": 749,
       "url": "https://x.com/WatcherGuru/status/2136331600355053870",
       "avatar": null,
       "slot": "engagement",
       "slot_order": 1,
-      "engagementScore": 8747,
-      "views": 535446,
+      "engagementScore": 9067,
+      "views": 613972,
       "media_url": "https://pbs.twimg.com/media/HaXGATmWkAAG6Hk.jpg?name=orig",
       "media_alt": "Attached post media"
     },
@@ -147,31 +140,47 @@
       "handle": "nntaleb",
       "createdAt": "2026-12-25T12:46:03+00:00",
       "createdAtMs": 1798202763000,
-      "likes": 1513,
-      "retweets": 143,
+      "likes": 1594,
+      "retweets": 146,
       "url": "https://x.com/nntaleb/status/2136443354091299076",
       "avatar": null,
       "slot": "engagement",
       "slot_order": 2,
-      "engagementScore": 1656,
-      "views": 55328
+      "engagementScore": 1740,
+      "views": 58511
     },
     {
-      "id": "2136218463387501036",
-      "text": "BREAKING: US new home sales dropped -11.1% in November, to an annualized rate of 562,000 units, the lowest since September 2022.\n\nThis marks the largest monthly decline since January 2026.\n\nAt the same time, October's initially reported +14.2% MoM increase to an annualized rate of 701,000 units, was revised down to +2.8%, to 632,000 units.\n\nSince June, US new home sales have fallen -17.4%, or -118,000 units.\n\nNovember's decline was driven by sales in the South, the largest home-selling region, which dropped -22.5%, to an annualized rate of 341,000 units, the 3rd-lowest since April 2020.\n\nThis also marks the region's largest monthly decline since July 2013.\n\nUS housing demand is weakening rapidly.",
-      "author": "KobeissiLetter",
-      "handle": "KobeissiLetter",
-      "createdAt": "2026-12-24T21:52:25+00:00",
-      "createdAtMs": 1798149145000,
-      "likes": 1324,
-      "retweets": 140,
-      "url": "https://x.com/KobeissiLetter/status/2136218463387501036",
+      "id": "2136545052755206296",
+      "text": "CIA Can Topple Foreign Gov'ts But Too Scared To Say \"Merry Christmas\" https://www.zerohedge.com/political/cia-can-topple-foreign-govts-too-scared-say-merry-christmas",
+      "author": "zerohedge",
+      "handle": "zerohedge",
+      "createdAt": "2026-12-25T19:30:10+00:00",
+      "createdAtMs": 1798227010000,
+      "likes": 781,
+      "retweets": 137,
+      "url": "https://x.com/zerohedge/status/2136545052755206296",
       "avatar": null,
       "slot": "engagement",
       "slot_order": 3,
-      "engagementScore": 1464,
-      "views": 183453,
-      "media_url": "https://pbs.twimg.com/media/HaUFxuIXwAAe-0F.jpg?name=orig",
+      "engagementScore": 918,
+      "views": 77853
+    },
+    {
+      "id": "2136534432320254425",
+      "text": "Gold and silver are experiencing a challenging year:\n\nGold prices are down -15.9% so far in 2026, on track for their worst annual performance since 2013.\n\nThis follows 3 consecutive yearly gains in 2023, 2024, and 2025, at +13.0%, +27.2%, and +65.2%, respectively.\n\nDuring the first 4 weeks of the year, gold prices surged +25.4%, through January 29th.\n\nSince then, gold prices are down -33.1%, trading near their lowest since September 2025.\n\nOver the same period, silver prices are down -63.9%, also trading near their lowest since September 2025.\n\nYear-to-date, silver prices are down -40.4%, on track for their worst annual performance since 1981.\n\nPrecious metals have experienced a much needed pullback.",
+      "author": "KobeissiLetter",
+      "handle": "KobeissiLetter",
+      "createdAt": "2026-12-25T18:47:58+00:00",
+      "createdAtMs": 1798224478000,
+      "likes": 739,
+      "retweets": 42,
+      "url": "https://x.com/KobeissiLetter/status/2136534432320254425",
+      "avatar": null,
+      "slot": "engagement",
+      "slot_order": 4,
+      "engagementScore": 781,
+      "views": 131953,
+      "media_url": "https://pbs.twimg.com/media/HaY5i7vWoAEx5Wv.jpg?name=orig",
       "media_alt": "Attached post media"
     },
     {
@@ -181,30 +190,14 @@
       "handle": "BarbarianCap",
       "createdAt": "2026-12-25T02:05:00+00:00",
       "createdAtMs": 1798164300000,
-      "likes": 649,
-      "retweets": 37,
+      "likes": 724,
+      "retweets": 46,
       "url": "https://x.com/BarbarianCap/status/2136282027817341183",
       "avatar": null,
       "slot": "engagement",
-      "slot_order": 4,
-      "engagementScore": 686,
-      "views": 13292
-    },
-    {
-      "id": "2136545052755206296",
-      "text": "CIA Can Topple Foreign Gov'ts But Too Scared To Say \"Merry Christmas\" https://www.zerohedge.com/political/cia-can-topple-foreign-govts-too-scared-say-merry-christmas",
-      "author": "zerohedge",
-      "handle": "zerohedge",
-      "createdAt": "2026-12-25T19:30:10+00:00",
-      "createdAtMs": 1798227010000,
-      "likes": 587,
-      "retweets": 97,
-      "url": "https://x.com/zerohedge/status/2136545052755206296",
-      "avatar": null,
-      "slot": "engagement",
       "slot_order": 5,
-      "engagementScore": 684,
-      "views": 62314
+      "engagementScore": 770,
+      "views": 15167
     },
     {
       "id": "2136364634131288485",
@@ -213,14 +206,14 @@
       "handle": "wmiddelkoop",
       "createdAt": "2026-12-25T07:33:15+00:00",
       "createdAtMs": 1798183995000,
-      "likes": 349,
-      "retweets": 27,
+      "likes": 367,
+      "retweets": 28,
       "url": "https://x.com/wmiddelkoop/status/2136364634131288485",
       "avatar": null,
       "slot": "engagement",
       "slot_order": 6,
-      "engagementScore": 376,
-      "views": 44293,
+      "engagementScore": 395,
+      "views": 46654,
       "media_url": "https://pbs.twimg.com/media/HaXkRFcWIAA85e5.jpg?name=orig",
       "media_alt": "Attached post media"
     },
@@ -231,14 +224,14 @@
       "handle": "SantiagoAuFund",
       "createdAt": "2026-12-25T01:23:43+00:00",
       "createdAtMs": 1798161823000,
-      "likes": 259,
+      "likes": 265,
       "retweets": 7,
       "url": "https://x.com/SantiagoAuFund/status/2136271639264501926",
       "avatar": null,
       "slot": "engagement",
       "slot_order": 7,
-      "engagementScore": 266,
-      "views": 21626
+      "engagementScore": 272,
+      "views": 22022
     },
     {
       "id": "2136317083449188432",
@@ -247,45 +240,30 @@
       "handle": "BambroughKevin",
       "createdAt": "2026-12-25T04:24:18+00:00",
       "createdAtMs": 1798172658000,
-      "likes": 228,
+      "likes": 237,
       "retweets": 0,
       "url": "https://x.com/BambroughKevin/status/2136317083449188432",
       "avatar": null,
       "slot": "engagement",
       "slot_order": 8,
-      "engagementScore": 228,
-      "views": 7935
+      "engagementScore": 237,
+      "views": 8251
     },
     {
-      "id": "2136210674116354063",
-      "text": "🚨#Russia's Rosatom expects the first of 4 x 1.2GW VVER-1200 reactors being built at #Türkiye's Akkuyu #Nuclear Power Plant to begin initial startup 'within days'⌛️ as the nation's first reactor readies for electricity generation🇹🇷⚛️⚡️🏗️👷🤠🐂 #Uranium 🌊🏄https://www.turkiyetoday.com/business/rosatom-sets-turkiyes-first-nuclear-reactor-for-physical-startup-within-days-3235183?s=1",
-      "author": "quakes99",
-      "handle": "quakes99",
-      "createdAt": "2026-12-24T21:21:28+00:00",
-      "createdAtMs": 1798147288000,
-      "likes": 52,
-      "retweets": 7,
-      "url": "https://x.com/quakes99/status/2136210674116354063",
+      "id": "2136573377292763403",
+      "text": "In the Kharkov metro, TCC are illegally arresting men to send them to the front!",
+      "author": "colonelhomsi",
+      "handle": "colonelhomsi",
+      "createdAt": "2026-12-25T21:22:43+00:00",
+      "createdAtMs": 1798233763000,
+      "likes": 12,
+      "retweets": 5,
+      "url": "https://x.com/colonelhomsi/status/2136573377292763403",
       "avatar": null,
       "slot": "engagement",
       "slot_order": 9,
-      "engagementScore": 59
-    },
-    {
-      "id": "2136261743387050415",
-      "text": "Christmas in Ukraine..",
-      "author": "colonelhomsi",
-      "handle": "colonelhomsi",
-      "createdAt": "2026-12-25T00:44:24+00:00",
-      "createdAtMs": 1798159464000,
-      "likes": 8,
-      "retweets": 2,
-      "url": "https://x.com/colonelhomsi/status/2136261743387050415",
-      "avatar": null,
-      "slot": "engagement",
-      "slot_order": 10,
-      "engagementScore": 10,
-      "views": 1383
+      "engagementScore": 17,
+      "views": 982
     },
     {
       "id": "2136503667712790575",
@@ -299,9 +277,9 @@
       "url": "https://x.com/JoshYoung/status/2136503667712790575",
       "avatar": null,
       "slot": "engagement",
-      "slot_order": 11,
+      "slot_order": 10,
       "engagementScore": 4,
-      "views": 1679,
+      "views": 1783,
       "media_url": "https://pbs.twimg.com/media/HaYsP9FXgAE_cAm.jpg",
       "media_alt": "Attached post media"
     }
