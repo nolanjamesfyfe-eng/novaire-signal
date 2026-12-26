@@ -1,365 +1,279 @@
 {
-  "ok": false,
-  "status": "failed",
+  "ok": true,
+  "status": "ok",
   "diagnostics": {
-    "attemptedAt": "2026-12-26T00:50:34.076417+00:00",
+    "attemptedAt": "2026-12-26T23:00:37.003258+00:00",
     "provider": "FxTwitter public (free)",
     "identity": null,
     "accountsRequested": 16,
-    "accountsSucceeded": 1,
+    "accountsSucceeded": 16,
     "sources": {
       "zerohedge": {
-        "ok": false,
-        "posts": 0,
-        "checkedAt": "2026-12-26T00:50:40.218764+00:00",
-        "error": {
-          "code": "HTTPError",
-          "detail": "Free provider unavailable"
-        }
+        "ok": true,
+        "posts": 16,
+        "checkedAt": "2026-12-26T23:00:37.259111+00:00",
+        "error": null
       },
       "KobeissiLetter": {
-        "ok": false,
-        "posts": 0,
-        "checkedAt": "2026-12-26T00:50:50.467644+00:00",
-        "error": {
-          "code": "HTTPError",
-          "detail": "Free provider unavailable"
-        }
+        "ok": true,
+        "posts": 17,
+        "checkedAt": "2026-12-26T23:00:37.714234+00:00",
+        "error": null
       },
       "BambroughKevin": {
-        "ok": false,
-        "posts": 0,
-        "checkedAt": "2026-12-26T00:51:04.829613+00:00",
-        "error": {
-          "code": "HTTPError",
-          "detail": "Free provider unavailable"
-        }
+        "ok": true,
+        "posts": 11,
+        "checkedAt": "2026-12-26T23:00:40.971639+00:00",
+        "error": null
       },
       "hkuppy": {
-        "ok": false,
-        "posts": 0,
-        "checkedAt": "2026-12-26T00:51:12.115656+00:00",
-        "error": {
-          "code": "HTTPError",
-          "detail": "Free provider unavailable"
-        }
+        "ok": true,
+        "posts": 10,
+        "checkedAt": "2026-12-26T23:00:43.012072+00:00",
+        "error": null
       },
       "quakes99": {
         "ok": true,
         "posts": 5,
-        "checkedAt": "2026-12-26T00:51:14.945476+00:00",
+        "checkedAt": "2026-12-26T23:00:46.626606+00:00",
         "error": null
       },
       "WatcherGuru": {
-        "ok": false,
-        "posts": 0,
-        "checkedAt": "2026-12-26T00:51:21.683296+00:00",
-        "error": {
-          "code": "HTTPError",
-          "detail": "Free provider unavailable"
-        }
+        "ok": true,
+        "posts": 13,
+        "checkedAt": "2026-12-26T23:00:47.077610+00:00",
+        "error": null
       },
       "nntaleb": {
-        "ok": false,
-        "posts": 0,
-        "checkedAt": "2026-12-26T00:51:30.404671+00:00",
-        "error": {
-          "code": "HTTPError",
-          "detail": "Free provider unavailable"
-        }
+        "ok": true,
+        "posts": 10,
+        "checkedAt": "2026-12-26T23:00:53.251589+00:00",
+        "error": null
       },
       "tferriss": {
-        "ok": false,
-        "posts": 0,
-        "checkedAt": "2026-12-26T00:51:37.592698+00:00",
-        "error": {
-          "code": "HTTPError",
-          "detail": "Free provider unavailable"
-        }
+        "ok": true,
+        "posts": 5,
+        "checkedAt": "2026-12-26T23:00:56.479126+00:00",
+        "error": null
       },
       "JohnPolomny": {
-        "ok": false,
-        "posts": 0,
-        "checkedAt": "2026-12-26T00:51:44.773589+00:00",
-        "error": {
-          "code": "HTTPError",
-          "detail": "Free provider unavailable"
-        }
+        "ok": true,
+        "posts": 1,
+        "checkedAt": "2026-12-26T23:00:58.831376+00:00",
+        "error": null
       },
       "SantiagoAuFund": {
-        "ok": false,
-        "posts": 0,
-        "checkedAt": "2026-12-26T00:51:51.336906+00:00",
-        "error": {
-          "code": "HTTPError",
-          "detail": "Free provider unavailable"
-        }
+        "ok": true,
+        "posts": 9,
+        "checkedAt": "2026-12-26T23:01:00.861994+00:00",
+        "error": null
       },
       "BarbarianCap": {
-        "ok": false,
-        "posts": 0,
-        "checkedAt": "2026-12-26T00:52:05.610200+00:00",
-        "error": {
-          "code": "HTTPError",
-          "detail": "Free provider unavailable"
-        }
+        "ok": true,
+        "posts": 9,
+        "checkedAt": "2026-12-26T23:01:05.021265+00:00",
+        "error": null
       },
       "JoshYoung": {
-        "ok": false,
-        "posts": 0,
-        "checkedAt": "2026-12-26T00:52:12.802391+00:00",
-        "error": {
-          "code": "HTTPError",
-          "detail": "Free provider unavailable"
-        }
+        "ok": true,
+        "posts": 10,
+        "checkedAt": "2026-12-26T23:01:07.005798+00:00",
+        "error": null
       },
       "wmiddelkoop": {
-        "ok": false,
-        "posts": 0,
-        "checkedAt": "2026-12-26T00:52:19.978858+00:00",
-        "error": {
-          "code": "HTTPError",
-          "detail": "Free provider unavailable"
-        }
+        "ok": true,
+        "posts": 10,
+        "checkedAt": "2026-12-26T23:01:08.647834+00:00",
+        "error": null
       },
       "White_Rabbit_OG": {
-        "ok": false,
-        "posts": 0,
-        "checkedAt": "2026-12-26T00:52:27.285722+00:00",
-        "error": {
-          "code": "HTTPError",
-          "detail": "Free provider unavailable"
-        }
+        "ok": true,
+        "posts": 13,
+        "checkedAt": "2026-12-26T23:01:11.809135+00:00",
+        "error": null
       },
       "colonelhomsi": {
-        "ok": false,
-        "posts": 0,
-        "checkedAt": "2026-12-26T00:52:38.100005+00:00",
-        "error": {
-          "code": "HTTPError",
-          "detail": "Free provider unavailable"
-        }
+        "ok": true,
+        "posts": 11,
+        "checkedAt": "2026-12-26T23:01:14.738555+00:00",
+        "error": null
       },
       "HydroGraphInc": {
-        "ok": false,
-        "posts": 0,
-        "checkedAt": "2026-12-26T00:52:48.812667+00:00",
-        "error": {
-          "code": "HTTPError",
-          "detail": "Free provider unavailable"
-        }
+        "ok": true,
+        "posts": 19,
+        "checkedAt": "2026-12-26T23:01:22.197839+00:00",
+        "error": null
       }
     },
-    "errors": [
-      "zerohedge",
-      "KobeissiLetter",
-      "BambroughKevin",
-      "hkuppy",
-      "WatcherGuru",
-      "nntaleb",
-      "tferriss",
-      "JohnPolomny",
-      "SantiagoAuFund",
-      "BarbarianCap",
-      "JoshYoung",
-      "wmiddelkoop",
-      "White_Rabbit_OG",
-      "colonelhomsi",
-      "HydroGraphInc"
-    ],
-    "status": "failed"
+    "errors": [],
+    "status": "ok"
   },
   "count": 10,
   "accountsWithPosts": 10,
-  "fetchedAt": "2026-12-25T23:01:21.092102+00:00",
+  "fetchedAt": "2026-12-26T23:01:32.126373+00:00",
   "windowHours": 24,
   "curation": "top12_engagement_no_economist",
-  "errors": [
-    "zerohedge",
-    "KobeissiLetter",
-    "BambroughKevin",
-    "hkuppy",
-    "WatcherGuru",
-    "nntaleb",
-    "tferriss",
-    "JohnPolomny",
-    "SantiagoAuFund",
-    "BarbarianCap",
-    "JoshYoung",
-    "wmiddelkoop",
-    "White_Rabbit_OG",
-    "colonelhomsi",
-    "HydroGraphInc"
-  ],
+  "errors": [],
   "posts": [
     {
-      "id": "2136331600355053870",
-      "text": "JUST IN: Elon Musk says AI will outperform all humans at everything in 2027.",
+      "id": "2136852555804348517",
+      "text": "JUST IN: 🇨🇳 Over 50 Chinese payment firms hit by AI cyberattack as hackers steal millions of yuan.",
       "author": "WatcherGuru",
       "handle": "WatcherGuru",
-      "createdAt": "2026-12-25T05:21:59+00:00",
-      "createdAtMs": 1798176119000,
-      "likes": 8318,
-      "retweets": 749,
-      "url": "https://x.com/WatcherGuru/status/2136331600355053870",
+      "createdAt": "2026-12-26T15:52:04+00:00",
+      "createdAtMs": 1798300324000,
+      "likes": 5473,
+      "retweets": 824,
+      "url": "https://x.com/WatcherGuru/status/2136852555804348517",
       "avatar": null,
       "slot": "engagement",
       "slot_order": 1,
-      "engagementScore": 9067,
-      "views": 613972,
-      "media_url": "https://pbs.twimg.com/media/HaXGATmWkAAG6Hk.jpg?name=orig",
-      "media_alt": "Attached post media"
+      "engagementScore": 6297,
+      "views": 525675
     },
     {
-      "id": "2136443354091299076",
-      "text": "Friends watching these Ziosociopaths uproot & destroy olive trees, don’t worry. When they're gone, so long as the land exists, the olive trees will grow back. All it takes is ten (patient) years.\n\nActually old trees may yield more but their oil is not > than younger ones.",
+      "id": "2136851686891073990",
+      "text": "From 1292 (fall of Acre) to 1936/1948, the Holy Land was the most peaceful part of the world.\n\nSo your theories of \"inherently violent Middle East\" is just hasbara. It doesn't take much to figure out who brought the violence!",
       "author": "nntaleb",
       "handle": "nntaleb",
-      "createdAt": "2026-12-25T12:46:03+00:00",
-      "createdAtMs": 1798202763000,
-      "likes": 1594,
-      "retweets": 146,
-      "url": "https://x.com/nntaleb/status/2136443354091299076",
+      "createdAt": "2026-12-26T15:48:37+00:00",
+      "createdAtMs": 1798300117000,
+      "likes": 3583,
+      "retweets": 649,
+      "url": "https://x.com/nntaleb/status/2136851686891073990",
       "avatar": null,
       "slot": "engagement",
       "slot_order": 2,
-      "engagementScore": 1740,
-      "views": 58511
+      "engagementScore": 4232,
+      "views": 137647
     },
     {
-      "id": "2136545052755206296",
-      "text": "CIA Can Topple Foreign Gov'ts But Too Scared To Say \"Merry Christmas\" https://www.zerohedge.com/political/cia-can-topple-foreign-govts-too-scared-say-merry-christmas",
-      "author": "zerohedge",
-      "handle": "zerohedge",
-      "createdAt": "2026-12-25T19:30:10+00:00",
-      "createdAtMs": 1798227010000,
-      "likes": 781,
-      "retweets": 137,
-      "url": "https://x.com/zerohedge/status/2136545052755206296",
+      "id": "2136888333326266739",
+      "text": "BREAKING: The US has deployed more than a dozen military refueling tankers to Florida as President Trump weighs “military action” against Cuba, per the Miami Herald.\n\nMeanwhile, Cuba has reportedly intensified its military defense preparations over the last 48 hours.\n\nThe Pentagon has not confirmed the purpose of the deployment.",
+      "author": "KobeissiLetter",
+      "handle": "KobeissiLetter",
+      "createdAt": "2026-12-26T18:14:14+00:00",
+      "createdAtMs": 1798308854000,
+      "likes": 2980,
+      "retweets": 221,
+      "url": "https://x.com/KobeissiLetter/status/2136888333326266739",
       "avatar": null,
       "slot": "engagement",
       "slot_order": 3,
-      "engagementScore": 918,
-      "views": 77853
+      "engagementScore": 3201,
+      "views": 326420
     },
     {
-      "id": "2136534432320254425",
-      "text": "Gold and silver are experiencing a challenging year:\n\nGold prices are down -15.9% so far in 2026, on track for their worst annual performance since 2013.\n\nThis follows 3 consecutive yearly gains in 2023, 2024, and 2025, at +13.0%, +27.2%, and +65.2%, respectively.\n\nDuring the first 4 weeks of the year, gold prices surged +25.4%, through January 29th.\n\nSince then, gold prices are down -33.1%, trading near their lowest since September 2025.\n\nOver the same period, silver prices are down -63.9%, also trading near their lowest since September 2025.\n\nYear-to-date, silver prices are down -40.4%, on track for their worst annual performance since 1981.\n\nPrecious metals have experienced a much needed pullback.",
-      "author": "KobeissiLetter",
-      "handle": "KobeissiLetter",
-      "createdAt": "2026-12-25T18:47:58+00:00",
-      "createdAtMs": 1798224478000,
-      "likes": 739,
-      "retweets": 42,
-      "url": "https://x.com/KobeissiLetter/status/2136534432320254425",
+      "id": "2136624165788471569",
+      "text": "Before you make fun of a kid for believing in Santa, just remember grown adults believed there would be an oil super glut this year.",
+      "author": "JoshYoung",
+      "handle": "JoshYoung",
+      "createdAt": "2026-12-26T00:44:32+00:00",
+      "createdAtMs": 1798245872000,
+      "likes": 514,
+      "retweets": 27,
+      "url": "https://x.com/JoshYoung/status/2136624165788471569",
       "avatar": null,
       "slot": "engagement",
       "slot_order": 4,
-      "engagementScore": 781,
-      "views": 131953,
-      "media_url": "https://pbs.twimg.com/media/HaY5i7vWoAEx5Wv.jpg?name=orig",
-      "media_alt": "Attached post media"
+      "engagementScore": 541,
+      "views": 52419
     },
     {
-      "id": "2136282027817341183",
-      "text": "Third world corruption levels \nTaxation in NY is not just confiscatory, it is literally theft",
-      "author": "BarbarianCap",
-      "handle": "BarbarianCap",
-      "createdAt": "2026-12-25T02:05:00+00:00",
-      "createdAtMs": 1798164300000,
-      "likes": 724,
-      "retweets": 46,
-      "url": "https://x.com/BarbarianCap/status/2136282027817341183",
+      "id": "2136862222181662829",
+      "text": "Mamdani Promised A Rent Freeze, These New Yorkers Got A 30% Hike https://www.zerohedge.com/political/mamdani-promised-rent-freeze-these-new-yorkers-got-30-hike",
+      "author": "zerohedge",
+      "handle": "zerohedge",
+      "createdAt": "2026-12-26T16:30:29+00:00",
+      "createdAtMs": 1798302629000,
+      "likes": 413,
+      "retweets": 70,
+      "url": "https://x.com/zerohedge/status/2136862222181662829",
       "avatar": null,
       "slot": "engagement",
       "slot_order": 5,
-      "engagementScore": 770,
-      "views": 15167
+      "engagementScore": 483,
+      "views": 74715
     },
     {
-      "id": "2136364634131288485",
-      "text": "Bitcoin: Buy under $35k",
-      "author": "wmiddelkoop",
-      "handle": "wmiddelkoop",
-      "createdAt": "2026-12-25T07:33:15+00:00",
-      "createdAtMs": 1798183995000,
-      "likes": 367,
-      "retweets": 28,
-      "url": "https://x.com/wmiddelkoop/status/2136364634131288485",
+      "id": "2136831002085646517",
+      "text": "Grandpa destroyed TCC with a shovel in the Rivne region!",
+      "author": "colonelhomsi",
+      "handle": "colonelhomsi",
+      "createdAt": "2026-12-26T14:26:25+00:00",
+      "createdAtMs": 1798295185000,
+      "likes": 300,
+      "retweets": 60,
+      "url": "https://x.com/colonelhomsi/status/2136831002085646517",
       "avatar": null,
       "slot": "engagement",
       "slot_order": 6,
-      "engagementScore": 395,
-      "views": 46654,
-      "media_url": "https://pbs.twimg.com/media/HaXkRFcWIAA85e5.jpg?name=orig",
-      "media_alt": "Attached post media"
+      "engagementScore": 360,
+      "views": 5482
     },
     {
-      "id": "2136271639264501926",
-      "text": "Weird that Turkey would get rid of Russian weapons systems in order to get American weapons systems.  Very weird.",
+      "id": "2136829569944662358",
+      "text": "Getting ready to fly through the Bermuda Triangle with simultaneous Special Operations activities taking place off the left wing. \nWish me luck. ✌️😆",
       "author": "SantiagoAuFund",
       "handle": "SantiagoAuFund",
-      "createdAt": "2026-12-25T01:23:43+00:00",
-      "createdAtMs": 1798161823000,
-      "likes": 265,
-      "retweets": 7,
-      "url": "https://x.com/SantiagoAuFund/status/2136271639264501926",
+      "createdAt": "2026-12-26T14:20:44+00:00",
+      "createdAtMs": 1798294844000,
+      "likes": 303,
+      "retweets": 4,
+      "url": "https://x.com/SantiagoAuFund/status/2136829569944662358",
       "avatar": null,
       "slot": "engagement",
       "slot_order": 7,
-      "engagementScore": 272,
-      "views": 22022
+      "engagementScore": 307,
+      "views": 17349
     },
     {
-      "id": "2136317083449188432",
-      "text": "Because of the amount of crude abusive replies and insults frequently on X,  I’ve set up my Grok bot AI assistant to automatically block crude or insulting comments. \n\nEvery hour, it checks replies to my posts and quote reposts of them. If a comment is clearly crude or insulting, it blocks that account. \n\nOrdinary disagreement and criticism aren't blocked. Once a month it sends me the list of who was blocked and why, so I can undo any block I disagree with.\n\nMerry Christmas and Happy Holidays. \n\nHoping this feature results in a more peaceful 2027",
-      "author": "BambroughKevin",
-      "handle": "BambroughKevin",
-      "createdAt": "2026-12-25T04:24:18+00:00",
-      "createdAtMs": 1798172658000,
-      "likes": 237,
-      "retweets": 0,
-      "url": "https://x.com/BambroughKevin/status/2136317083449188432",
+      "id": "2136770967984824444",
+      "text": "Remember, China warned the US not to take military action against Cuba?!",
+      "author": "wmiddelkoop",
+      "handle": "wmiddelkoop",
+      "createdAt": "2026-12-26T10:27:52+00:00",
+      "createdAtMs": 1798280872000,
+      "likes": 125,
+      "retweets": 15,
+      "url": "https://x.com/wmiddelkoop/status/2136770967984824444",
       "avatar": null,
       "slot": "engagement",
       "slot_order": 8,
-      "engagementScore": 237,
-      "views": 8251
+      "engagementScore": 140,
+      "views": 16096
     },
     {
-      "id": "2136573377292763403",
-      "text": "In the Kharkov metro, TCC are illegally arresting men to send them to the front!",
-      "author": "colonelhomsi",
-      "handle": "colonelhomsi",
-      "createdAt": "2026-12-25T21:22:43+00:00",
-      "createdAtMs": 1798233763000,
-      "likes": 12,
-      "retweets": 5,
-      "url": "https://x.com/colonelhomsi/status/2136573377292763403",
+      "id": "2136828148935520398",
+      "text": "it's peak cringe \n\nWhy Oversharing on LinkedIn Has Become a Career Strategy \nhttps://www.bloomberg.com/news/articles/2026-12-22/linkedin-etiquette-why-we-don-t-get-the-rules-of-workplace-manners",
+      "author": "BarbarianCap",
+      "handle": "BarbarianCap",
+      "createdAt": "2026-12-26T14:15:05+00:00",
+      "createdAtMs": 1798294505000,
+      "likes": 29,
+      "retweets": 0,
+      "url": "https://x.com/BarbarianCap/status/2136828148935520398",
       "avatar": null,
       "slot": "engagement",
       "slot_order": 9,
-      "engagementScore": 17,
-      "views": 982
+      "engagementScore": 29,
+      "views": 2617
     },
     {
-      "id": "2136503667712790575",
-      "text": "Collectivists came for Santa!",
-      "author": "JoshYoung",
-      "handle": "JoshYoung",
-      "createdAt": "2026-12-25T16:45:43+00:00",
-      "createdAtMs": 1798217143000,
-      "likes": 3,
-      "retweets": 1,
-      "url": "https://x.com/JoshYoung/status/2136503667712790575",
+      "id": "2136922040452202865",
+      "text": "Cells are conscious and collaborative to engage in more complex information processing.\n\nWe are biological pattern recognition systems",
+      "author": "BambroughKevin",
+      "handle": "BambroughKevin",
+      "createdAt": "2026-12-26T20:28:11+00:00",
+      "createdAtMs": 1798316891000,
+      "likes": 10,
+      "retweets": 0,
+      "url": "https://x.com/BambroughKevin/status/2136922040452202865",
       "avatar": null,
       "slot": "engagement",
       "slot_order": 10,
-      "engagementScore": 4,
-      "views": 1783,
-      "media_url": "https://pbs.twimg.com/media/HaYsP9FXgAE_cAm.jpg",
-      "media_alt": "Attached post media"
+      "engagementScore": 10,
+      "views": 2543
     }
-  ],
-  "error": "FxTwitter public (free) HTTPError: Free provider unavailable"
+  ]
 }
