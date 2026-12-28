@@ -1,23 +1,11 @@
 {
-  "as_of": "2026-12-21",
+  "as_of": "2026-12-28",
   "items": {
     "HG.CN": {
-      "title": "No newer material issuer release verified; HydroGraph last broke ground on its Bellville manufacturing facility, targeting first-half 2027 opening",
-      "published": "2026-12-03T00:00:00Z",
+      "title": "HydroGraph joined a working group supporting development of a U.S. Graphene Innovation Center",
+      "published": "2026-12-16T00:00:00Z",
       "source": "HydroGraph Clean Power",
       "url": "https://hydrograph.com/newswire/"
-    },
-    "GLO.TO": {
-      "title": "No newer material issuer release verified; Global Atomic last said a November Niger visit advanced outstanding U.S. development-finance conditions for Dasa",
-      "published": "2026-12-02T22:15:00Z",
-      "source": "Global Atomic / CNW",
-      "url": "https://www.newswire.ca/news/global-atomic-corporation/"
-    },
-    "BNNLF": {
-      "title": "Bannerman announced a strategic earn-in investment in Atha Basin Discovery Corp.; a later substantial-holder filing was not an operating catalyst",
-      "published": "2026-12-16T06:14:00Z",
-      "source": "Bannerman Energy / ASX announcements",
-      "url": "https://investors.bannermanenergy.com/announcements"
     },
     "DML.TO": {
       "title": "No newer material issuer release verified; Denison last reported Phoenix ISR construction was 24% complete after the first full-scale construction quarter",
@@ -25,8 +13,20 @@
       "source": "Denison Mines",
       "url": "https://denisonmines.com/news/denison-reports-financial-and-operational-results-122851/"
     },
+    "GLO.TO": {
+      "title": "No newer material issuer release verified; Global Atomic last said a November Niger visit advanced outstanding U.S. development-finance conditions for Dasa",
+      "published": "2026-12-02T22:15:00Z",
+      "source": "Global Atomic / CNW",
+      "url": "https://www.newswire.ca/news-releases/global-atomic-executives-conclude-positive-visit-to-niger-805030789.html"
+    },
+    "BNNLF": {
+      "title": "Bannerman announced a strategic earn-in investment in Atha Basin Discovery Corp.; December 23 securities notices were not operating catalysts",
+      "published": "2026-12-16T06:14:00Z",
+      "source": "Bannerman Energy / ASX announcements",
+      "url": "https://investors.bannermanenergy.com/announcements"
+    },
     "FVL.TO": {
-      "title": "Freegold reported 6.43 g/t gold over 17 m and 14.58 g/t over 18.3 m at Golden Summit",
+      "title": "No newer material issuer release verified; Freegold last reported 6.43 g/t gold over 17 m and 14.58 g/t over 18.3 m at Golden Summit",
       "published": "2026-12-16T00:00:00Z",
       "source": "Freegold Limited",
       "url": "https://freegoldventures.com/news/"
