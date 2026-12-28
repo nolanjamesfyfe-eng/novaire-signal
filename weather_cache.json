@@ -5,15 +5,15 @@
     "lat": 13.7563,
     "lon": 100.5018,
     "tz_offset": 7,
-    "temp": 23.2,
-    "high": 29.3,
-    "low": 20.7,
-    "humidity": 49,
+    "temp": 21.2,
+    "high": 31.0,
+    "low": 20.2,
+    "humidity": 69,
     "condition": "Overcast ☁️",
-    "aqi": 60,
+    "aqi": 78,
     "aqi_label": "Moderate",
     "ok": true,
-    "cached_at": "2026-12-28T02:02:56.248157+00:00"
+    "cached_at": "2026-12-28T21:15:07.560004+00:00"
   },
   "Edmonton": {
     "name": "Edmonton",
@@ -21,15 +21,15 @@
     "lat": 53.5461,
     "lon": -113.4938,
     "tz_offset": -6,
-    "temp": -3.3,
-    "high": 1.4,
-    "low": -6.8,
-    "humidity": 68,
-    "condition": "Partly Cloudy ⛅",
-    "aqi": 27,
+    "temp": 0.4,
+    "high": 0.5,
+    "low": -5.5,
+    "humidity": 67,
+    "condition": "Overcast ☁️",
+    "aqi": 25,
     "aqi_label": "Good",
     "ok": true,
-    "cached_at": "2026-12-28T02:02:56.589524+00:00"
+    "cached_at": "2026-12-28T21:15:07.901162+00:00"
   },
   "Medellín": {
     "name": "Medellín",
@@ -37,15 +37,15 @@
     "lat": 6.2442,
     "lon": -75.5812,
     "tz_offset": -5,
-    "temp": 20.0,
-    "high": 28.6,
-    "low": 18.1,
-    "humidity": 97,
-    "condition": "Partly Cloudy ⛅",
-    "aqi": 68,
+    "temp": 22.6,
+    "high": 28.7,
+    "low": 19.0,
+    "humidity": 87,
+    "condition": "Heavy Drizzle 🌧",
+    "aqi": 67,
     "aqi_label": "Moderate",
     "ok": true,
-    "cached_at": "2026-12-28T02:02:56.929989+00:00"
+    "cached_at": "2026-12-28T21:15:08.242640+00:00"
   },
   "Montevideo": {
     "name": "Montevideo",
@@ -53,14 +53,14 @@
     "lat": -34.9011,
     "lon": -56.1645,
     "tz_offset": -3,
-    "temp": 19.5,
-    "high": 22.9,
-    "low": 19.0,
-    "humidity": 66,
+    "temp": 25.8,
+    "high": 26.0,
+    "low": 14.9,
+    "humidity": 56,
     "condition": "Clear Sky ☀️",
-    "aqi": 46,
+    "aqi": 48,
     "aqi_label": "Good",
     "ok": true,
-    "cached_at": "2026-12-28T02:02:57.270739+00:00"
+    "cached_at": "2026-12-28T21:15:08.582900+00:00"
   }
 }

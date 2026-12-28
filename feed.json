@@ -1,232 +1,322 @@
 {
   "ok": true,
-  "status": "partial",
+  "status": "ok",
   "diagnostics": {
-    "attemptedAt": "2026-12-28T02:03:16.315442+00:00",
+    "attemptedAt": "2026-12-28T21:15:30.840409+00:00",
     "provider": "FxTwitter public (free)",
     "identity": null,
     "accountsRequested": 16,
-    "accountsSucceeded": 7,
+    "accountsSucceeded": 16,
     "sources": {
       "zerohedge": {
-        "ok": false,
-        "posts": 0,
-        "checkedAt": "2026-12-28T02:03:22.675904+00:00",
-        "error": {
-          "code": "HTTPError",
-          "detail": "Free provider unavailable"
-        }
+        "ok": true,
+        "posts": 18,
+        "checkedAt": "2026-12-28T21:15:33.274875+00:00",
+        "error": null
       },
       "KobeissiLetter": {
-        "ok": false,
-        "posts": 0,
-        "checkedAt": "2026-12-28T02:03:29.876034+00:00",
-        "error": {
-          "code": "HTTPError",
-          "detail": "Free provider unavailable"
-        }
+        "ok": true,
+        "posts": 19,
+        "checkedAt": "2026-12-28T21:15:35.645042+00:00",
+        "error": null
       },
       "BambroughKevin": {
         "ok": true,
         "posts": 10,
-        "checkedAt": "2026-12-28T02:03:36.826383+00:00",
+        "checkedAt": "2026-12-28T21:15:38.848991+00:00",
         "error": null
       },
       "hkuppy": {
         "ok": true,
         "posts": 10,
-        "checkedAt": "2026-12-28T02:03:40.332884+00:00",
+        "checkedAt": "2026-12-28T21:15:39.953543+00:00",
         "error": null
       },
       "quakes99": {
-        "ok": false,
-        "posts": 0,
-        "checkedAt": "2026-12-28T02:03:47.457389+00:00",
-        "error": {
-          "code": "HTTPError",
-          "detail": "Free provider unavailable"
-        }
+        "ok": true,
+        "posts": 7,
+        "checkedAt": "2026-12-28T21:15:43.295883+00:00",
+        "error": null
       },
       "WatcherGuru": {
         "ok": true,
-        "posts": 14,
-        "checkedAt": "2026-12-28T02:03:53.086910+00:00",
+        "posts": 15,
+        "checkedAt": "2026-12-28T21:15:43.747886+00:00",
         "error": null
       },
       "nntaleb": {
         "ok": true,
-        "posts": 12,
-        "checkedAt": "2026-12-28T02:03:55.494767+00:00",
+        "posts": 11,
+        "checkedAt": "2026-12-28T21:15:47.035142+00:00",
         "error": null
       },
       "tferriss": {
         "ok": true,
         "posts": 5,
-        "checkedAt": "2026-12-28T02:03:55.961387+00:00",
+        "checkedAt": "2026-12-28T21:15:52.379607+00:00",
         "error": null
       },
       "JohnPolomny": {
-        "ok": false,
-        "posts": 0,
-        "checkedAt": "2026-12-28T02:04:11.400845+00:00",
-        "error": {
-          "code": "TimeoutError",
-          "detail": "Free provider unavailable"
-        }
+        "ok": true,
+        "posts": 2,
+        "checkedAt": "2026-12-28T21:15:54.621971+00:00",
+        "error": null
       },
       "SantiagoAuFund": {
-        "ok": false,
-        "posts": 0,
-        "checkedAt": "2026-12-28T02:04:22.181825+00:00",
-        "error": {
-          "code": "HTTPError",
-          "detail": "Free provider unavailable"
-        }
+        "ok": true,
+        "posts": 11,
+        "checkedAt": "2026-12-28T21:15:56.723213+00:00",
+        "error": null
       },
       "BarbarianCap": {
-        "ok": false,
-        "posts": 0,
-        "checkedAt": "2026-12-28T02:04:28.915913+00:00",
-        "error": {
-          "code": "HTTPError",
-          "detail": "Free provider unavailable"
-        }
+        "ok": true,
+        "posts": 16,
+        "checkedAt": "2026-12-28T21:15:59.382557+00:00",
+        "error": null
       },
       "JoshYoung": {
-        "ok": false,
-        "posts": 0,
-        "checkedAt": "2026-12-28T02:04:36.111087+00:00",
-        "error": {
-          "code": "HTTPError",
-          "detail": "Free provider unavailable"
-        }
+        "ok": true,
+        "posts": 9,
+        "checkedAt": "2026-12-28T21:16:02.065918+00:00",
+        "error": null
       },
       "wmiddelkoop": {
-        "ok": false,
-        "posts": 0,
-        "checkedAt": "2026-12-28T02:04:42.789997+00:00",
-        "error": {
-          "code": "HTTPError",
-          "detail": "Free provider unavailable"
-        }
+        "ok": true,
+        "posts": 14,
+        "checkedAt": "2026-12-28T21:16:05.125197+00:00",
+        "error": null
       },
       "White_Rabbit_OG": {
-        "ok": false,
-        "posts": 0,
-        "checkedAt": "2026-12-28T02:04:50.046395+00:00",
-        "error": {
-          "code": "HTTPError",
-          "detail": "Free provider unavailable"
-        }
+        "ok": true,
+        "posts": 13,
+        "checkedAt": "2026-12-28T21:16:06.906966+00:00",
+        "error": null
       },
       "colonelhomsi": {
         "ok": true,
-        "posts": 10,
-        "checkedAt": "2026-12-28T02:04:56.783266+00:00",
+        "posts": 12,
+        "checkedAt": "2026-12-28T21:16:07.991021+00:00",
         "error": null
       },
       "HydroGraphInc": {
         "ok": true,
         "posts": 19,
-        "checkedAt": "2026-12-28T02:04:59.055710+00:00",
+        "checkedAt": "2026-12-28T21:16:09.818467+00:00",
         "error": null
       }
     },
-    "errors": [
-      "zerohedge",
-      "KobeissiLetter",
-      "quakes99",
-      "JohnPolomny",
-      "SantiagoAuFund",
-      "BarbarianCap",
-      "JoshYoung",
-      "wmiddelkoop",
-      "White_Rabbit_OG"
-    ],
-    "status": "partial"
+    "errors": [],
+    "status": "ok"
   },
-  "count": 4,
-  "accountsWithPosts": 4,
-  "fetchedAt": "2026-12-28T02:05:03.201290+00:00",
+  "count": 12,
+  "accountsWithPosts": 12,
+  "fetchedAt": "2026-12-28T21:16:21.710139+00:00",
   "windowHours": 24,
   "curation": "top12_engagement_no_economist",
-  "errors": [
-    "zerohedge",
-    "KobeissiLetter",
-    "quakes99",
-    "JohnPolomny",
-    "SantiagoAuFund",
-    "BarbarianCap",
-    "JoshYoung",
-    "wmiddelkoop",
-    "White_Rabbit_OG"
-  ],
+  "errors": [],
   "posts": [
     {
-      "id": "2137248000909148651",
-      "text": "JUST IN: 🇺🇸🇸🇴 President Trump announces executive order to ban money transfers from US to Somalia.",
+      "id": "2137448618206310877",
+      "text": "JUST IN: 🇺🇸🇨🇺 Bitcoin falls under $48,000 after President Trump announces US military strike on Cuba.",
       "author": "WatcherGuru",
       "handle": "WatcherGuru",
-      "createdAt": "2026-12-27T18:03:26+00:00",
-      "createdAtMs": 1798394606000,
-      "likes": 8014,
-      "retweets": 491,
-      "url": "https://x.com/WatcherGuru/status/2137248000909148651",
+      "createdAt": "2026-12-28T07:20:37+00:00",
+      "createdAtMs": 1798442437000,
+      "likes": 6917,
+      "retweets": 760,
+      "url": "https://x.com/WatcherGuru/status/2137448618206310877",
       "avatar": null,
       "slot": "engagement",
       "slot_order": 1,
-      "engagementScore": 8505,
-      "views": 426389
-    },
-    {
-      "id": "2137178156154982451",
-      "text": "I will boast that, as with Epstein,  I figured out that Montefiore @simonmontefiore  was a fraud long before it became common knowledge!",
-      "author": "nntaleb",
-      "handle": "nntaleb",
-      "createdAt": "2026-12-27T13:25:53+00:00",
-      "createdAtMs": 1798377953000,
-      "likes": 865,
-      "retweets": 123,
-      "url": "https://x.com/nntaleb/status/2137178156154982451",
-      "avatar": null,
-      "slot": "engagement",
-      "slot_order": 2,
-      "engagementScore": 988,
-      "views": 64217
-    },
-    {
-      "id": "2137122005703090327",
-      "text": "Russian army has liberated Lyman in the DPR..",
-      "author": "colonelhomsi",
-      "handle": "colonelhomsi",
-      "createdAt": "2026-12-27T09:42:46+00:00",
-      "createdAtMs": 1798364566000,
-      "likes": 458,
-      "retweets": 40,
-      "url": "https://x.com/colonelhomsi/status/2137122005703090327",
-      "avatar": null,
-      "slot": "engagement",
-      "slot_order": 3,
-      "engagementScore": 498,
-      "views": 12942,
-      "media_url": "https://pbs.twimg.com/media/HaiVH3MW8AAW_TY.jpg?name=orig",
+      "engagementScore": 7677,
+      "views": 564917,
+      "media_url": "https://pbs.twimg.com/media/Ham-MJ_XYAE2DaR.jpg?name=orig",
       "media_alt": "Attached post media"
     },
     {
-      "id": "2137193648726962183",
-      "text": "I hear a lot of comments like this when I speak with senior executives who cannot find skilled labor. Wages are about to go nutty in the trades. Everyone is getting desperate, especially as older guys keep retiring. \n\nIf you’re thinking about going to a traditional college, go and learn a trade instead…",
-      "author": "hkuppy",
-      "handle": "hkuppy",
-      "createdAt": "2026-12-27T14:27:27+00:00",
-      "createdAtMs": 1798381647000,
-      "likes": 402,
-      "retweets": 20,
-      "url": "https://x.com/hkuppy/status/2137193648726962183",
+      "id": "2137572063263039555",
+      "text": "BREAKING: US oil prices fall below $80/barrel after US strikes on Cuba.\n\nThis puts oil prices down -33% since the Iran War's peak.",
+      "author": "KobeissiLetter",
+      "handle": "KobeissiLetter",
+      "createdAt": "2026-12-28T15:31:08+00:00",
+      "createdAtMs": 1798471868000,
+      "likes": 6166,
+      "retweets": 706,
+      "url": "https://x.com/KobeissiLetter/status/2137572063263039555",
+      "avatar": null,
+      "slot": "engagement",
+      "slot_order": 2,
+      "engagementScore": 6872,
+      "views": 384666,
+      "media_url": "https://pbs.twimg.com/media/HaouIEKWIAApIDY.png?name=orig",
+      "media_alt": "Attached post media"
+    },
+    {
+      "id": "2137577214061203583",
+      "text": "CUBA\n\nIsocrates’ rule: A large and powerful nation should treat a smaller and weaker one as it would wish to be treated if the roles were reversed.\n\nWhat holds for individuals (inside a nation) must hold fractally for nations.\n\n(Chapter on the Silver Rule in Skin in the Game)",
+      "author": "nntaleb",
+      "handle": "nntaleb",
+      "createdAt": "2026-12-28T15:51:36+00:00",
+      "createdAtMs": 1798473096000,
+      "likes": 2654,
+      "retweets": 313,
+      "url": "https://x.com/nntaleb/status/2137577214061203583",
+      "avatar": null,
+      "slot": "engagement",
+      "slot_order": 3,
+      "engagementScore": 2967,
+      "views": 127637
+    },
+    {
+      "id": "2137623971411513768",
+      "text": "Trump on Macron's criticism of Cuba strike: \"Emmanuel Macron, soon to be the former President of France, which has absolutely nothing to do with Cuba, and never will, was against the strike. Why would France care about something we're doing with respect to important United States Interests, in this case, 90 miles from our Border? Emmanuel should focus on the French Revolution, which seems to be taking place as we speak, not Cuba, where Cuban Americans, and Hispanics of all kinds, are dancing with joy in the streets of Miami — as they should be\"",
+      "author": "zerohedge",
+      "handle": "zerohedge",
+      "createdAt": "2026-12-28T18:57:24+00:00",
+      "createdAtMs": 1798484244000,
+      "likes": 816,
+      "retweets": 74,
+      "url": "https://x.com/zerohedge/status/2137623971411513768",
       "avatar": null,
       "slot": "engagement",
       "slot_order": 4,
-      "engagementScore": 422,
-      "views": 32654
+      "engagementScore": 890,
+      "views": 81447,
+      "media_url": "https://pbs.twimg.com/media/HapdUVLXgAA0Mpz.png?name=orig",
+      "media_alt": "Attached post media"
+    },
+    {
+      "id": "2137644851780857901",
+      "text": "Of course Cuba is not about the US being in imminent danger from Havana. It’s about the U.S. reasserting its political and economic dominance in the western hemisphere, continuing to remove Chinese & Russian influence from its backyard, while shoring up needed resources for new supply chains in order to remain the dominant power on the global stage. Anyone paying attention knows this.  And regardless of whether this is right or if it’s wrong, and despite all the comments and appeals to international law by foreign leaders, there is nothing any other country is going to do about it. That’s the simple reality of it.",
+      "author": "SantiagoAuFund",
+      "handle": "SantiagoAuFund",
+      "createdAt": "2026-12-28T20:20:22+00:00",
+      "createdAtMs": 1798489222000,
+      "likes": 513,
+      "retweets": 63,
+      "url": "https://x.com/SantiagoAuFund/status/2137644851780857901",
+      "avatar": null,
+      "slot": "engagement",
+      "slot_order": 5,
+      "engagementScore": 576,
+      "views": 13471
+    },
+    {
+      "id": "2137441281051631891",
+      "text": "‘ Bitcoin sits at the extreme end of the liquidity spectrum. It is the purest ‘liquidity sponge’, the asset that absorbs surplus balance-sheet capacity first and is forced to release it first when the pool contracts. The traditional four-year halving cycle has so far tracked historical timing, yet the amplitude and character of the recent decline are being driven more by the 65-month global liquidity downswing than by the mechanical reduction in new issuance. With this downswing projected to trough around the second quarter of 2027, Bitcoin is positioned as both the earliest casualty of the current liquidity bust and the earliest beneficiary of the subsequent rebound. A final washout toward the mid-$30,000s remains possible before the next hard-asset surge. \nOnce the liquidity cycle turns and policymakers respond to the debt-maturity wall with renewed monetization, the same debasement impulse that supports gold and strategic metals is expected to re-accelerate Bitcoin’\n\nhttps://wmiddelkoop.substack.com/p/from-boom-to-bust-3?r=mo1r&utm_medium=ios&shareImageVariant=template_none",
+      "author": "wmiddelkoop",
+      "handle": "wmiddelkoop",
+      "createdAt": "2026-12-28T06:51:27+00:00",
+      "createdAtMs": 1798440687000,
+      "likes": 242,
+      "retweets": 25,
+      "url": "https://x.com/wmiddelkoop/status/2137441281051631891",
+      "avatar": null,
+      "slot": "engagement",
+      "slot_order": 6,
+      "engagementScore": 267
+    },
+    {
+      "id": "2137587540530266334",
+      "text": "Sorta worried that our AI won’t recognize an ox-pulled gun platform as a threat to aircraft…",
+      "author": "hkuppy",
+      "handle": "hkuppy",
+      "createdAt": "2026-12-28T16:32:38+00:00",
+      "createdAtMs": 1798475558000,
+      "likes": 166,
+      "retweets": 9,
+      "url": "https://x.com/hkuppy/status/2137587540530266334",
+      "avatar": null,
+      "slot": "engagement",
+      "slot_order": 7,
+      "engagementScore": 175,
+      "views": 17401
+    },
+    {
+      "id": "2137531438954164340",
+      "text": "Natural gas -8%",
+      "author": "JoshYoung",
+      "handle": "JoshYoung",
+      "createdAt": "2026-12-28T12:49:43+00:00",
+      "createdAtMs": 1798462183000,
+      "likes": 159,
+      "retweets": 5,
+      "url": "https://x.com/JoshYoung/status/2137531438954164340",
+      "avatar": null,
+      "slot": "engagement",
+      "slot_order": 8,
+      "engagementScore": 164,
+      "views": 10654,
+      "media_url": "https://pbs.twimg.com/media/HaoJhAkWgAAUCuB.jpg?name=orig",
+      "media_alt": "Attached post media"
+    },
+    {
+      "id": "2137576156823957787",
+      "text": "And Americans still don't think we live in an empire?\n\nCongress should convene and remove President Trump from office immediately. But that will not happen. \n\nThere was no imminent threat from Cuba, and we just decided to attack without making a case. \n\nWhen you come at me for being weak and a communist sympathizer, understand that allowing imperial Presidencies goes both ways. \n\nThe US is a failed state.",
+      "author": "JohnPolomny",
+      "handle": "JohnPolomny",
+      "createdAt": "2026-12-28T15:47:24+00:00",
+      "createdAtMs": 1798472844000,
+      "likes": 60,
+      "retweets": 6,
+      "url": "https://x.com/JohnPolomny/status/2137576156823957787",
+      "avatar": null,
+      "slot": "engagement",
+      "slot_order": 9,
+      "engagementScore": 66,
+      "views": 4590
+    },
+    {
+      "id": "2137578638568787971",
+      "text": "Markets are closed today in #Canada, #UK & #Australia but US markets & #Nuclear fuel brokers @UraniumMarkets are open🇺🇸🎢 with Spot #U3O8 trading at $89.75/lb heading to UxC's pegging of December month-end #Uranium prices at today's close.💲🛢️☢️⛏️ Will Long-term hit $100?💯👀🤠🐂",
+      "author": "quakes99",
+      "handle": "quakes99",
+      "createdAt": "2026-12-28T15:57:16+00:00",
+      "createdAtMs": 1798473436000,
+      "likes": 58,
+      "retweets": 6,
+      "url": "https://x.com/quakes99/status/2137578638568787971",
+      "avatar": null,
+      "slot": "engagement",
+      "slot_order": 10,
+      "engagementScore": 64,
+      "views": 3531,
+      "media_url": "https://pbs.twimg.com/media/Hao0LWMbgAA5WEU.png?name=orig",
+      "media_alt": "Attached post media"
+    },
+    {
+      "id": "2137590686572593382",
+      "text": "Budanov keeps a machine gun handy in his office. Things are a bit tense behind the scenes. It wouldn’t surprise us if he had a capsule sewn into his collar!",
+      "author": "colonelhomsi",
+      "handle": "colonelhomsi",
+      "createdAt": "2026-12-28T16:45:08+00:00",
+      "createdAtMs": 1798476308000,
+      "likes": 44,
+      "retweets": 9,
+      "url": "https://x.com/colonelhomsi/status/2137590686572593382",
+      "avatar": null,
+      "slot": "engagement",
+      "slot_order": 11,
+      "engagementScore": 53,
+      "views": 1369,
+      "media_url": "https://pbs.twimg.com/media/Hao_ZeJX0AAjcCP.jpg?name=orig",
+      "media_alt": "Attached post media"
+    },
+    {
+      "id": "2137580775264727261",
+      "text": "Old enough to remember the $CUBA CEF! \nReorged into a different product last summer.",
+      "author": "BarbarianCap",
+      "handle": "BarbarianCap",
+      "createdAt": "2026-12-28T16:05:45+00:00",
+      "createdAtMs": 1798473945000,
+      "likes": 12,
+      "retweets": 0,
+      "url": "https://x.com/BarbarianCap/status/2137580775264727261",
+      "avatar": null,
+      "slot": "engagement",
+      "slot_order": 12,
+      "engagementScore": 12,
+      "views": 2157
     }
   ]
 }
