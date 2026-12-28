@@ -2,7 +2,7 @@
   "ok": true,
   "status": "ok",
   "diagnostics": {
-    "attemptedAt": "2026-12-28T21:15:30.840409+00:00",
+    "attemptedAt": "2026-12-28T23:00:30.479340+00:00",
     "provider": "FxTwitter public (free)",
     "identity": null,
     "accountsRequested": 16,
@@ -10,98 +10,98 @@
     "sources": {
       "zerohedge": {
         "ok": true,
-        "posts": 18,
-        "checkedAt": "2026-12-28T21:15:33.274875+00:00",
+        "posts": 17,
+        "checkedAt": "2026-12-28T23:00:31.501175+00:00",
         "error": null
       },
       "KobeissiLetter": {
         "ok": true,
         "posts": 19,
-        "checkedAt": "2026-12-28T21:15:35.645042+00:00",
+        "checkedAt": "2026-12-28T23:00:32.674433+00:00",
         "error": null
       },
       "BambroughKevin": {
         "ok": true,
         "posts": 10,
-        "checkedAt": "2026-12-28T21:15:38.848991+00:00",
+        "checkedAt": "2026-12-28T23:00:34.299544+00:00",
         "error": null
       },
       "hkuppy": {
         "ok": true,
         "posts": 10,
-        "checkedAt": "2026-12-28T21:15:39.953543+00:00",
+        "checkedAt": "2026-12-28T23:00:35.721214+00:00",
         "error": null
       },
       "quakes99": {
         "ok": true,
-        "posts": 7,
-        "checkedAt": "2026-12-28T21:15:43.295883+00:00",
+        "posts": 8,
+        "checkedAt": "2026-12-28T23:00:41.907387+00:00",
         "error": null
       },
       "WatcherGuru": {
         "ok": true,
         "posts": 15,
-        "checkedAt": "2026-12-28T21:15:43.747886+00:00",
+        "checkedAt": "2026-12-28T23:00:43.736386+00:00",
         "error": null
       },
       "nntaleb": {
         "ok": true,
         "posts": 11,
-        "checkedAt": "2026-12-28T21:15:47.035142+00:00",
+        "checkedAt": "2026-12-28T23:00:46.152283+00:00",
         "error": null
       },
       "tferriss": {
         "ok": true,
         "posts": 5,
-        "checkedAt": "2026-12-28T21:15:52.379607+00:00",
+        "checkedAt": "2026-12-28T23:00:47.708779+00:00",
         "error": null
       },
       "JohnPolomny": {
         "ok": true,
         "posts": 2,
-        "checkedAt": "2026-12-28T21:15:54.621971+00:00",
+        "checkedAt": "2026-12-28T23:00:50.031630+00:00",
         "error": null
       },
       "SantiagoAuFund": {
         "ok": true,
         "posts": 11,
-        "checkedAt": "2026-12-28T21:15:56.723213+00:00",
+        "checkedAt": "2026-12-28T23:00:52.500992+00:00",
         "error": null
       },
       "BarbarianCap": {
         "ok": true,
-        "posts": 16,
-        "checkedAt": "2026-12-28T21:15:59.382557+00:00",
+        "posts": 17,
+        "checkedAt": "2026-12-28T23:00:54.065081+00:00",
         "error": null
       },
       "JoshYoung": {
         "ok": true,
-        "posts": 9,
-        "checkedAt": "2026-12-28T21:16:02.065918+00:00",
+        "posts": 7,
+        "checkedAt": "2026-12-28T23:00:55.428824+00:00",
         "error": null
       },
       "wmiddelkoop": {
         "ok": true,
-        "posts": 14,
-        "checkedAt": "2026-12-28T21:16:05.125197+00:00",
+        "posts": 11,
+        "checkedAt": "2026-12-28T23:01:00.685390+00:00",
         "error": null
       },
       "White_Rabbit_OG": {
         "ok": true,
         "posts": 13,
-        "checkedAt": "2026-12-28T21:16:06.906966+00:00",
+        "checkedAt": "2026-12-28T23:01:02.691148+00:00",
         "error": null
       },
       "colonelhomsi": {
         "ok": true,
         "posts": 12,
-        "checkedAt": "2026-12-28T21:16:07.991021+00:00",
+        "checkedAt": "2026-12-28T23:01:03.570035+00:00",
         "error": null
       },
       "HydroGraphInc": {
         "ok": true,
         "posts": 19,
-        "checkedAt": "2026-12-28T21:16:09.818467+00:00",
+        "checkedAt": "2026-12-28T23:01:04.997337+00:00",
         "error": null
       }
     },
@@ -110,7 +110,7 @@
   },
   "count": 12,
   "accountsWithPosts": 12,
-  "fetchedAt": "2026-12-28T21:16:21.710139+00:00",
+  "fetchedAt": "2026-12-28T23:01:16.858959+00:00",
   "windowHours": 24,
   "curation": "top12_engagement_no_economist",
   "errors": [],
@@ -122,14 +122,14 @@
       "handle": "WatcherGuru",
       "createdAt": "2026-12-28T07:20:37+00:00",
       "createdAtMs": 1798442437000,
-      "likes": 6917,
-      "retweets": 760,
+      "likes": 6998,
+      "retweets": 766,
       "url": "https://x.com/WatcherGuru/status/2137448618206310877",
       "avatar": null,
       "slot": "engagement",
       "slot_order": 1,
-      "engagementScore": 7677,
-      "views": 564917,
+      "engagementScore": 7764,
+      "views": 580368,
       "media_url": "https://pbs.twimg.com/media/Ham-MJ_XYAE2DaR.jpg?name=orig",
       "media_alt": "Attached post media"
     },
@@ -140,14 +140,14 @@
       "handle": "KobeissiLetter",
       "createdAt": "2026-12-28T15:31:08+00:00",
       "createdAtMs": 1798471868000,
-      "likes": 6166,
-      "retweets": 706,
+      "likes": 6656,
+      "retweets": 748,
       "url": "https://x.com/KobeissiLetter/status/2137572063263039555",
       "avatar": null,
       "slot": "engagement",
       "slot_order": 2,
-      "engagementScore": 6872,
-      "views": 384666,
+      "engagementScore": 7404,
+      "views": 425060,
       "media_url": "https://pbs.twimg.com/media/HaouIEKWIAApIDY.png?name=orig",
       "media_alt": "Attached post media"
     },
@@ -158,32 +158,14 @@
       "handle": "nntaleb",
       "createdAt": "2026-12-28T15:51:36+00:00",
       "createdAtMs": 1798473096000,
-      "likes": 2654,
-      "retweets": 313,
+      "likes": 2898,
+      "retweets": 342,
       "url": "https://x.com/nntaleb/status/2137577214061203583",
       "avatar": null,
       "slot": "engagement",
       "slot_order": 3,
-      "engagementScore": 2967,
-      "views": 127637
-    },
-    {
-      "id": "2137623971411513768",
-      "text": "Trump on Macron's criticism of Cuba strike: \"Emmanuel Macron, soon to be the former President of France, which has absolutely nothing to do with Cuba, and never will, was against the strike. Why would France care about something we're doing with respect to important United States Interests, in this case, 90 miles from our Border? Emmanuel should focus on the French Revolution, which seems to be taking place as we speak, not Cuba, where Cuban Americans, and Hispanics of all kinds, are dancing with joy in the streets of Miami — as they should be\"",
-      "author": "zerohedge",
-      "handle": "zerohedge",
-      "createdAt": "2026-12-28T18:57:24+00:00",
-      "createdAtMs": 1798484244000,
-      "likes": 816,
-      "retweets": 74,
-      "url": "https://x.com/zerohedge/status/2137623971411513768",
-      "avatar": null,
-      "slot": "engagement",
-      "slot_order": 4,
-      "engagementScore": 890,
-      "views": 81447,
-      "media_url": "https://pbs.twimg.com/media/HapdUVLXgAA0Mpz.png?name=orig",
-      "media_alt": "Attached post media"
+      "engagementScore": 3240,
+      "views": 141986
     },
     {
       "id": "2137644851780857901",
@@ -192,14 +174,30 @@
       "handle": "SantiagoAuFund",
       "createdAt": "2026-12-28T20:20:22+00:00",
       "createdAtMs": 1798489222000,
-      "likes": 513,
-      "retweets": 63,
+      "likes": 1458,
+      "retweets": 196,
       "url": "https://x.com/SantiagoAuFund/status/2137644851780857901",
       "avatar": null,
       "slot": "engagement",
+      "slot_order": 4,
+      "engagementScore": 1654,
+      "views": 47765
+    },
+    {
+      "id": "2137639770683552115",
+      "text": "$900 Billion Nightmare: Anthropic's Hidden Spyware Couldn't Have Come At A Worse Time https://www.zerohedge.com/ai/900-billion-nightmare-anthropics-hidden-spyware-couldnt-have-come-worse-time",
+      "author": "zerohedge",
+      "handle": "zerohedge",
+      "createdAt": "2026-12-28T20:00:11+00:00",
+      "createdAtMs": 1798488011000,
+      "likes": 1040,
+      "retweets": 204,
+      "url": "https://x.com/zerohedge/status/2137639770683552115",
+      "avatar": null,
+      "slot": "engagement",
       "slot_order": 5,
-      "engagementScore": 576,
-      "views": 13471
+      "engagementScore": 1244,
+      "views": 103409
     },
     {
       "id": "2137441281051631891",
@@ -208,13 +206,14 @@
       "handle": "wmiddelkoop",
       "createdAt": "2026-12-28T06:51:27+00:00",
       "createdAtMs": 1798440687000,
-      "likes": 242,
+      "likes": 245,
       "retweets": 25,
       "url": "https://x.com/wmiddelkoop/status/2137441281051631891",
       "avatar": null,
       "slot": "engagement",
       "slot_order": 6,
-      "engagementScore": 267
+      "engagementScore": 270,
+      "views": 19415
     },
     {
       "id": "2137587540530266334",
@@ -223,14 +222,14 @@
       "handle": "hkuppy",
       "createdAt": "2026-12-28T16:32:38+00:00",
       "createdAtMs": 1798475558000,
-      "likes": 166,
+      "likes": 187,
       "retweets": 9,
       "url": "https://x.com/hkuppy/status/2137587540530266334",
       "avatar": null,
       "slot": "engagement",
       "slot_order": 7,
-      "engagementScore": 175,
-      "views": 17401
+      "engagementScore": 196,
+      "views": 19212
     },
     {
       "id": "2137531438954164340",
@@ -239,15 +238,33 @@
       "handle": "JoshYoung",
       "createdAt": "2026-12-28T12:49:43+00:00",
       "createdAtMs": 1798462183000,
-      "likes": 159,
+      "likes": 162,
       "retweets": 5,
       "url": "https://x.com/JoshYoung/status/2137531438954164340",
       "avatar": null,
       "slot": "engagement",
       "slot_order": 8,
-      "engagementScore": 164,
-      "views": 10654,
+      "engagementScore": 167,
+      "views": 10963,
       "media_url": "https://pbs.twimg.com/media/HaoJhAkWgAAUCuB.jpg?name=orig",
+      "media_alt": "Attached post media"
+    },
+    {
+      "id": "2137578638568787971",
+      "text": "Markets are closed today in #Canada, #UK & #Australia but US markets & #Nuclear fuel brokers @UraniumMarkets are open🇺🇸🎢 with Spot #U3O8 trading at $89.75/lb heading to UxC's pegging of December month-end #Uranium prices at today's close.💲🛢️☢️⛏️ Will Long-term hit $100?💯👀🤠🐂",
+      "author": "quakes99",
+      "handle": "quakes99",
+      "createdAt": "2026-12-28T15:57:16+00:00",
+      "createdAtMs": 1798473436000,
+      "likes": 65,
+      "retweets": 6,
+      "url": "https://x.com/quakes99/status/2137578638568787971",
+      "avatar": null,
+      "slot": "engagement",
+      "slot_order": 9,
+      "engagementScore": 71,
+      "views": 3910,
+      "media_url": "https://pbs.twimg.com/media/Hao0LWMbgAA5WEU.png?name=orig",
       "media_alt": "Attached post media"
     },
     {
@@ -262,27 +279,9 @@
       "url": "https://x.com/JohnPolomny/status/2137576156823957787",
       "avatar": null,
       "slot": "engagement",
-      "slot_order": 9,
-      "engagementScore": 66,
-      "views": 4590
-    },
-    {
-      "id": "2137578638568787971",
-      "text": "Markets are closed today in #Canada, #UK & #Australia but US markets & #Nuclear fuel brokers @UraniumMarkets are open🇺🇸🎢 with Spot #U3O8 trading at $89.75/lb heading to UxC's pegging of December month-end #Uranium prices at today's close.💲🛢️☢️⛏️ Will Long-term hit $100?💯👀🤠🐂",
-      "author": "quakes99",
-      "handle": "quakes99",
-      "createdAt": "2026-12-28T15:57:16+00:00",
-      "createdAtMs": 1798473436000,
-      "likes": 58,
-      "retweets": 6,
-      "url": "https://x.com/quakes99/status/2137578638568787971",
-      "avatar": null,
-      "slot": "engagement",
       "slot_order": 10,
-      "engagementScore": 64,
-      "views": 3531,
-      "media_url": "https://pbs.twimg.com/media/Hao0LWMbgAA5WEU.png?name=orig",
-      "media_alt": "Attached post media"
+      "engagementScore": 66,
+      "views": 5330
     },
     {
       "id": "2137590686572593382",
@@ -291,32 +290,32 @@
       "handle": "colonelhomsi",
       "createdAt": "2026-12-28T16:45:08+00:00",
       "createdAtMs": 1798476308000,
-      "likes": 44,
-      "retweets": 9,
+      "likes": 52,
+      "retweets": 10,
       "url": "https://x.com/colonelhomsi/status/2137590686572593382",
       "avatar": null,
       "slot": "engagement",
       "slot_order": 11,
-      "engagementScore": 53,
-      "views": 1369,
+      "engagementScore": 62,
+      "views": 1587,
       "media_url": "https://pbs.twimg.com/media/Hao_ZeJX0AAjcCP.jpg?name=orig",
       "media_alt": "Attached post media"
     },
     {
-      "id": "2137580775264727261",
-      "text": "Old enough to remember the $CUBA CEF! \nReorged into a different product last summer.",
+      "id": "2137661946346582236",
+      "text": "Munis Are Now Offering Stock-Like Returns—at a Fraction of the Risk https://www.wsj.com/finance/investing/munis-are-now-offering-stock-like-returnsat-a-fraction-of-the-risk-ecb7af88",
       "author": "BarbarianCap",
       "handle": "BarbarianCap",
-      "createdAt": "2026-12-28T16:05:45+00:00",
-      "createdAtMs": 1798473945000,
-      "likes": 12,
-      "retweets": 0,
-      "url": "https://x.com/BarbarianCap/status/2137580775264727261",
+      "createdAt": "2026-12-28T21:28:18+00:00",
+      "createdAtMs": 1798493298000,
+      "likes": 10,
+      "retweets": 1,
+      "url": "https://x.com/BarbarianCap/status/2137661946346582236",
       "avatar": null,
       "slot": "engagement",
       "slot_order": 12,
-      "engagementScore": 12,
-      "views": 2157
+      "engagementScore": 11,
+      "views": 980
     }
   ]
 }
