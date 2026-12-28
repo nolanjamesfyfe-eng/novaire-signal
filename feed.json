@@ -1,80 +1,59 @@
 {
-  "ok": false,
-  "status": "failed",
+  "ok": true,
+  "status": "partial",
   "diagnostics": {
-    "attemptedAt": "2026-12-27T00:50:32.046099+00:00",
+    "attemptedAt": "2026-12-28T00:18:32.100408+00:00",
     "provider": "FxTwitter public (free)",
     "identity": null,
     "accountsRequested": 16,
-    "accountsSucceeded": 0,
+    "accountsSucceeded": 7,
     "sources": {
       "zerohedge": {
-        "ok": false,
-        "posts": 0,
-        "checkedAt": "2026-12-27T00:50:42.389096+00:00",
-        "error": {
-          "code": "HTTPError",
-          "detail": "Free provider unavailable"
-        }
+        "ok": true,
+        "posts": 16,
+        "checkedAt": "2026-12-28T00:18:34.100855+00:00",
+        "error": null
       },
       "KobeissiLetter": {
-        "ok": false,
-        "posts": 0,
-        "checkedAt": "2026-12-27T00:50:50.939134+00:00",
-        "error": {
-          "code": "HTTPError",
-          "detail": "Free provider unavailable"
-        }
+        "ok": true,
+        "posts": 19,
+        "checkedAt": "2026-12-28T00:18:34.556749+00:00",
+        "error": null
       },
       "BambroughKevin": {
-        "ok": false,
-        "posts": 0,
-        "checkedAt": "2026-12-27T00:51:06.377760+00:00",
-        "error": {
-          "code": "TimeoutError",
-          "detail": "Free provider unavailable"
-        }
+        "ok": true,
+        "posts": 10,
+        "checkedAt": "2026-12-28T00:18:39.157371+00:00",
+        "error": null
       },
       "hkuppy": {
-        "ok": false,
-        "posts": 0,
-        "checkedAt": "2026-12-27T00:51:13.573124+00:00",
-        "error": {
-          "code": "HTTPError",
-          "detail": "Free provider unavailable"
-        }
+        "ok": true,
+        "posts": 10,
+        "checkedAt": "2026-12-28T00:18:42.242622+00:00",
+        "error": null
       },
       "quakes99": {
-        "ok": false,
-        "posts": 0,
-        "checkedAt": "2026-12-27T00:51:20.318009+00:00",
-        "error": {
-          "code": "HTTPError",
-          "detail": "Free provider unavailable"
-        }
+        "ok": true,
+        "posts": 5,
+        "checkedAt": "2026-12-28T00:18:44.655048+00:00",
+        "error": null
       },
       "WatcherGuru": {
-        "ok": false,
-        "posts": 0,
-        "checkedAt": "2026-12-27T00:51:27.326863+00:00",
-        "error": {
-          "code": "HTTPError",
-          "detail": "Free provider unavailable"
-        }
+        "ok": true,
+        "posts": 14,
+        "checkedAt": "2026-12-28T00:18:46.942559+00:00",
+        "error": null
       },
       "nntaleb": {
-        "ok": false,
-        "posts": 0,
-        "checkedAt": "2026-12-27T00:51:34.428471+00:00",
-        "error": {
-          "code": "HTTPError",
-          "detail": "Free provider unavailable"
-        }
+        "ok": true,
+        "posts": 12,
+        "checkedAt": "2026-12-28T00:18:50.063615+00:00",
+        "error": null
       },
       "tferriss": {
         "ok": false,
         "posts": 0,
-        "checkedAt": "2026-12-27T00:51:41.115826+00:00",
+        "checkedAt": "2026-12-28T00:18:56.639992+00:00",
         "error": {
           "code": "HTTPError",
           "detail": "Free provider unavailable"
@@ -83,7 +62,7 @@
       "JohnPolomny": {
         "ok": false,
         "posts": 0,
-        "checkedAt": "2026-12-27T00:51:47.698271+00:00",
+        "checkedAt": "2026-12-28T00:19:03.232813+00:00",
         "error": {
           "code": "HTTPError",
           "detail": "Free provider unavailable"
@@ -92,7 +71,7 @@
       "SantiagoAuFund": {
         "ok": false,
         "posts": 0,
-        "checkedAt": "2026-12-27T00:51:54.398228+00:00",
+        "checkedAt": "2026-12-28T00:19:14.097189+00:00",
         "error": {
           "code": "HTTPError",
           "detail": "Free provider unavailable"
@@ -101,7 +80,7 @@
       "BarbarianCap": {
         "ok": false,
         "posts": 0,
-        "checkedAt": "2026-12-27T00:52:01.590436+00:00",
+        "checkedAt": "2026-12-28T00:19:21.322067+00:00",
         "error": {
           "code": "HTTPError",
           "detail": "Free provider unavailable"
@@ -110,7 +89,7 @@
       "JoshYoung": {
         "ok": false,
         "posts": 0,
-        "checkedAt": "2026-12-27T00:52:08.324607+00:00",
+        "checkedAt": "2026-12-28T00:19:28.117066+00:00",
         "error": {
           "code": "HTTPError",
           "detail": "Free provider unavailable"
@@ -119,7 +98,7 @@
       "wmiddelkoop": {
         "ok": false,
         "posts": 0,
-        "checkedAt": "2026-12-27T00:52:15.455013+00:00",
+        "checkedAt": "2026-12-28T00:19:35.012493+00:00",
         "error": {
           "code": "HTTPError",
           "detail": "Free provider unavailable"
@@ -128,7 +107,7 @@
       "White_Rabbit_OG": {
         "ok": false,
         "posts": 0,
-        "checkedAt": "2026-12-27T00:52:22.169258+00:00",
+        "checkedAt": "2026-12-28T00:19:41.787460+00:00",
         "error": {
           "code": "HTTPError",
           "detail": "Free provider unavailable"
@@ -137,7 +116,7 @@
       "colonelhomsi": {
         "ok": false,
         "posts": 0,
-        "checkedAt": "2026-12-27T00:52:29.308614+00:00",
+        "checkedAt": "2026-12-28T00:19:48.960019+00:00",
         "error": {
           "code": "HTTPError",
           "detail": "Free provider unavailable"
@@ -146,7 +125,7 @@
       "HydroGraphInc": {
         "ok": false,
         "posts": 0,
-        "checkedAt": "2026-12-27T00:52:35.859146+00:00",
+        "checkedAt": "2026-12-28T00:19:57.950891+00:00",
         "error": {
           "code": "HTTPError",
           "detail": "Free provider unavailable"
@@ -154,13 +133,6 @@
       }
     },
     "errors": [
-      "zerohedge",
-      "KobeissiLetter",
-      "BambroughKevin",
-      "hkuppy",
-      "quakes99",
-      "WatcherGuru",
-      "nntaleb",
       "tferriss",
       "JohnPolomny",
       "SantiagoAuFund",
@@ -171,21 +143,14 @@
       "colonelhomsi",
       "HydroGraphInc"
     ],
-    "status": "failed"
+    "status": "partial"
   },
-  "count": 10,
-  "accountsWithPosts": 10,
-  "fetchedAt": "2026-12-26T23:01:32.126373+00:00",
+  "count": 6,
+  "accountsWithPosts": 6,
+  "fetchedAt": "2026-12-28T00:20:06.006890+00:00",
   "windowHours": 24,
   "curation": "top12_engagement_no_economist",
   "errors": [
-    "zerohedge",
-    "KobeissiLetter",
-    "BambroughKevin",
-    "hkuppy",
-    "quakes99",
-    "WatcherGuru",
-    "nntaleb",
     "tferriss",
     "JohnPolomny",
     "SantiagoAuFund",
@@ -198,165 +163,102 @@
   ],
   "posts": [
     {
-      "id": "2136852555804348517",
-      "text": "JUST IN: 🇨🇳 Over 50 Chinese payment firms hit by AI cyberattack as hackers steal millions of yuan.",
+      "id": "2137248000909148651",
+      "text": "JUST IN: 🇺🇸🇸🇴 President Trump announces executive order to ban money transfers from US to Somalia.",
       "author": "WatcherGuru",
       "handle": "WatcherGuru",
-      "createdAt": "2026-12-26T15:52:04+00:00",
-      "createdAtMs": 1798300324000,
-      "likes": 5473,
-      "retweets": 824,
-      "url": "https://x.com/WatcherGuru/status/2136852555804348517",
+      "createdAt": "2026-12-27T18:03:26+00:00",
+      "createdAtMs": 1798394606000,
+      "likes": 7340,
+      "retweets": 453,
+      "url": "https://x.com/WatcherGuru/status/2137248000909148651",
       "avatar": null,
       "slot": "engagement",
       "slot_order": 1,
-      "engagementScore": 6297,
-      "views": 525675
+      "engagementScore": 7793,
+      "views": 392176
     },
     {
-      "id": "2136851686891073990",
-      "text": "From 1292 (fall of Acre) to 1936/1948, the Holy Land was the most peaceful part of the world.\n\nSo your theories of \"inherently violent Middle East\" is just hasbara. It doesn't take much to figure out who brought the violence!",
-      "author": "nntaleb",
-      "handle": "nntaleb",
-      "createdAt": "2026-12-26T15:48:37+00:00",
-      "createdAtMs": 1798300117000,
-      "likes": 3583,
-      "retweets": 649,
-      "url": "https://x.com/nntaleb/status/2136851686891073990",
+      "id": "2137005984522358821",
+      "text": "BREAKING: The US and Dominican Republic have seized a shipment carrying 70,200 gallons of diesel bound for Cuba.\n\nThe seizure comes as Cuba faces severe fuel shortages and widespread blackouts amid the Trump Administration’s efforts to block oil imports into the country.\n\nMeanwhile, the US has deployed nearly 20 aerial refueling aircraft to Florida.\n\nThis comes just days after President Trump said he would decide within the “next couple of weeks” whether military action against Cuba is necessary.\n\nTensions between the US and Cuba continue to escalate.",
+      "author": "KobeissiLetter",
+      "handle": "KobeissiLetter",
+      "createdAt": "2026-12-27T02:01:45+00:00",
+      "createdAtMs": 1798336905000,
+      "likes": 4754,
+      "retweets": 399,
+      "url": "https://x.com/KobeissiLetter/status/2137005984522358821",
       "avatar": null,
       "slot": "engagement",
       "slot_order": 2,
-      "engagementScore": 4232,
-      "views": 137647
+      "engagementScore": 5153,
+      "views": 675607
     },
     {
-      "id": "2136888333326266739",
-      "text": "BREAKING: The US has deployed more than a dozen military refueling tankers to Florida as President Trump weighs “military action” against Cuba, per the Miami Herald.\n\nMeanwhile, Cuba has reportedly intensified its military defense preparations over the last 48 hours.\n\nThe Pentagon has not confirmed the purpose of the deployment.",
-      "author": "KobeissiLetter",
-      "handle": "KobeissiLetter",
-      "createdAt": "2026-12-26T18:14:14+00:00",
-      "createdAtMs": 1798308854000,
-      "likes": 2980,
-      "retweets": 221,
-      "url": "https://x.com/KobeissiLetter/status/2136888333326266739",
+      "id": "2137296522551456255",
+      "text": "quite a bit",
+      "author": "zerohedge",
+      "handle": "zerohedge",
+      "createdAt": "2026-12-27T21:16:14+00:00",
+      "createdAtMs": 1798406174000,
+      "likes": 1101,
+      "retweets": 52,
+      "url": "https://x.com/zerohedge/status/2137296522551456255",
       "avatar": null,
       "slot": "engagement",
       "slot_order": 3,
-      "engagementScore": 3201,
-      "views": 326420
+      "engagementScore": 1153,
+      "views": 233177
     },
     {
-      "id": "2136624165788471569",
-      "text": "Before you make fun of a kid for believing in Santa, just remember grown adults believed there would be an oil super glut this year.",
-      "author": "JoshYoung",
-      "handle": "JoshYoung",
-      "createdAt": "2026-12-26T00:44:32+00:00",
-      "createdAtMs": 1798245872000,
-      "likes": 514,
-      "retweets": 27,
-      "url": "https://x.com/JoshYoung/status/2136624165788471569",
+      "id": "2137178156154982451",
+      "text": "I will boast that, as with Epstein,  I figured out that Montefiore @simonmontefiore  was a fraud long before it became common knowledge!",
+      "author": "nntaleb",
+      "handle": "nntaleb",
+      "createdAt": "2026-12-27T13:25:53+00:00",
+      "createdAtMs": 1798377953000,
+      "likes": 837,
+      "retweets": 119,
+      "url": "https://x.com/nntaleb/status/2137178156154982451",
       "avatar": null,
       "slot": "engagement",
       "slot_order": 4,
-      "engagementScore": 541,
-      "views": 52419
+      "engagementScore": 956,
+      "views": 62075
     },
     {
-      "id": "2136862222181662829",
-      "text": "Mamdani Promised A Rent Freeze, These New Yorkers Got A 30% Hike https://www.zerohedge.com/political/mamdani-promised-rent-freeze-these-new-yorkers-got-30-hike",
-      "author": "zerohedge",
-      "handle": "zerohedge",
-      "createdAt": "2026-12-26T16:30:29+00:00",
-      "createdAtMs": 1798302629000,
-      "likes": 413,
-      "retweets": 70,
-      "url": "https://x.com/zerohedge/status/2136862222181662829",
+      "id": "2137193648726962183",
+      "text": "I hear a lot of comments like this when I speak with senior executives who cannot find skilled labor. Wages are about to go nutty in the trades. Everyone is getting desperate, especially as older guys keep retiring. \n\nIf you’re thinking about going to a traditional college, go and learn a trade instead…",
+      "author": "hkuppy",
+      "handle": "hkuppy",
+      "createdAt": "2026-12-27T14:27:27+00:00",
+      "createdAtMs": 1798381647000,
+      "likes": 375,
+      "retweets": 19,
+      "url": "https://x.com/hkuppy/status/2137193648726962183",
       "avatar": null,
       "slot": "engagement",
       "slot_order": 5,
-      "engagementScore": 483,
-      "views": 74715
+      "engagementScore": 394,
+      "views": 30703
     },
     {
-      "id": "2136831002085646517",
-      "text": "Grandpa destroyed TCC with a shovel in the Rivne region!",
-      "author": "colonelhomsi",
-      "handle": "colonelhomsi",
-      "createdAt": "2026-12-26T14:26:25+00:00",
-      "createdAtMs": 1798295185000,
-      "likes": 300,
-      "retweets": 60,
-      "url": "https://x.com/colonelhomsi/status/2136831002085646517",
+      "id": "2137260445736272213",
+      "text": "Boom!💥📰 Yet another new Hualong One #Nuclear reactor in #China has officially launched construction in 2026!🎇⚛️🏗️👷🇨🇳 It's the 3rd reactor to begin construction this year at the Xuwei site!🏎️🔥#Uranium demand is soaring with 82 reactor builds underway globally, highest in 40 years since 1986, with 42 of those in China.⏫⛽️🛒🤠🐂🌊🏄",
+      "author": "quakes99",
+      "handle": "quakes99",
+      "createdAt": "2026-12-27T18:52:53+00:00",
+      "createdAtMs": 1798397573000,
+      "likes": 77,
+      "retweets": 10,
+      "url": "https://x.com/quakes99/status/2137260445736272213",
       "avatar": null,
       "slot": "engagement",
       "slot_order": 6,
-      "engagementScore": 360,
-      "views": 5482
-    },
-    {
-      "id": "2136829569944662358",
-      "text": "Getting ready to fly through the Bermuda Triangle with simultaneous Special Operations activities taking place off the left wing. \nWish me luck. ✌️😆",
-      "author": "SantiagoAuFund",
-      "handle": "SantiagoAuFund",
-      "createdAt": "2026-12-26T14:20:44+00:00",
-      "createdAtMs": 1798294844000,
-      "likes": 303,
-      "retweets": 4,
-      "url": "https://x.com/SantiagoAuFund/status/2136829569944662358",
-      "avatar": null,
-      "slot": "engagement",
-      "slot_order": 7,
-      "engagementScore": 307,
-      "views": 17349
-    },
-    {
-      "id": "2136770967984824444",
-      "text": "Remember, China warned the US not to take military action against Cuba?!",
-      "author": "wmiddelkoop",
-      "handle": "wmiddelkoop",
-      "createdAt": "2026-12-26T10:27:52+00:00",
-      "createdAtMs": 1798280872000,
-      "likes": 125,
-      "retweets": 15,
-      "url": "https://x.com/wmiddelkoop/status/2136770967984824444",
-      "avatar": null,
-      "slot": "engagement",
-      "slot_order": 8,
-      "engagementScore": 140,
-      "views": 16096
-    },
-    {
-      "id": "2136828148935520398",
-      "text": "it's peak cringe \n\nWhy Oversharing on LinkedIn Has Become a Career Strategy \nhttps://www.bloomberg.com/news/articles/2026-12-22/linkedin-etiquette-why-we-don-t-get-the-rules-of-workplace-manners",
-      "author": "BarbarianCap",
-      "handle": "BarbarianCap",
-      "createdAt": "2026-12-26T14:15:05+00:00",
-      "createdAtMs": 1798294505000,
-      "likes": 29,
-      "retweets": 0,
-      "url": "https://x.com/BarbarianCap/status/2136828148935520398",
-      "avatar": null,
-      "slot": "engagement",
-      "slot_order": 9,
-      "engagementScore": 29,
-      "views": 2617
-    },
-    {
-      "id": "2136922040452202865",
-      "text": "Cells are conscious and collaborative to engage in more complex information processing.\n\nWe are biological pattern recognition systems",
-      "author": "BambroughKevin",
-      "handle": "BambroughKevin",
-      "createdAt": "2026-12-26T20:28:11+00:00",
-      "createdAtMs": 1798316891000,
-      "likes": 10,
-      "retweets": 0,
-      "url": "https://x.com/BambroughKevin/status/2136922040452202865",
-      "avatar": null,
-      "slot": "engagement",
-      "slot_order": 10,
-      "engagementScore": 10,
-      "views": 2543
+      "engagementScore": 87,
+      "views": 3935,
+      "media_url": "https://pbs.twimg.com/media/HakRBrtb0AAw6FF.png?name=orig",
+      "media_alt": "Attached post media"
     }
-  ],
-  "error": "FxTwitter public (free) HTTPError: Free provider unavailable"
+  ]
 }
