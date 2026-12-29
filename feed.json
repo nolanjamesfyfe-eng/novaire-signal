@@ -2,7 +2,7 @@
   "ok": true,
   "status": "ok",
   "diagnostics": {
-    "attemptedAt": "2026-12-29T21:15:31.250488+00:00",
+    "attemptedAt": "2026-12-29T23:00:50.453359+00:00",
     "provider": "FxTwitter public (free)",
     "identity": null,
     "accountsRequested": 16,
@@ -10,98 +10,98 @@
     "sources": {
       "zerohedge": {
         "ok": true,
-        "posts": 20,
-        "checkedAt": "2026-12-29T21:15:32.689840+00:00",
+        "posts": 19,
+        "checkedAt": "2026-12-29T23:00:50.529892+00:00",
         "error": null
       },
       "KobeissiLetter": {
         "ok": true,
         "posts": 19,
-        "checkedAt": "2026-12-29T21:15:33.588776+00:00",
+        "checkedAt": "2026-12-29T23:00:50.986804+00:00",
         "error": null
       },
       "BambroughKevin": {
         "ok": true,
         "posts": 5,
-        "checkedAt": "2026-12-29T21:15:37.374546+00:00",
+        "checkedAt": "2026-12-29T23:00:52.945427+00:00",
         "error": null
       },
       "hkuppy": {
         "ok": true,
         "posts": 11,
-        "checkedAt": "2026-12-29T21:15:38.536215+00:00",
+        "checkedAt": "2026-12-29T23:00:55.045872+00:00",
         "error": null
       },
       "quakes99": {
         "ok": true,
-        "posts": 0,
-        "checkedAt": "2026-12-29T21:15:39.756945+00:00",
+        "posts": 1,
+        "checkedAt": "2026-12-29T23:00:57.828128+00:00",
         "error": null
       },
       "WatcherGuru": {
         "ok": true,
         "posts": 17,
-        "checkedAt": "2026-12-29T21:15:40.213554+00:00",
+        "checkedAt": "2026-12-29T23:00:58.274559+00:00",
         "error": null
       },
       "nntaleb": {
         "ok": true,
         "posts": 13,
-        "checkedAt": "2026-12-29T21:15:42.976261+00:00",
+        "checkedAt": "2026-12-29T23:01:02.177532+00:00",
         "error": null
       },
       "tferriss": {
         "ok": true,
-        "posts": 6,
-        "checkedAt": "2026-12-29T21:15:44.853246+00:00",
+        "posts": 7,
+        "checkedAt": "2026-12-29T23:01:04.020496+00:00",
         "error": null
       },
       "JohnPolomny": {
         "ok": true,
         "posts": 2,
-        "checkedAt": "2026-12-29T21:15:46.119109+00:00",
+        "checkedAt": "2026-12-29T23:01:05.499905+00:00",
         "error": null
       },
       "SantiagoAuFund": {
         "ok": true,
         "posts": 12,
-        "checkedAt": "2026-12-29T21:15:48.103010+00:00",
+        "checkedAt": "2026-12-29T23:01:06.471636+00:00",
         "error": null
       },
       "BarbarianCap": {
         "ok": true,
-        "posts": 4,
-        "checkedAt": "2026-12-29T21:15:49.460761+00:00",
+        "posts": 3,
+        "checkedAt": "2026-12-29T23:01:08.337372+00:00",
         "error": null
       },
       "JoshYoung": {
         "ok": true,
         "posts": 9,
-        "checkedAt": "2026-12-29T21:15:50.519867+00:00",
+        "checkedAt": "2026-12-29T23:01:09.590349+00:00",
         "error": null
       },
       "wmiddelkoop": {
         "ok": true,
         "posts": 8,
-        "checkedAt": "2026-12-29T21:15:52.646167+00:00",
+        "checkedAt": "2026-12-29T23:01:13.635624+00:00",
         "error": null
       },
       "White_Rabbit_OG": {
         "ok": true,
         "posts": 13,
-        "checkedAt": "2026-12-29T21:15:58.511132+00:00",
+        "checkedAt": "2026-12-29T23:01:15.462209+00:00",
         "error": null
       },
       "colonelhomsi": {
         "ok": true,
         "posts": 15,
-        "checkedAt": "2026-12-29T21:16:00.853138+00:00",
+        "checkedAt": "2026-12-29T23:01:19.278809+00:00",
         "error": null
       },
       "HydroGraphInc": {
         "ok": true,
         "posts": 19,
-        "checkedAt": "2026-12-29T21:16:03.674530+00:00",
+        "checkedAt": "2026-12-29T23:01:21.090191+00:00",
         "error": null
       }
     },
@@ -110,7 +110,7 @@
   },
   "count": 12,
   "accountsWithPosts": 12,
-  "fetchedAt": "2026-12-29T21:16:14.939390+00:00",
+  "fetchedAt": "2026-12-29T23:01:36.354668+00:00",
   "windowHours": 24,
   "curation": "top12_engagement_no_economist",
   "errors": [],
@@ -122,14 +122,14 @@
       "handle": "WatcherGuru",
       "createdAt": "2026-12-29T16:02:21+00:00",
       "createdAtMs": 1798560141000,
-      "likes": 7112,
-      "retweets": 625,
+      "likes": 8111,
+      "retweets": 714,
       "url": "https://x.com/WatcherGuru/status/2137942305105690714",
       "avatar": null,
       "slot": "engagement",
       "slot_order": 1,
-      "engagementScore": 7737,
-      "views": 535590
+      "engagementScore": 8825,
+      "views": 622057
     },
     {
       "id": "2137920028309905443",
@@ -138,32 +138,48 @@
       "handle": "KobeissiLetter",
       "createdAt": "2026-12-29T14:33:50+00:00",
       "createdAtMs": 1798554830000,
-      "likes": 2765,
-      "retweets": 217,
+      "likes": 2847,
+      "retweets": 224,
       "url": "https://x.com/KobeissiLetter/status/2137920028309905443",
       "avatar": null,
       "slot": "engagement",
       "slot_order": 2,
-      "engagementScore": 2982,
-      "views": 279276,
+      "engagementScore": 3071,
+      "views": 291186,
       "media_url": "https://pbs.twimg.com/media/HatqsSXWMAAKaTF.jpg?name=orig",
       "media_alt": "Attached post media"
     },
     {
-      "id": "2137974476222390731",
-      "text": "Judge Freed Court-Skipping Refugee Accused Of Sexually Assaulting 16-Year-Old After Lawyer's Lame Excuse https://www.zerohedge.com/political/judge-freed-court-skipping-refugee-accused-sexually-assaulting-16-year-old-after-lawyers",
-      "author": "zerohedge",
-      "handle": "zerohedge",
-      "createdAt": "2026-12-29T18:10:11+00:00",
-      "createdAtMs": 1798567811000,
-      "likes": 413,
-      "retweets": 103,
-      "url": "https://x.com/zerohedge/status/2137974476222390731",
+      "id": "2138015810434289682",
+      "text": "Look at him: I bet not a single one of his ancestors got close to \"Judea and Samaria\" before recent times.\n\nLand thieves.",
+      "author": "nntaleb",
+      "handle": "nntaleb",
+      "createdAt": "2026-12-29T20:54:26+00:00",
+      "createdAtMs": 1798577666000,
+      "likes": 1409,
+      "retweets": 146,
+      "url": "https://x.com/nntaleb/status/2138015810434289682",
       "avatar": null,
       "slot": "engagement",
       "slot_order": 3,
-      "engagementScore": 516,
-      "views": 58327
+      "engagementScore": 1555,
+      "views": 42993
+    },
+    {
+      "id": "2138009305668288922",
+      "text": "*FBI PROBES THEFT OF GOOGLE’S STATE OF THE ART AI MODEL: FT\n\nnot looking good for the weights",
+      "author": "zerohedge",
+      "handle": "zerohedge",
+      "createdAt": "2026-12-29T20:28:35+00:00",
+      "createdAtMs": 1798576115000,
+      "likes": 1063,
+      "retweets": 69,
+      "url": "https://x.com/zerohedge/status/2138009305668288922",
+      "avatar": null,
+      "slot": "engagement",
+      "slot_order": 4,
+      "engagementScore": 1132,
+      "views": 119615
     },
     {
       "id": "2137712209106964495",
@@ -172,14 +188,14 @@
       "handle": "hkuppy",
       "createdAt": "2026-12-29T00:48:02+00:00",
       "createdAtMs": 1798505282000,
-      "likes": 371,
-      "retweets": 23,
+      "likes": 381,
+      "retweets": 24,
       "url": "https://x.com/hkuppy/status/2137712209106964495",
       "avatar": null,
       "slot": "engagement",
-      "slot_order": 4,
-      "engagementScore": 394,
-      "views": 43412
+      "slot_order": 5,
+      "engagementScore": 405,
+      "views": 48501
     },
     {
       "id": "2137855832104804385",
@@ -188,46 +204,14 @@
       "handle": "SantiagoAuFund",
       "createdAt": "2026-12-29T10:18:44+00:00",
       "createdAtMs": 1798539524000,
-      "likes": 289,
+      "likes": 299,
       "retweets": 26,
       "url": "https://x.com/SantiagoAuFund/status/2137855832104804385",
       "avatar": null,
       "slot": "engagement",
-      "slot_order": 5,
-      "engagementScore": 315,
-      "views": 12374
-    },
-    {
-      "id": "2137938979567645040",
-      "text": "Paper now on Arxiv\n\nhttps://arxiv.org/pdf/2612.44786",
-      "author": "nntaleb",
-      "handle": "nntaleb",
-      "createdAt": "2026-12-29T15:49:08+00:00",
-      "createdAtMs": 1798559348000,
-      "likes": 215,
-      "retweets": 25,
-      "url": "https://x.com/nntaleb/status/2137938979567645040",
-      "avatar": null,
-      "slot": "engagement",
       "slot_order": 6,
-      "engagementScore": 240,
-      "views": 25898
-    },
-    {
-      "id": "2137665970759975315",
-      "text": "Huge (if true)",
-      "author": "wmiddelkoop",
-      "handle": "wmiddelkoop",
-      "createdAt": "2026-12-28T21:44:17+00:00",
-      "createdAtMs": 1798494257000,
-      "likes": 160,
-      "retweets": 16,
-      "url": "https://x.com/wmiddelkoop/status/2137665970759975315",
-      "avatar": null,
-      "slot": "engagement",
-      "slot_order": 7,
-      "engagementScore": 176,
-      "views": 19708
+      "engagementScore": 325,
+      "views": 12664
     },
     {
       "id": "2137921075447034354",
@@ -236,14 +220,14 @@
       "handle": "BambroughKevin",
       "createdAt": "2026-12-29T14:37:59+00:00",
       "createdAtMs": 1798555079000,
-      "likes": 143,
-      "retweets": 15,
+      "likes": 150,
+      "retweets": 17,
       "url": "https://x.com/BambroughKevin/status/2137921075447034354",
       "avatar": null,
       "slot": "engagement",
-      "slot_order": 8,
-      "engagementScore": 158,
-      "views": 11442
+      "slot_order": 7,
+      "engagementScore": 167,
+      "views": 12524
     },
     {
       "id": "2137883123773780228",
@@ -252,14 +236,13 @@
       "handle": "JoshYoung",
       "createdAt": "2026-12-29T12:07:11+00:00",
       "createdAtMs": 1798546031000,
-      "likes": 131,
-      "retweets": 8,
+      "likes": 145,
+      "retweets": 10,
       "url": "https://x.com/JoshYoung/status/2137883123773780228",
       "avatar": null,
       "slot": "engagement",
-      "slot_order": 9,
-      "engagementScore": 139,
-      "views": 14788
+      "slot_order": 8,
+      "engagementScore": 155
     },
     {
       "id": "2137973719238680597",
@@ -268,14 +251,14 @@
       "handle": "tferriss",
       "createdAt": "2026-12-29T18:07:10+00:00",
       "createdAtMs": 1798567630000,
-      "likes": 80,
-      "retweets": 5,
+      "likes": 116,
+      "retweets": 9,
       "url": "https://x.com/tferriss/status/2137973719238680597",
       "avatar": null,
       "slot": "engagement",
-      "slot_order": 10,
-      "engagementScore": 85,
-      "views": 16376,
+      "slot_order": 9,
+      "engagementScore": 125,
+      "views": 24334,
       "media_url": "https://pbs.twimg.com/media/HaubJkTXoAA9HFZ.jpg",
       "media_alt": "Attached post media"
     },
@@ -286,14 +269,32 @@
       "handle": "BarbarianCap",
       "createdAt": "2026-12-29T01:42:09+00:00",
       "createdAtMs": 1798508529000,
-      "likes": 41,
-      "retweets": 1,
+      "likes": 42,
+      "retweets": 2,
       "url": "https://x.com/BarbarianCap/status/2137725828687675548",
       "avatar": null,
       "slot": "engagement",
+      "slot_order": 10,
+      "engagementScore": 44,
+      "views": 9086
+    },
+    {
+      "id": "2138022844617601280",
+      "text": "🎢#Uranium #mining #stocks rose sharply at today's open📈⛏️ but markets went risk-off on rising treasury yields😱 other #metals sinking🪙⤵️ in last throes of tax loss selling🚮 putting them back on the Boxing Week Sale rack📉🛒 with #U3O8 contracts price at a record high🌟😎 as 2026 clocks out with highest #Nuclear fuel demand growth in 40 years!🌋⚛️⛽️🤠🐂",
+      "author": "quakes99",
+      "handle": "quakes99",
+      "createdAt": "2026-12-29T21:22:23+00:00",
+      "createdAtMs": 1798579343000,
+      "likes": 33,
+      "retweets": 5,
+      "url": "https://x.com/quakes99/status/2138022844617601280",
+      "avatar": null,
+      "slot": "engagement",
       "slot_order": 11,
-      "engagementScore": 42,
-      "views": 8604
+      "engagementScore": 38,
+      "views": 2407,
+      "media_url": "https://pbs.twimg.com/media/HavIBfPaIAASm44.jpg?name=orig",
+      "media_alt": "Attached post media"
     },
     {
       "id": "2137964386434359575",
@@ -302,14 +303,14 @@
       "handle": "colonelhomsi",
       "createdAt": "2026-12-29T17:30:05+00:00",
       "createdAtMs": 1798565405000,
-      "likes": 27,
-      "retweets": 6,
+      "likes": 31,
+      "retweets": 7,
       "url": "https://x.com/colonelhomsi/status/2137964386434359575",
       "avatar": null,
       "slot": "engagement",
       "slot_order": 12,
-      "engagementScore": 33,
-      "views": 916
+      "engagementScore": 38,
+      "views": 1104
     }
   ]
 }
