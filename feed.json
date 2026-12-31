@@ -1,394 +1,334 @@
 {
-  "ok": false,
-  "status": "failed",
+  "ok": true,
+  "status": "partial",
   "diagnostics": {
-    "attemptedAt": "2026-12-31T09:19:15.986872+00:00",
+    "attemptedAt": "2026-12-31T21:15:43.752360+00:00",
     "provider": "FxTwitter public (free)",
     "identity": null,
     "accountsRequested": 16,
-    "accountsSucceeded": 1,
+    "accountsSucceeded": 15,
     "sources": {
       "zerohedge": {
-        "ok": false,
-        "posts": 0,
-        "checkedAt": "2026-12-31T09:19:22.658512+00:00",
-        "error": {
-          "code": "HTTPError",
-          "detail": "Free provider unavailable"
-        }
+        "ok": true,
+        "posts": 15,
+        "checkedAt": "2026-12-31T21:15:43.833346+00:00",
+        "error": null
       },
       "KobeissiLetter": {
-        "ok": false,
-        "posts": 0,
-        "checkedAt": "2026-12-31T09:19:29.670996+00:00",
-        "error": {
-          "code": "HTTPError",
-          "detail": "Free provider unavailable"
-        }
+        "ok": true,
+        "posts": 19,
+        "checkedAt": "2026-12-31T21:15:46.760510+00:00",
+        "error": null
       },
       "BambroughKevin": {
-        "ok": false,
-        "posts": 0,
-        "checkedAt": "2026-12-31T09:19:36.623767+00:00",
-        "error": {
-          "code": "HTTPError",
-          "detail": "Free provider unavailable"
-        }
+        "ok": true,
+        "posts": 11,
+        "checkedAt": "2026-12-31T21:15:49.872348+00:00",
+        "error": null
       },
       "hkuppy": {
         "ok": false,
         "posts": 0,
-        "checkedAt": "2026-12-31T09:19:51.081169+00:00",
+        "checkedAt": "2026-12-31T21:15:56.509401+00:00",
         "error": {
           "code": "HTTPError",
           "detail": "Free provider unavailable"
         }
       },
       "quakes99": {
-        "ok": false,
-        "posts": 0,
-        "checkedAt": "2026-12-31T09:19:58.097573+00:00",
-        "error": {
-          "code": "HTTPError",
-          "detail": "Free provider unavailable"
-        }
+        "ok": true,
+        "posts": 3,
+        "checkedAt": "2026-12-31T21:15:59.192254+00:00",
+        "error": null
       },
       "WatcherGuru": {
-        "ok": false,
-        "posts": 0,
-        "checkedAt": "2026-12-31T09:20:05.179369+00:00",
-        "error": {
-          "code": "HTTPError",
-          "detail": "Free provider unavailable"
-        }
+        "ok": true,
+        "posts": 15,
+        "checkedAt": "2026-12-31T21:15:59.650179+00:00",
+        "error": null
       },
       "nntaleb": {
-        "ok": false,
-        "posts": 0,
-        "checkedAt": "2026-12-31T09:20:12.558142+00:00",
-        "error": {
-          "code": "HTTPError",
-          "detail": "Free provider unavailable"
-        }
+        "ok": true,
+        "posts": 12,
+        "checkedAt": "2026-12-31T21:16:02.877099+00:00",
+        "error": null
       },
       "tferriss": {
-        "ok": false,
-        "posts": 0,
-        "checkedAt": "2026-12-31T09:20:19.707610+00:00",
-        "error": {
-          "code": "HTTPError",
-          "detail": "Free provider unavailable"
-        }
+        "ok": true,
+        "posts": 8,
+        "checkedAt": "2026-12-31T21:16:05.111290+00:00",
+        "error": null
       },
       "JohnPolomny": {
-        "ok": false,
-        "posts": 0,
-        "checkedAt": "2026-12-31T09:20:29.056100+00:00",
-        "error": {
-          "code": "HTTPError",
-          "detail": "Free provider unavailable"
-        }
+        "ok": true,
+        "posts": 1,
+        "checkedAt": "2026-12-31T21:16:08.164632+00:00",
+        "error": null
       },
       "SantiagoAuFund": {
-        "ok": false,
-        "posts": 0,
-        "checkedAt": "2026-12-31T09:20:38.291507+00:00",
-        "error": {
-          "code": "HTTPError",
-          "detail": "Free provider unavailable"
-        }
+        "ok": true,
+        "posts": 9,
+        "checkedAt": "2026-12-31T21:16:10.321804+00:00",
+        "error": null
       },
       "BarbarianCap": {
-        "ok": false,
-        "posts": 0,
-        "checkedAt": "2026-12-31T09:20:48.447008+00:00",
-        "error": {
-          "code": "HTTPError",
-          "detail": "Free provider unavailable"
-        }
+        "ok": true,
+        "posts": 12,
+        "checkedAt": "2026-12-31T21:16:14.938422+00:00",
+        "error": null
       },
       "JoshYoung": {
-        "ok": false,
-        "posts": 0,
-        "checkedAt": "2026-12-31T09:20:55.467895+00:00",
-        "error": {
-          "code": "HTTPError",
-          "detail": "Free provider unavailable"
-        }
+        "ok": true,
+        "posts": 8,
+        "checkedAt": "2026-12-31T21:16:17.096016+00:00",
+        "error": null
       },
       "wmiddelkoop": {
-        "ok": false,
-        "posts": 0,
-        "checkedAt": "2026-12-31T09:21:02.630251+00:00",
-        "error": {
-          "code": "HTTPError",
-          "detail": "Free provider unavailable"
-        }
+        "ok": true,
+        "posts": 12,
+        "checkedAt": "2026-12-31T21:16:18.114249+00:00",
+        "error": null
       },
       "White_Rabbit_OG": {
-        "ok": false,
-        "posts": 0,
-        "checkedAt": "2026-12-31T09:21:16.455194+00:00",
-        "error": {
-          "code": "HTTPError",
-          "detail": "Free provider unavailable"
-        }
+        "ok": true,
+        "posts": 13,
+        "checkedAt": "2026-12-31T21:16:20.366405+00:00",
+        "error": null
       },
       "colonelhomsi": {
         "ok": true,
         "posts": 13,
-        "checkedAt": "2026-12-31T09:21:25.020856+00:00",
+        "checkedAt": "2026-12-31T21:16:21.723619+00:00",
         "error": null
       },
       "HydroGraphInc": {
-        "ok": false,
-        "posts": 0,
-        "checkedAt": "2026-12-31T09:21:32.119520+00:00",
-        "error": {
-          "code": "HTTPError",
-          "detail": "Free provider unavailable"
-        }
+        "ok": true,
+        "posts": 19,
+        "checkedAt": "2026-12-31T21:16:23.785068+00:00",
+        "error": null
       }
     },
     "errors": [
-      "zerohedge",
-      "KobeissiLetter",
-      "BambroughKevin",
-      "hkuppy",
-      "quakes99",
-      "WatcherGuru",
-      "nntaleb",
-      "tferriss",
-      "JohnPolomny",
-      "SantiagoAuFund",
-      "BarbarianCap",
-      "JoshYoung",
-      "wmiddelkoop",
-      "White_Rabbit_OG",
-      "HydroGraphInc"
+      "hkuppy"
     ],
-    "status": "failed"
+    "status": "partial"
   },
   "count": 12,
   "accountsWithPosts": 12,
-  "fetchedAt": "2026-12-29T23:01:36.354668+00:00",
+  "fetchedAt": "2026-12-31T21:16:31.330606+00:00",
   "windowHours": 24,
   "curation": "top12_engagement_no_economist",
   "errors": [
-    "zerohedge",
-    "KobeissiLetter",
-    "BambroughKevin",
-    "hkuppy",
-    "quakes99",
-    "WatcherGuru",
-    "nntaleb",
-    "tferriss",
-    "JohnPolomny",
-    "SantiagoAuFund",
-    "BarbarianCap",
-    "JoshYoung",
-    "wmiddelkoop",
-    "White_Rabbit_OG",
-    "HydroGraphInc"
+    "hkuppy"
   ],
   "posts": [
     {
-      "id": "2137942305105690714",
-      "text": "JUST IN: Claude users are canceling their subscriptions over Anthropic's hidden tracking tool, Axios reports.",
+      "id": "2138659084425732098",
+      "text": "JUST IN: 🇺🇸🇮🇷 US seizes $475,000,000 in cryptocurrency linked to Iran. \n\nUS will distribute it to more than 1,300 American servicemembers, civilian contractors, and surviving Gold Star families impacted by Iranian-sponsored terrorist attacks in Iraq and Afghanistan between 2003 and 2019.",
       "author": "WatcherGuru",
       "handle": "WatcherGuru",
-      "createdAt": "2026-12-29T16:02:21+00:00",
-      "createdAtMs": 1798560141000,
-      "likes": 8111,
-      "retweets": 714,
-      "url": "https://x.com/WatcherGuru/status/2137942305105690714",
+      "createdAt": "2026-12-31T15:30:34+00:00",
+      "createdAtMs": 1798731034000,
+      "likes": 10209,
+      "retweets": 1040,
+      "url": "https://x.com/WatcherGuru/status/2138659084425732098",
       "avatar": null,
       "slot": "engagement",
       "slot_order": 1,
-      "engagementScore": 8825,
-      "views": 622057
+      "engagementScore": 11249,
+      "views": 577595
     },
     {
-      "id": "2137920028309905443",
-      "text": "BREAKING: President Trump says Iran is \"desperate to make a deal\" and calls on unity between the Democrats and Republicans to end the war \"immediately.\"",
+      "id": "2138645104214614144",
+      "text": "BREAKING: The US 10Y Note Yield surges to 5.18%, its highest level since October 14th, amid reports that President Trump is preparing to bomb Iran.\n\nOil prices are now up over +5% on the day and trading above $80/barrel.",
       "author": "KobeissiLetter",
       "handle": "KobeissiLetter",
-      "createdAt": "2026-12-29T14:33:50+00:00",
-      "createdAtMs": 1798554830000,
-      "likes": 2847,
-      "retweets": 224,
-      "url": "https://x.com/KobeissiLetter/status/2137920028309905443",
+      "createdAt": "2026-12-31T14:35:01+00:00",
+      "createdAtMs": 1798727701000,
+      "likes": 3960,
+      "retweets": 548,
+      "url": "https://x.com/KobeissiLetter/status/2138645104214614144",
       "avatar": null,
       "slot": "engagement",
       "slot_order": 2,
-      "engagementScore": 3071,
-      "views": 291186,
-      "media_url": "https://pbs.twimg.com/media/HatqsSXWMAAKaTF.jpg?name=orig",
+      "engagementScore": 4508,
+      "views": 355474,
+      "media_url": "https://pbs.twimg.com/media/Ha3-IYqXsAAwPYy.png?name=orig",
       "media_alt": "Attached post media"
     },
     {
-      "id": "2138015810434289682",
-      "text": "Look at him: I bet not a single one of his ancestors got close to \"Judea and Samaria\" before recent times.\n\nLand thieves.",
-      "author": "nntaleb",
-      "handle": "nntaleb",
-      "createdAt": "2026-12-29T20:54:26+00:00",
-      "createdAtMs": 1798577666000,
-      "likes": 1409,
-      "retweets": 146,
-      "url": "https://x.com/nntaleb/status/2138015810434289682",
+      "id": "2138701769253195869",
+      "text": "AI Spyware Fiasco Explodes: Anthropic Sued Over Claude's Secret Scanner... And Now ChatGPT Caught Uploading Private Code https://www.zerohedge.com/ai/ai-spyware-fiasco-explodes-anthropic-sued-over-claudes-secret-scanner-and-now-chatgpt-caught?img=1245256",
+      "author": "zerohedge",
+      "handle": "zerohedge",
+      "createdAt": "2026-12-31T18:20:11+00:00",
+      "createdAtMs": 1798741211000,
+      "likes": 1401,
+      "retweets": 417,
+      "url": "https://x.com/zerohedge/status/2138701769253195869",
       "avatar": null,
       "slot": "engagement",
       "slot_order": 3,
-      "engagementScore": 1555,
-      "views": 42993
+      "engagementScore": 1818,
+      "views": 74284
     },
     {
-      "id": "2138009305668288922",
-      "text": "*FBI PROBES THEFT OF GOOGLE’S STATE OF THE ART AI MODEL: FT\n\nnot looking good for the weights",
-      "author": "zerohedge",
-      "handle": "zerohedge",
-      "createdAt": "2026-12-29T20:28:35+00:00",
-      "createdAtMs": 1798576115000,
-      "likes": 1063,
-      "retweets": 69,
-      "url": "https://x.com/zerohedge/status/2138009305668288922",
+      "id": "2138616429326786887",
+      "text": "Bullshit busting DUJOUR: Beware these nonsensical geo-graphics. For instance, in France you employer must pay, in addition, up to 42% of the salary in additonal charges.",
+      "author": "nntaleb",
+      "handle": "nntaleb",
+      "createdAt": "2026-12-31T12:41:04+00:00",
+      "createdAtMs": 1798720864000,
+      "likes": 438,
+      "retweets": 30,
+      "url": "https://x.com/nntaleb/status/2138616429326786887",
       "avatar": null,
       "slot": "engagement",
       "slot_order": 4,
-      "engagementScore": 1132,
-      "views": 119615
+      "engagementScore": 468,
+      "views": 50949,
+      "media_url": "https://pbs.twimg.com/media/Ha3jqvvWQAAFLlj.jpg?name=orig",
+      "media_alt": "Attached post media"
     },
     {
-      "id": "2137712209106964495",
-      "text": "A board member just bought another $25m of $UTI. Almost $60m of purchases this month. $UTI is currently my largest position, as I’m wildly bullish trade schools (trade schools which includes $LINC, is my largest sector weighting). \n\nMaybe, just maybe, the insiders finally see the enrollment data inflecting…?? \n\nI certainly see sentiment about 4-year colleges going south, and have always expected kids to eventually pivot towards trade schools. It just seems so obvious that you go to where you get the highest ROIC on your tuition dollars and time.\n\nThen again, maybe the board member just sees a real cheap stock, without the acceleration in enrollments… but, it sure ain’t bearish…🤞🤞",
-      "author": "hkuppy",
-      "handle": "hkuppy",
-      "createdAt": "2026-12-29T00:48:02+00:00",
-      "createdAtMs": 1798505282000,
-      "likes": 381,
-      "retweets": 24,
-      "url": "https://x.com/hkuppy/status/2137712209106964495",
+      "id": "2138563322203324537",
+      "text": "Remember this picture the next time you hear a Pope ask the Holy Spirit to break down walls and an exclusionary mindset",
+      "author": "SantiagoAuFund",
+      "handle": "SantiagoAuFund",
+      "createdAt": "2026-12-31T09:10:03+00:00",
+      "createdAtMs": 1798708203000,
+      "likes": 315,
+      "retweets": 32,
+      "url": "https://x.com/SantiagoAuFund/status/2138563322203324537",
       "avatar": null,
       "slot": "engagement",
       "slot_order": 5,
-      "engagementScore": 405,
-      "views": 48501
+      "engagementScore": 347,
+      "views": 15112,
+      "media_url": "https://pbs.twimg.com/media/Ha2z-7OWQAAta0H.jpg?name=orig",
+      "media_alt": "Attached post media"
     },
     {
-      "id": "2137855832104804385",
-      "text": "Those who equate acknowledgement and understanding with advocacy and support will never be able to properly analyze a situation with which they personally do not agree",
-      "author": "SantiagoAuFund",
-      "handle": "SantiagoAuFund",
-      "createdAt": "2026-12-29T10:18:44+00:00",
-      "createdAtMs": 1798539524000,
-      "likes": 299,
-      "retweets": 26,
-      "url": "https://x.com/SantiagoAuFund/status/2137855832104804385",
+      "id": "2138639048000389135",
+      "text": "Thanks for following this account in 2026\n\nHope you all will have a great and healthy 2027",
+      "author": "wmiddelkoop",
+      "handle": "wmiddelkoop",
+      "createdAt": "2026-12-31T14:10:57+00:00",
+      "createdAtMs": 1798726257000,
+      "likes": 261,
+      "retweets": 1,
+      "url": "https://x.com/wmiddelkoop/status/2138639048000389135",
       "avatar": null,
       "slot": "engagement",
       "slot_order": 6,
-      "engagementScore": 325,
-      "views": 12664
+      "engagementScore": 262,
+      "views": 7421,
+      "media_url": "https://pbs.twimg.com/media/Ha344CWXMAAiaj_.jpg?name=orig",
+      "media_alt": "Attached post media"
     },
     {
-      "id": "2137921075447034354",
-      "text": "Amazingly Turbostratic Fractal Graphene that is 100% SP2 bonding is truly a wonder material.  \n\nI think 2027 will be the year that this is recognized in the market place and the mainstream media. \n\nSo, I’ll do a little thread about this material so people understand the mystery and the potential prize as I see it. $hg $hgraf",
-      "author": "BambroughKevin",
-      "handle": "BambroughKevin",
-      "createdAt": "2026-12-29T14:37:59+00:00",
-      "createdAtMs": 1798555079000,
-      "likes": 150,
-      "retweets": 17,
-      "url": "https://x.com/BambroughKevin/status/2137921075447034354",
+      "id": "2138655515051782246",
+      "text": "On behalf of my daughter, thank you @elonmusk $SPCX",
+      "author": "JoshYoung",
+      "handle": "JoshYoung",
+      "createdAt": "2026-12-31T15:16:23+00:00",
+      "createdAtMs": 1798730183000,
+      "likes": 254,
+      "retweets": 6,
+      "url": "https://x.com/JoshYoung/status/2138655515051782246",
       "avatar": null,
       "slot": "engagement",
       "slot_order": 7,
-      "engagementScore": 167,
-      "views": 12524
+      "engagementScore": 260,
+      "views": 9510,
+      "media_url": "https://pbs.twimg.com/media/Ha4H2pGWwAEThEv.jpg?name=orig",
+      "media_alt": "Attached post media"
     },
     {
-      "id": "2137883123773780228",
-      "text": "It's cheaper to buy oil in the stock market than to drill for it. Again. \n\nI'm sharing my top 10 ideas for 2027 on Bison Insights. This is my top idea.",
-      "author": "JoshYoung",
-      "handle": "JoshYoung",
-      "createdAt": "2026-12-29T12:07:11+00:00",
-      "createdAtMs": 1798546031000,
-      "likes": 145,
-      "retweets": 10,
-      "url": "https://x.com/JoshYoung/status/2137883123773780228",
+      "id": "2138678355226476902",
+      "text": "Happy new year and may 2027 be a very prosperous one.\n\nWishing everyone good health as well! \n\nAll things considered… the years pretty good despite being so far off the peak.  Hoping we see new all time highs achieved as the order/contract book grows. \n\nAnd sorry for being so obsessed with graphene.  I’ll try to blend in more of my thoughts on other sectors and health protocols / developments.  \n\nCheers!",
+      "author": "BambroughKevin",
+      "handle": "BambroughKevin",
+      "createdAt": "2026-12-31T16:47:09+00:00",
+      "createdAtMs": 1798735629000,
+      "likes": 182,
+      "retweets": 6,
+      "url": "https://x.com/BambroughKevin/status/2138678355226476902",
       "avatar": null,
       "slot": "engagement",
       "slot_order": 8,
-      "engagementScore": 155
+      "engagementScore": 188,
+      "views": 4361,
+      "media_url": "https://pbs.twimg.com/media/Ha4coERXQAANGdK.jpg?name=orig",
+      "media_alt": "Attached post media"
     },
     {
-      "id": "2137973719238680597",
-      "text": "What to Give Your Aging Parents — Dr. Rhonda Patrick",
-      "author": "tferriss",
-      "handle": "tferriss",
-      "createdAt": "2026-12-29T18:07:10+00:00",
-      "createdAtMs": 1798567630000,
-      "likes": 116,
-      "retweets": 9,
-      "url": "https://x.com/tferriss/status/2137973719238680597",
+      "id": "2138410585549365563",
+      "text": "Houthis in the liberated areas of Taiz.\nThe people welcome them as liberators!",
+      "author": "colonelhomsi",
+      "handle": "colonelhomsi",
+      "createdAt": "2026-12-30T23:03:07+00:00",
+      "createdAtMs": 1798671787000,
+      "likes": 72,
+      "retweets": 12,
+      "url": "https://x.com/colonelhomsi/status/2138410585549365563",
       "avatar": null,
       "slot": "engagement",
       "slot_order": 9,
-      "engagementScore": 125,
-      "views": 24334,
-      "media_url": "https://pbs.twimg.com/media/HaubJkTXoAA9HFZ.jpg",
-      "media_alt": "Attached post media"
+      "engagementScore": 84,
+      "views": 2142
     },
     {
-      "id": "2137725828687675548",
-      "text": "Podcast round-up from the past week or so\n1/n",
-      "author": "BarbarianCap",
-      "handle": "BarbarianCap",
-      "createdAt": "2026-12-29T01:42:09+00:00",
-      "createdAtMs": 1798508529000,
-      "likes": 42,
+      "id": "2138385144960749890",
+      "text": "Today, with #Nuclear fuel demand growing in 2026 by largest amount in 40 years📶⛽️⚛️🏗️🌏 as term #U3O8 is UP +14% YTD at a nominal record high of $98.50🌋😎 while Spot is UP +10% YTD📈 held firm at $89.75 by a widening supply deficit↕️🛢️☢️🗜️ #Uranium #stocks held a year-end clearance sale🔥🛒with risk-off markets tanking🇨🇦🇺🇸⤵️ as traders freaked out over Fed minutes📝😱 while investors dumped this year's losers to claim tax savings🚮🙂 and fund managers groomed their year-end reports by cutting out the dogs🐩✂️ so they look good for their clients⭐️💇 as we head towards last trading day of the year!🎆🍾🥂🥳",
+      "author": "quakes99",
+      "handle": "quakes99",
+      "createdAt": "2026-12-30T21:22:02+00:00",
+      "createdAtMs": 1798665722000,
+      "likes": 68,
       "retweets": 2,
-      "url": "https://x.com/BarbarianCap/status/2137725828687675548",
+      "url": "https://x.com/quakes99/status/2138385144960749890",
       "avatar": null,
       "slot": "engagement",
       "slot_order": 10,
-      "engagementScore": 44,
-      "views": 9086
-    },
-    {
-      "id": "2138022844617601280",
-      "text": "🎢#Uranium #mining #stocks rose sharply at today's open📈⛏️ but markets went risk-off on rising treasury yields😱 other #metals sinking🪙⤵️ in last throes of tax loss selling🚮 putting them back on the Boxing Week Sale rack📉🛒 with #U3O8 contracts price at a record high🌟😎 as 2026 clocks out with highest #Nuclear fuel demand growth in 40 years!🌋⚛️⛽️🤠🐂",
-      "author": "quakes99",
-      "handle": "quakes99",
-      "createdAt": "2026-12-29T21:22:23+00:00",
-      "createdAtMs": 1798579343000,
-      "likes": 33,
-      "retweets": 5,
-      "url": "https://x.com/quakes99/status/2138022844617601280",
-      "avatar": null,
-      "slot": "engagement",
-      "slot_order": 11,
-      "engagementScore": 38,
-      "views": 2407,
-      "media_url": "https://pbs.twimg.com/media/HavIBfPaIAASm44.jpg?name=orig",
+      "engagementScore": 70,
+      "views": 4578,
+      "media_url": "https://pbs.twimg.com/media/Ha0KPqqaYAAZ8y0.png?name=orig",
       "media_alt": "Attached post media"
     },
     {
-      "id": "2137964386434359575",
-      "text": "In the Kupyansk sector, soldiers of the Russian armed forces performed a truly heroic act and evacuated and saved 13 civilians!\n\nLet us thank them for this!",
-      "author": "colonelhomsi",
-      "handle": "colonelhomsi",
-      "createdAt": "2026-12-29T17:30:05+00:00",
-      "createdAtMs": 1798565405000,
-      "likes": 31,
-      "retweets": 7,
-      "url": "https://x.com/colonelhomsi/status/2137964386434359575",
+      "id": "2138729655507238991",
+      "text": "Alzheimer's Runs in My Family. Here's What I Did at 49",
+      "author": "tferriss",
+      "handle": "tferriss",
+      "createdAt": "2026-12-31T20:11:00+00:00",
+      "createdAtMs": 1798747860000,
+      "likes": 32,
+      "retweets": 3,
+      "url": "https://x.com/tferriss/status/2138729655507238991",
+      "avatar": null,
+      "slot": "engagement",
+      "slot_order": 11,
+      "engagementScore": 35,
+      "views": 8028,
+      "media_url": "https://pbs.twimg.com/media/Hau2_4uWEAAIGct.jpg",
+      "media_alt": "Attached post media"
+    },
+    {
+      "id": "2138633415855317012",
+      "text": "The American Eater Wins Again",
+      "author": "BarbarianCap",
+      "handle": "BarbarianCap",
+      "createdAt": "2026-12-31T13:48:34+00:00",
+      "createdAtMs": 1798724914000,
+      "likes": 4,
+      "retweets": 0,
+      "url": "https://x.com/BarbarianCap/status/2138633415855317012",
       "avatar": null,
       "slot": "engagement",
       "slot_order": 12,
-      "engagementScore": 38,
-      "views": 1104
+      "engagementScore": 4,
+      "views": 1076
     }
-  ],
-  "error": "FxTwitter public (free) HTTPError: Free provider unavailable"
+  ]
 }

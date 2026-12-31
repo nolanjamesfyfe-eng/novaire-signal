@@ -1,7 +1,7 @@
 {
   "ath_reference": {
     "cad": 167029.0,
-    "captured_at_utc": "2026-12-31T09:18:58.403620+00:00",
+    "captured_at_utc": "2026-12-31T21:15:21.794752+00:00",
     "scope": "tfsa_ws",
     "source": "Google Sheet \u00b7 TFSA/WS \u00b7 ATH row"
   },
@@ -2649,6 +2649,21 @@
       "captured_at_utc": "2026-12-31T09:18:58.403620+00:00",
       "market_date": "2026-12-30",
       "net_worth_cad": 102314.7,
+      "source": "Google Sheet daily close"
+    },
+    {
+      "accounts": {
+        "rrsp": {
+          "cad": 8986.0
+        },
+        "tfsa_ws": {
+          "cad": 97456.48,
+          "usd": 67441.6
+        }
+      },
+      "captured_at_utc": "2026-12-31T21:15:21.794752+00:00",
+      "market_date": "2026-12-31",
+      "net_worth_cad": 106442.48,
       "source": "Google Sheet daily close"
     }
   ],
