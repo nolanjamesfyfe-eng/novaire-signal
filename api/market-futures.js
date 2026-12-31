@@ -117,7 +117,7 @@ export function parseYahooChart(payload, period = 'futures session') {
 }
 
 async function fetchQuote(meta, period) {
-  const url = `https://query1.finance.yahoo.com/v8/finance/chart/${encodeURIComponent(meta.symbol)}?range=5d&interval=1d`;
+  const url = `https://query1.finance.yahoo.com/v8/finance/chart/${encodeURIComponent(meta.symbol)}?range=1mo&interval=1d`;
   const response = await fetch(url, {
     headers: { 'User-Agent': 'NovaireSignal/1.0' },
   });

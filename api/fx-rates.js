@@ -55,7 +55,7 @@ async function fetchYahooFx(code) {
   const controller = new AbortController();
   const timer = setTimeout(() => controller.abort(), 5000);
   try {
-    const r = await fetch(`https://query1.finance.yahoo.com/v8/finance/chart/${code}%3DX?range=5d&interval=1d`,
+    const r = await fetch(`https://query1.finance.yahoo.com/v8/finance/chart/${code}%3DX?range=1mo&interval=1d`,
       {headers: {'User-Agent': YAHOO_UA}, signal: controller.signal});
     if (!r.ok) throw new Error(`Yahoo HTTP ${r.status}`);
     return parseYahooFx(await r.json());

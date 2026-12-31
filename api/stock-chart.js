@@ -172,7 +172,10 @@ export function aggregateCompletedWeeks(payload, symbol, nowSeconds = Date.now()
 }
 
 export default async function handler(req, res) {
-  const symbol = String(req.query?.symbol || '').trim().toUpperCase();
+  const EXCHANGE_SUFFIXES = { CVE: '.V', TSE: '.TO', CNSX: '.CN', ASX: '.AX' };
+  let symbol = String(req.query?.symbol || '').trim().toUpperCase();
+  const prefixed = symbol.match(/^([A-Z]+):([A-Z0-9.-]+)$/);
+  if (prefixed && EXCHANGE_SUFFIXES[prefixed[1]]) symbol = prefixed[2] + EXCHANGE_SUFFIXES[prefixed[1]];
   if (!ALLOWED.test(symbol)) return res.status(400).json({ error: 'Invalid symbol' });
   try {
     const fetchPayload = async sourceSymbol => {

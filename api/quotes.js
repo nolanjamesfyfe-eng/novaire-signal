@@ -19,7 +19,7 @@ export function parseChart(payload) {
 }
 
 async function quote(symbol) {
-  const r = await fetch(`https://query1.finance.yahoo.com/v8/finance/chart/${encodeURIComponent(symbol)}?range=5d&interval=1d`, { headers: UA });
+  const r = await fetch(`https://query1.finance.yahoo.com/v8/finance/chart/${encodeURIComponent(symbol)}?range=1mo&interval=1d`, { headers: UA });
   if (!r.ok) throw new Error(`${symbol}: HTTP ${r.status}`);
   const q = parseChart(await r.json());
   if (!q) throw new Error(`${symbol}: no data`);

@@ -1946,6 +1946,7 @@ EXCHANGE_TO_TICKER = {
     "BQSSF":    "BQSSF",
     "CVE:EU":   "EU.V",
     "TSE:YGR":  "YGR.TO",
+    "CVE:YEG":  "YEG.V",
 }
 
 DISPLAY_OVERRIDES = {
@@ -2031,7 +2032,7 @@ def fetch_holdings_from_gsheet():
         allocation_pct = parse_percent(row[12])
         sector      = row[15].strip() if len(row) > 15 else "Other"
 
-        ticker = EXCHANGE_TO_TICKER.get(ex_ticker, ex_ticker)
+        ticker = EXCHANGE_TO_TICKER.get(ex_ticker) or yahoo_symbol(ex_ticker)
         if not ticker or not shares_str or ticker in seen:
             continue
         seen.add(ticker)
@@ -2247,7 +2248,7 @@ def fetch_portfolio(usdcad=1.365, audusd=0.63):
 
         try:
             t = yf.Ticker(yahoo_symbol(ticker))
-            hist = t.history(period="5d", auto_adjust=True)
+            hist = t.history(period="1mo", auto_adjust=True)
             hist = hist[hist["Close"].notna()]
             if len(hist) >= 2:
                 p   = float(hist["Close"].iloc[-1])
@@ -2715,7 +2716,7 @@ def fetch_market_futures():
         try:
             response = requests.get(
                 f"https://query1.finance.yahoo.com/v8/finance/chart/{quote(symbol, safe='')}",
-                params={"range": "5d", "interval": "1d"},
+                params={"range": "1mo", "interval": "1d"},
                 headers={"User-Agent": "NovaireSignal/1.0"},
                 timeout=10,
             )
@@ -2737,7 +2738,7 @@ def fetch_market_indices():
         try:
             response = requests.get(
                 f"https://query1.finance.yahoo.com/v8/finance/chart/{quote(symbol, safe='')}",
-                params={"range": "5d", "interval": "1d"},
+                params={"range": "1mo", "interval": "1d"},
                 headers={"User-Agent": "NovaireSignal/1.0"},
                 timeout=10,
             )
@@ -2775,7 +2776,7 @@ def fetch_market_signals():
                for symbol, meta in MARKET_SIGNALS.items()}
     try:
         response = requests.get("https://query1.finance.yahoo.com/v8/finance/chart/NKE",
-                                params={"range": "5d", "interval": "1d"},
+                                params={"range": "1mo", "interval": "1d"},
                                 headers={"User-Agent": "NovaireSignal/1.0"}, timeout=10)
         parsed = parse_yahoo_chart_quote(response.json(), period="NYSE session")
         if parsed:
@@ -2823,7 +2824,7 @@ def fetch_rbob_crack():
     for symbol in ("RB=F", "CL=F"):
         response = requests.get(
             f"https://query1.finance.yahoo.com/v8/finance/chart/{quote(symbol, safe='')}",
-            params={"range": "5d", "interval": "1d"},
+            params={"range": "1mo", "interval": "1d"},
             headers={"User-Agent": "NovaireSignal/1.0"}, timeout=10)
         response.raise_for_status()
         payloads.append(response.json())
@@ -2834,7 +2835,7 @@ def fetch_diesel():
     """Fetch front-month NY Harbor ULSD and quote it in USD per barrel."""
     response = requests.get(
         f"https://query1.finance.yahoo.com/v8/finance/chart/{quote('HO=F', safe='')}",
-        params={"range": "5d", "interval": "1d"},
+        params={"range": "1mo", "interval": "1d"},
         headers={"User-Agent": "NovaireSignal/1.0"}, timeout=10)
     response.raise_for_status()
     parsed = parse_yahoo_chart_quote(response.json())
@@ -2854,7 +2855,7 @@ def fetch_yahoo_commodity_fallback():
     for key, symbol in mapping.items():
         response = requests.get(
             f"https://query1.finance.yahoo.com/v8/finance/chart/{quote(symbol, safe='')}",
-            params={"range": "5d", "interval": "1d"},
+            params={"range": "1mo", "interval": "1d"},
             headers={"User-Agent": "NovaireSignal/1.0"}, timeout=10)
         response.raise_for_status()
         parsed = parse_yahoo_chart_quote(response.json())
@@ -6319,7 +6320,7 @@ def main():
     if rrsp_meta.get("positions"):
         yahoo_to_symbol = {}
         for position in rrsp_meta["positions"]:
-            yahoo_ticker = EXCHANGE_TO_TICKER.get(position.get("sheet_symbol"), position["symbol"])
+            yahoo_ticker = EXCHANGE_TO_TICKER.get(position.get("sheet_symbol")) or yahoo_symbol(position.get("sheet_symbol") or position["symbol"])
             yahoo_to_symbol[yahoo_ticker] = position["symbol"]
         yahoo_quotes = {}
         apply_completed_close_changes(yahoo_quotes, list(yahoo_to_symbol))

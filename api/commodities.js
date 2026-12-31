@@ -72,7 +72,7 @@ async function fetchYahoo(symbol) {
   let lastError;
   for (const host of ['query1', 'query2']) {
     try {
-      const r = await timedFetch(`https://${host}.finance.yahoo.com/v8/finance/chart/${encodeURIComponent(meta.ticker)}?range=5d&interval=1d`,
+      const r = await timedFetch(`https://${host}.finance.yahoo.com/v8/finance/chart/${encodeURIComponent(meta.ticker)}?range=1mo&interval=1d`,
         {headers: {'User-Agent': YAHOO_UA}});
       if (!r.ok) throw new Error(`${meta.ticker}: Yahoo HTTP ${r.status}`);
       return parseYahooFuture(await r.json(), symbol, meta);
