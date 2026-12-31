@@ -1,126 +1,119 @@
 {
   "ok": true,
-  "status": "partial",
+  "status": "ok",
   "diagnostics": {
-    "attemptedAt": "2026-12-31T21:15:43.752360+00:00",
+    "attemptedAt": "2026-12-31T23:00:39.222876+00:00",
     "provider": "FxTwitter public (free)",
     "identity": null,
     "accountsRequested": 16,
-    "accountsSucceeded": 15,
+    "accountsSucceeded": 16,
     "sources": {
       "zerohedge": {
         "ok": true,
         "posts": 15,
-        "checkedAt": "2026-12-31T21:15:43.833346+00:00",
+        "checkedAt": "2026-12-31T23:00:39.281797+00:00",
         "error": null
       },
       "KobeissiLetter": {
         "ok": true,
         "posts": 19,
-        "checkedAt": "2026-12-31T21:15:46.760510+00:00",
+        "checkedAt": "2026-12-31T23:00:39.732753+00:00",
         "error": null
       },
       "BambroughKevin": {
         "ok": true,
-        "posts": 11,
-        "checkedAt": "2026-12-31T21:15:49.872348+00:00",
+        "posts": 12,
+        "checkedAt": "2026-12-31T23:00:41.021444+00:00",
         "error": null
       },
       "hkuppy": {
-        "ok": false,
-        "posts": 0,
-        "checkedAt": "2026-12-31T21:15:56.509401+00:00",
-        "error": {
-          "code": "HTTPError",
-          "detail": "Free provider unavailable"
-        }
+        "ok": true,
+        "posts": 8,
+        "checkedAt": "2026-12-31T23:00:43.054449+00:00",
+        "error": null
       },
       "quakes99": {
         "ok": true,
-        "posts": 3,
-        "checkedAt": "2026-12-31T21:15:59.192254+00:00",
+        "posts": 4,
+        "checkedAt": "2026-12-31T23:00:44.645972+00:00",
         "error": null
       },
       "WatcherGuru": {
         "ok": true,
         "posts": 15,
-        "checkedAt": "2026-12-31T21:15:59.650179+00:00",
+        "checkedAt": "2026-12-31T23:00:45.103850+00:00",
         "error": null
       },
       "nntaleb": {
         "ok": true,
-        "posts": 12,
-        "checkedAt": "2026-12-31T21:16:02.877099+00:00",
+        "posts": 10,
+        "checkedAt": "2026-12-31T23:00:48.030272+00:00",
         "error": null
       },
       "tferriss": {
         "ok": true,
         "posts": 8,
-        "checkedAt": "2026-12-31T21:16:05.111290+00:00",
+        "checkedAt": "2026-12-31T23:00:50.600741+00:00",
         "error": null
       },
       "JohnPolomny": {
         "ok": true,
         "posts": 1,
-        "checkedAt": "2026-12-31T21:16:08.164632+00:00",
+        "checkedAt": "2026-12-31T23:00:51.819166+00:00",
         "error": null
       },
       "SantiagoAuFund": {
         "ok": true,
         "posts": 9,
-        "checkedAt": "2026-12-31T21:16:10.321804+00:00",
+        "checkedAt": "2026-12-31T23:00:53.727905+00:00",
         "error": null
       },
       "BarbarianCap": {
         "ok": true,
         "posts": 12,
-        "checkedAt": "2026-12-31T21:16:14.938422+00:00",
+        "checkedAt": "2026-12-31T23:00:55.622631+00:00",
         "error": null
       },
       "JoshYoung": {
         "ok": true,
         "posts": 8,
-        "checkedAt": "2026-12-31T21:16:17.096016+00:00",
+        "checkedAt": "2026-12-31T23:00:56.820438+00:00",
         "error": null
       },
       "wmiddelkoop": {
         "ok": true,
-        "posts": 12,
-        "checkedAt": "2026-12-31T21:16:18.114249+00:00",
+        "posts": 11,
+        "checkedAt": "2026-12-31T23:00:58.709891+00:00",
         "error": null
       },
       "White_Rabbit_OG": {
         "ok": true,
         "posts": 13,
-        "checkedAt": "2026-12-31T21:16:20.366405+00:00",
+        "checkedAt": "2026-12-31T23:01:00.546369+00:00",
         "error": null
       },
       "colonelhomsi": {
         "ok": true,
         "posts": 13,
-        "checkedAt": "2026-12-31T21:16:21.723619+00:00",
+        "checkedAt": "2026-12-31T23:01:01.419019+00:00",
         "error": null
       },
       "HydroGraphInc": {
         "ok": true,
         "posts": 19,
-        "checkedAt": "2026-12-31T21:16:23.785068+00:00",
+        "checkedAt": "2026-12-31T23:01:02.478401+00:00",
         "error": null
       }
     },
-    "errors": [
-      "hkuppy"
-    ],
-    "status": "partial"
+    "errors": [],
+    "status": "ok"
   },
   "count": 12,
   "accountsWithPosts": 12,
-  "fetchedAt": "2026-12-31T21:16:31.330606+00:00",
+  "fetchedAt": "2026-12-31T23:01:14.060914+00:00",
   "windowHours": 24,
   "curation": "top12_engagement_no_economist",
-  "errors": [
-    "hkuppy"
-  ],
+  "errors": [],
   "posts": [
     {
       "id": "2138659084425732098",
@@ -129,14 +122,14 @@
       "handle": "WatcherGuru",
       "createdAt": "2026-12-31T15:30:34+00:00",
       "createdAtMs": 1798731034000,
-      "likes": 10209,
-      "retweets": 1040,
+      "likes": 11301,
+      "retweets": 1159,
       "url": "https://x.com/WatcherGuru/status/2138659084425732098",
       "avatar": null,
       "slot": "engagement",
       "slot_order": 1,
-      "engagementScore": 11249,
-      "views": 577595
+      "engagementScore": 12460,
+      "views": 691432
     },
     {
       "id": "2138645104214614144",
@@ -145,32 +138,32 @@
       "handle": "KobeissiLetter",
       "createdAt": "2026-12-31T14:35:01+00:00",
       "createdAtMs": 1798727701000,
-      "likes": 3960,
-      "retweets": 548,
+      "likes": 4236,
+      "retweets": 580,
       "url": "https://x.com/KobeissiLetter/status/2138645104214614144",
       "avatar": null,
       "slot": "engagement",
       "slot_order": 2,
-      "engagementScore": 4508,
-      "views": 355474,
+      "engagementScore": 4816,
+      "views": 385426,
       "media_url": "https://pbs.twimg.com/media/Ha3-IYqXsAAwPYy.png?name=orig",
       "media_alt": "Attached post media"
     },
     {
-      "id": "2138701769253195869",
-      "text": "AI Spyware Fiasco Explodes: Anthropic Sued Over Claude's Secret Scanner... And Now ChatGPT Caught Uploading Private Code https://www.zerohedge.com/ai/ai-spyware-fiasco-explodes-anthropic-sued-over-claudes-secret-scanner-and-now-chatgpt-caught?img=1245256",
+      "id": "2138748764982816992",
+      "text": "TRUMP TO APPLY 35% HEADLINE TARIFF TO CANADIAN AUTOS AND PARTS",
       "author": "zerohedge",
       "handle": "zerohedge",
-      "createdAt": "2026-12-31T18:20:11+00:00",
-      "createdAtMs": 1798741211000,
-      "likes": 1401,
-      "retweets": 417,
-      "url": "https://x.com/zerohedge/status/2138701769253195869",
+      "createdAt": "2026-12-31T21:26:56+00:00",
+      "createdAtMs": 1798752416000,
+      "likes": 1056,
+      "retweets": 122,
+      "url": "https://x.com/zerohedge/status/2138748764982816992",
       "avatar": null,
       "slot": "engagement",
       "slot_order": 3,
-      "engagementScore": 1818,
-      "views": 74284
+      "engagementScore": 1178,
+      "views": 85189
     },
     {
       "id": "2138616429326786887",
@@ -179,14 +172,14 @@
       "handle": "nntaleb",
       "createdAt": "2026-12-31T12:41:04+00:00",
       "createdAtMs": 1798720864000,
-      "likes": 438,
-      "retweets": 30,
+      "likes": 452,
+      "retweets": 31,
       "url": "https://x.com/nntaleb/status/2138616429326786887",
       "avatar": null,
       "slot": "engagement",
       "slot_order": 4,
-      "engagementScore": 468,
-      "views": 50949,
+      "engagementScore": 483,
+      "views": 53495,
       "media_url": "https://pbs.twimg.com/media/Ha3jqvvWQAAFLlj.jpg?name=orig",
       "media_alt": "Attached post media"
     },
@@ -197,33 +190,15 @@
       "handle": "SantiagoAuFund",
       "createdAt": "2026-12-31T09:10:03+00:00",
       "createdAtMs": 1798708203000,
-      "likes": 315,
-      "retweets": 32,
+      "likes": 326,
+      "retweets": 33,
       "url": "https://x.com/SantiagoAuFund/status/2138563322203324537",
       "avatar": null,
       "slot": "engagement",
       "slot_order": 5,
-      "engagementScore": 347,
-      "views": 15112,
+      "engagementScore": 359,
+      "views": 15490,
       "media_url": "https://pbs.twimg.com/media/Ha2z-7OWQAAta0H.jpg?name=orig",
-      "media_alt": "Attached post media"
-    },
-    {
-      "id": "2138639048000389135",
-      "text": "Thanks for following this account in 2026\n\nHope you all will have a great and healthy 2027",
-      "author": "wmiddelkoop",
-      "handle": "wmiddelkoop",
-      "createdAt": "2026-12-31T14:10:57+00:00",
-      "createdAtMs": 1798726257000,
-      "likes": 261,
-      "retweets": 1,
-      "url": "https://x.com/wmiddelkoop/status/2138639048000389135",
-      "avatar": null,
-      "slot": "engagement",
-      "slot_order": 6,
-      "engagementScore": 262,
-      "views": 7421,
-      "media_url": "https://pbs.twimg.com/media/Ha344CWXMAAiaj_.jpg?name=orig",
       "media_alt": "Attached post media"
     },
     {
@@ -233,16 +208,32 @@
       "handle": "JoshYoung",
       "createdAt": "2026-12-31T15:16:23+00:00",
       "createdAtMs": 1798730183000,
-      "likes": 254,
+      "likes": 269,
       "retweets": 6,
       "url": "https://x.com/JoshYoung/status/2138655515051782246",
       "avatar": null,
       "slot": "engagement",
-      "slot_order": 7,
-      "engagementScore": 260,
-      "views": 9510,
+      "slot_order": 6,
+      "engagementScore": 275,
+      "views": 10137,
       "media_url": "https://pbs.twimg.com/media/Ha4H2pGWwAEThEv.jpg?name=orig",
       "media_alt": "Attached post media"
+    },
+    {
+      "id": "2138742194802495783",
+      "text": "Casino is closed for the year. Could have been a better year, but I’ll take it. \n\nWas an honor to serve in the trenches with my FinTwit family. See you animals again on Monday…",
+      "author": "hkuppy",
+      "handle": "hkuppy",
+      "createdAt": "2026-12-31T21:00:49+00:00",
+      "createdAtMs": 1798750849000,
+      "likes": 249,
+      "retweets": 4,
+      "url": "https://x.com/hkuppy/status/2138742194802495783",
+      "avatar": null,
+      "slot": "engagement",
+      "slot_order": 7,
+      "engagementScore": 253,
+      "views": 7531
     },
     {
       "id": "2138678355226476902",
@@ -251,15 +242,33 @@
       "handle": "BambroughKevin",
       "createdAt": "2026-12-31T16:47:09+00:00",
       "createdAtMs": 1798735629000,
-      "likes": 182,
-      "retweets": 6,
+      "likes": 219,
+      "retweets": 8,
       "url": "https://x.com/BambroughKevin/status/2138678355226476902",
       "avatar": null,
       "slot": "engagement",
       "slot_order": 8,
-      "engagementScore": 188,
-      "views": 4361,
+      "engagementScore": 227,
+      "views": 5100,
       "media_url": "https://pbs.twimg.com/media/Ha4coERXQAANGdK.jpg?name=orig",
+      "media_alt": "Attached post media"
+    },
+    {
+      "id": "2138646112756006936",
+      "text": "Copper stocks jump after Trump decides on new US tariffs (on copper imports)",
+      "author": "wmiddelkoop",
+      "handle": "wmiddelkoop",
+      "createdAt": "2026-12-31T14:39:02+00:00",
+      "createdAtMs": 1798727942000,
+      "likes": 92,
+      "retweets": 5,
+      "url": "https://x.com/wmiddelkoop/status/2138646112756006936",
+      "avatar": null,
+      "slot": "engagement",
+      "slot_order": 9,
+      "engagementScore": 97,
+      "views": 5764,
+      "media_url": "https://pbs.twimg.com/media/Ha3_TT9WwAA72Jh.jpg?name=orig",
       "media_alt": "Attached post media"
     },
     {
@@ -269,32 +278,14 @@
       "handle": "colonelhomsi",
       "createdAt": "2026-12-30T23:03:07+00:00",
       "createdAtMs": 1798671787000,
-      "likes": 72,
-      "retweets": 12,
+      "likes": 73,
+      "retweets": 13,
       "url": "https://x.com/colonelhomsi/status/2138410585549365563",
       "avatar": null,
       "slot": "engagement",
-      "slot_order": 9,
-      "engagementScore": 84,
-      "views": 2142
-    },
-    {
-      "id": "2138385144960749890",
-      "text": "Today, with #Nuclear fuel demand growing in 2026 by largest amount in 40 years📶⛽️⚛️🏗️🌏 as term #U3O8 is UP +14% YTD at a nominal record high of $98.50🌋😎 while Spot is UP +10% YTD📈 held firm at $89.75 by a widening supply deficit↕️🛢️☢️🗜️ #Uranium #stocks held a year-end clearance sale🔥🛒with risk-off markets tanking🇨🇦🇺🇸⤵️ as traders freaked out over Fed minutes📝😱 while investors dumped this year's losers to claim tax savings🚮🙂 and fund managers groomed their year-end reports by cutting out the dogs🐩✂️ so they look good for their clients⭐️💇 as we head towards last trading day of the year!🎆🍾🥂🥳",
-      "author": "quakes99",
-      "handle": "quakes99",
-      "createdAt": "2026-12-30T21:22:02+00:00",
-      "createdAtMs": 1798665722000,
-      "likes": 68,
-      "retweets": 2,
-      "url": "https://x.com/quakes99/status/2138385144960749890",
-      "avatar": null,
-      "slot": "engagement",
       "slot_order": 10,
-      "engagementScore": 70,
-      "views": 4578,
-      "media_url": "https://pbs.twimg.com/media/Ha0KPqqaYAAZ8y0.png?name=orig",
-      "media_alt": "Attached post media"
+      "engagementScore": 86,
+      "views": 2182
     },
     {
       "id": "2138729655507238991",
@@ -303,32 +294,34 @@
       "handle": "tferriss",
       "createdAt": "2026-12-31T20:11:00+00:00",
       "createdAtMs": 1798747860000,
-      "likes": 32,
-      "retweets": 3,
+      "likes": 73,
+      "retweets": 5,
       "url": "https://x.com/tferriss/status/2138729655507238991",
       "avatar": null,
       "slot": "engagement",
       "slot_order": 11,
-      "engagementScore": 35,
-      "views": 8028,
+      "engagementScore": 78,
+      "views": 14640,
       "media_url": "https://pbs.twimg.com/media/Hau2_4uWEAAIGct.jpg",
       "media_alt": "Attached post media"
     },
     {
-      "id": "2138633415855317012",
-      "text": "The American Eater Wins Again",
-      "author": "BarbarianCap",
-      "handle": "BarbarianCap",
-      "createdAt": "2026-12-31T13:48:34+00:00",
-      "createdAtMs": 1798724914000,
-      "likes": 4,
-      "retweets": 0,
-      "url": "https://x.com/BarbarianCap/status/2138633415855317012",
+      "id": "2138747568901480686",
+      "text": "Investors were puking out their New Year's Eve banquet today🇺🇸🇨🇦🤮🪣 but instead of hitting the slop bucket on last trading day of 2026🪣⚛️⛏️🚫 #Uranium #mining #stocks were a star of the feast⭐️😋 as many posted tasty gains on pent up demand heading into a #Nuclear 2027!🎆🍾🤠🐂",
+      "author": "quakes99",
+      "handle": "quakes99",
+      "createdAt": "2026-12-31T21:22:11+00:00",
+      "createdAtMs": 1798752131000,
+      "likes": 37,
+      "retweets": 3,
+      "url": "https://x.com/quakes99/status/2138747568901480686",
       "avatar": null,
       "slot": "engagement",
       "slot_order": 12,
-      "engagementScore": 4,
-      "views": 1076
+      "engagementScore": 40,
+      "views": 2104,
+      "media_url": "https://pbs.twimg.com/media/Ha5a-7ha4AAd5xS.jpg?name=orig",
+      "media_alt": "Attached post media"
     }
   ]
 }
