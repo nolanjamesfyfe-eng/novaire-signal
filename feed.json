@@ -2,7 +2,7 @@
   "ok": true,
   "status": "ok",
   "diagnostics": {
-    "attemptedAt": "2027-01-01T21:15:45.380779+00:00",
+    "attemptedAt": "2027-01-01T23:00:44.560069+00:00",
     "provider": "FxTwitter public (free)",
     "identity": null,
     "accountsRequested": 16,
@@ -11,97 +11,97 @@
       "zerohedge": {
         "ok": true,
         "posts": 17,
-        "checkedAt": "2027-01-01T21:15:48.042487+00:00",
+        "checkedAt": "2027-01-01T23:00:44.633316+00:00",
         "error": null
       },
       "KobeissiLetter": {
         "ok": true,
         "posts": 19,
-        "checkedAt": "2027-01-01T21:15:52.886471+00:00",
+        "checkedAt": "2027-01-01T23:00:45.509749+00:00",
         "error": null
       },
       "BambroughKevin": {
         "ok": true,
         "posts": 12,
-        "checkedAt": "2027-01-01T21:15:54.019751+00:00",
+        "checkedAt": "2027-01-01T23:00:47.373989+00:00",
         "error": null
       },
       "hkuppy": {
         "ok": true,
         "posts": 9,
-        "checkedAt": "2027-01-01T21:15:55.948339+00:00",
+        "checkedAt": "2027-01-01T23:00:49.880792+00:00",
         "error": null
       },
       "quakes99": {
         "ok": true,
         "posts": 6,
-        "checkedAt": "2027-01-01T21:15:59.024433+00:00",
+        "checkedAt": "2027-01-01T23:00:50.921033+00:00",
         "error": null
       },
       "WatcherGuru": {
         "ok": true,
         "posts": 16,
-        "checkedAt": "2027-01-01T21:15:59.937404+00:00",
+        "checkedAt": "2027-01-01T23:00:55.749025+00:00",
         "error": null
       },
       "nntaleb": {
         "ok": true,
         "posts": 9,
-        "checkedAt": "2027-01-01T21:16:05.328334+00:00",
+        "checkedAt": "2027-01-01T23:00:57.721685+00:00",
         "error": null
       },
       "tferriss": {
         "ok": true,
         "posts": 9,
-        "checkedAt": "2027-01-01T21:16:07.165983+00:00",
+        "checkedAt": "2027-01-01T23:00:59.384181+00:00",
         "error": null
       },
       "JohnPolomny": {
         "ok": true,
         "posts": 1,
-        "checkedAt": "2027-01-01T21:16:10.319899+00:00",
+        "checkedAt": "2027-01-01T23:01:02.374926+00:00",
         "error": null
       },
       "SantiagoAuFund": {
         "ok": true,
         "posts": 14,
-        "checkedAt": "2027-01-01T21:16:12.287256+00:00",
+        "checkedAt": "2027-01-01T23:01:04.050200+00:00",
         "error": null
       },
       "BarbarianCap": {
         "ok": true,
         "posts": 13,
-        "checkedAt": "2027-01-01T21:16:18.468709+00:00",
+        "checkedAt": "2027-01-01T23:01:05.072518+00:00",
         "error": null
       },
       "JoshYoung": {
         "ok": true,
-        "posts": 9,
-        "checkedAt": "2027-01-01T21:16:22.712769+00:00",
+        "posts": 8,
+        "checkedAt": "2027-01-01T23:01:06.842893+00:00",
         "error": null
       },
       "wmiddelkoop": {
         "ok": true,
-        "posts": 5,
-        "checkedAt": "2027-01-01T21:16:24.615940+00:00",
+        "posts": 4,
+        "checkedAt": "2027-01-01T23:01:08.856411+00:00",
         "error": null
       },
       "White_Rabbit_OG": {
         "ok": true,
         "posts": 13,
-        "checkedAt": "2027-01-01T21:16:30.989214+00:00",
+        "checkedAt": "2027-01-01T23:01:10.130001+00:00",
         "error": null
       },
       "colonelhomsi": {
         "ok": true,
         "posts": 11,
-        "checkedAt": "2027-01-01T21:16:36.848905+00:00",
+        "checkedAt": "2027-01-01T23:01:11.143116+00:00",
         "error": null
       },
       "HydroGraphInc": {
         "ok": true,
         "posts": 19,
-        "checkedAt": "2027-01-01T21:16:39.280920+00:00",
+        "checkedAt": "2027-01-01T23:01:12.970769+00:00",
         "error": null
       }
     },
@@ -110,7 +110,7 @@
   },
   "count": 12,
   "accountsWithPosts": 12,
-  "fetchedAt": "2027-01-01T21:16:50.843194+00:00",
+  "fetchedAt": "2027-01-01T23:01:25.393068+00:00",
   "windowHours": 24,
   "curation": "top12_engagement_no_economist",
   "errors": [],
@@ -122,14 +122,13 @@
       "handle": "nntaleb",
       "createdAt": "2026-12-31T23:44:31+00:00",
       "createdAtMs": 1798760671000,
-      "likes": 5527,
-      "retweets": 627,
+      "likes": 5636,
+      "retweets": 634,
       "url": "https://x.com/nntaleb/status/2138783391264772459",
       "avatar": null,
       "slot": "engagement",
       "slot_order": 1,
-      "engagementScore": 6154,
-      "views": 112846
+      "engagementScore": 6270
     },
     {
       "id": "2138785323576611166",
@@ -138,32 +137,32 @@
       "handle": "KobeissiLetter",
       "createdAt": "2026-12-31T23:52:12+00:00",
       "createdAtMs": 1798761132000,
-      "likes": 5551,
-      "retweets": 536,
+      "likes": 5645,
+      "retweets": 546,
       "url": "https://x.com/KobeissiLetter/status/2138785323576611166",
       "avatar": null,
       "slot": "engagement",
       "slot_order": 2,
-      "engagementScore": 6087,
-      "views": 563221,
+      "engagementScore": 6191,
+      "views": 588270,
       "media_url": "https://pbs.twimg.com/media/Ha596opWMAAoJXT.jpg?name=orig",
       "media_alt": "Attached post media"
     },
     {
-      "id": "2138756588022161788",
-      "text": "Crypto & stock returns in 2026:\n\nCrypto:\n\n🔴 XRP: -60%\n🔴 BNB: -47%\n🟢 HYPE: +179%\n🔴 Solana: -52%\n🔴 Bitcoin: -44%\n🟢 Zcash: +101%\n🔴 TRUMP: -85%\n🔴 Ethereum: -47%\n\nStocks:\n\n🟢 Meta: +7%\n🔴 Tesla: -13%\n🟢 AMD: +118%\n🟢 Apple: +24%\n🔴 Nvidia: -28%\n🔴 Google: -10%\n🟢 SpaceX: +13%\n🟢 Amazon: +17%\n🔴 Microsoft: -5%\n🟢 Anthropic: +74%\n🟢 Moderna: +765%\n\nOther:\n\n🔴 Gold: -17%\n🔴 Silver: -39%\n🟢 Copper: +6%\n🟢 Nasdaq: +5%\n🟢 S&P 500: +6%\n🟢 Crude Oil: +41%\n🔴 Natural Gas: -27%\n🟢 US Dollar Index: +9%",
+      "id": "2138875129400864815",
+      "text": "Bitcoin Price on New Year's Day:\n\n2010: free\n2011: $0.3\n2012: $5\n2013: $13\n2014: $770\n2015: $314 \n2016: $434 \n2017: $1,019 \n2018: $15,321 \n2019: $3,794 \n2020: $7,193 \n2021: $29,352 \n2022: $47,025\n2023: $16,630 \n2024: $42,660\n2025: $93,500\n2026: $87,500\n2027: $49,100",
       "author": "WatcherGuru",
       "handle": "WatcherGuru",
-      "createdAt": "2026-12-31T21:58:01+00:00",
-      "createdAtMs": 1798754281000,
-      "likes": 3696,
-      "retweets": 430,
-      "url": "https://x.com/WatcherGuru/status/2138756588022161788",
+      "createdAt": "2027-01-01T05:49:03+00:00",
+      "createdAtMs": 1798782543000,
+      "likes": 3863,
+      "retweets": 381,
+      "url": "https://x.com/WatcherGuru/status/2138875129400864815",
       "avatar": null,
       "slot": "engagement",
       "slot_order": 3,
-      "engagementScore": 4126,
-      "views": 557504
+      "engagementScore": 4244,
+      "views": 646435
     },
     {
       "id": "2138795049991229799",
@@ -172,14 +171,30 @@
       "handle": "SantiagoAuFund",
       "createdAt": "2027-01-01T00:30:51+00:00",
       "createdAtMs": 1798763451000,
-      "likes": 1227,
-      "retweets": 57,
+      "likes": 1246,
+      "retweets": 59,
       "url": "https://x.com/SantiagoAuFund/status/2138795049991229799",
       "avatar": null,
       "slot": "engagement",
       "slot_order": 4,
-      "engagementScore": 1284,
-      "views": 47677
+      "engagementScore": 1305,
+      "views": 48930
+    },
+    {
+      "id": "2139113840998862896",
+      "text": "TRUMP EXPECTED TO AUTHORIZE MORE STRIKES ON IRAN: NEW YORK POST\n\nTRUMP MADE UP HIS MIND ON AERIAL MISSIONS, IRAN: NEW YORK POST\n\nNEW YORK POST CITES TWO SOURCES ON TRUMP, IRAN",
+      "author": "zerohedge",
+      "handle": "zerohedge",
+      "createdAt": "2027-01-01T21:37:37+00:00",
+      "createdAtMs": 1798839457000,
+      "likes": 813,
+      "retweets": 92,
+      "url": "https://x.com/zerohedge/status/2139113840998862896",
+      "avatar": null,
+      "slot": "engagement",
+      "slot_order": 5,
+      "engagementScore": 905,
+      "views": 112313
     },
     {
       "id": "2138998930754896065",
@@ -188,32 +203,16 @@
       "handle": "tferriss",
       "createdAt": "2027-01-01T14:01:00+00:00",
       "createdAtMs": 1798812060000,
-      "likes": 680,
-      "retweets": 16,
+      "likes": 795,
+      "retweets": 23,
       "url": "https://x.com/tferriss/status/2138998930754896065",
       "avatar": null,
       "slot": "engagement",
-      "slot_order": 5,
-      "engagementScore": 696,
-      "views": 66117,
+      "slot_order": 6,
+      "engagementScore": 818,
+      "views": 75734,
       "media_url": "https://pbs.twimg.com/media/HavC77QWUAEMet_.jpg",
       "media_alt": "Attached post media"
-    },
-    {
-      "id": "2139072965551501391",
-      "text": "Watch: Massachusetts Auditor Erupts At Her Own Party, Gets Thrown Out As Democrats Vote To Keep Their Emails Secret https://www.zerohedge.com/political/watch-massachusetts-auditor-erupts-her-own-party-gets-thrown-out-democrats-vote-keep?img=1245403",
-      "author": "zerohedge",
-      "handle": "zerohedge",
-      "createdAt": "2027-01-01T18:55:11+00:00",
-      "createdAtMs": 1798829711000,
-      "likes": 525,
-      "retweets": 131,
-      "url": "https://x.com/zerohedge/status/2139072965551501391",
-      "avatar": null,
-      "slot": "engagement",
-      "slot_order": 6,
-      "engagementScore": 656,
-      "views": 60759
     },
     {
       "id": "2139058789038866454",
@@ -222,14 +221,14 @@
       "handle": "JoshYoung",
       "createdAt": "2027-01-01T17:58:51+00:00",
       "createdAtMs": 1798826331000,
-      "likes": 346,
-      "retweets": 11,
+      "likes": 385,
+      "retweets": 13,
       "url": "https://x.com/JoshYoung/status/2139058789038866454",
       "avatar": null,
       "slot": "engagement",
       "slot_order": 7,
-      "engagementScore": 357,
-      "views": 45074,
+      "engagementScore": 398,
+      "views": 55761,
       "media_url": "https://pbs.twimg.com/media/Ha92of7WYAA3OEN.jpg?name=orig",
       "media_alt": "Attached post media"
     },
@@ -240,14 +239,14 @@
       "handle": "hkuppy",
       "createdAt": "2027-01-01T17:18:39+00:00",
       "createdAtMs": 1798823919000,
-      "likes": 151,
-      "retweets": 12,
+      "likes": 177,
+      "retweets": 15,
       "url": "https://x.com/hkuppy/status/2139048672067486034",
       "avatar": null,
       "slot": "engagement",
       "slot_order": 8,
-      "engagementScore": 163,
-      "views": 12576,
+      "engagementScore": 192,
+      "views": 14682,
       "media_url": "https://pbs.twimg.com/media/Ha9tbUxWUAA_xph.jpg?name=orig",
       "media_alt": "Attached post media"
     },
@@ -258,32 +257,16 @@
       "handle": "quakes99",
       "createdAt": "2026-12-31T23:56:36+00:00",
       "createdAtMs": 1798761396000,
-      "likes": 148,
+      "likes": 153,
       "retweets": 5,
       "url": "https://x.com/quakes99/status/2138786432370274723",
       "avatar": null,
       "slot": "engagement",
       "slot_order": 9,
-      "engagementScore": 153,
-      "views": 4593,
+      "engagementScore": 158,
+      "views": 4703,
       "media_url": "https://pbs.twimg.com/media/Ha5-7H7aUAAr4TY.jpg?name=orig",
       "media_alt": "Attached post media"
-    },
-    {
-      "id": "2138764021763318178",
-      "text": "I think 2027 will see rate cuts and an effort by USA government to prevent an Ai meltdown.  My theory is they know China and likely Russia & North Korea will be putting a massive effort to try to get an edge.  \n\nI think of this like the space race but likely even greater stakes.  Ai dominance could really create instability.  \n\nSo, USA will do what is necessary to support the buildout of Ai data centers and make sure that sufficient dollars keep flowing into the space. \n\nI also think we will see a massive push into nanomaterials to create the next gen of superior drones.  Drone warfare is going to continue to dominate the battle field.  \n\nThe winning nations will have the best offensive and defensive drones.  The winner will also absolutely be using nano materials to make them lighter, faster, longer range, stealth and be able to carry larger payloads.",
-      "author": "BambroughKevin",
-      "handle": "BambroughKevin",
-      "createdAt": "2026-12-31T22:27:33+00:00",
-      "createdAtMs": 1798756053000,
-      "likes": 106,
-      "retweets": 3,
-      "url": "https://x.com/BambroughKevin/status/2138764021763318178",
-      "avatar": null,
-      "slot": "engagement",
-      "slot_order": 10,
-      "engagementScore": 109,
-      "views": 7687
     },
     {
       "id": "2139048640211464283",
@@ -292,16 +275,32 @@
       "handle": "colonelhomsi",
       "createdAt": "2027-01-01T17:18:32+00:00",
       "createdAtMs": 1798823912000,
-      "likes": 21,
-      "retweets": 8,
+      "likes": 25,
+      "retweets": 10,
       "url": "https://x.com/colonelhomsi/status/2139048640211464283",
       "avatar": null,
       "slot": "engagement",
-      "slot_order": 11,
-      "engagementScore": 29,
-      "views": 1068,
+      "slot_order": 10,
+      "engagementScore": 35,
+      "views": 1417,
       "media_url": "https://pbs.twimg.com/media/Ha9tUE3WgAAy2Jt.jpg?name=orig",
       "media_alt": "Attached post media"
+    },
+    {
+      "id": "2139105796919271728",
+      "text": "My best read (2026) substack\n\nhttps://substack.com/profile/1057599-willem-middelkoop/note/c-423307463?r=mo1r&utm_medium=ios&utm_source=notes-share-action",
+      "author": "wmiddelkoop",
+      "handle": "wmiddelkoop",
+      "createdAt": "2027-01-01T21:05:39+00:00",
+      "createdAtMs": 1798837539000,
+      "likes": 8,
+      "retweets": 0,
+      "url": "https://x.com/wmiddelkoop/status/2139105796919271728",
+      "avatar": null,
+      "slot": "engagement",
+      "slot_order": 11,
+      "engagementScore": 8,
+      "views": 3444
     },
     {
       "id": "2139006590980374924",
@@ -317,7 +316,7 @@
       "slot": "engagement",
       "slot_order": 12,
       "engagementScore": 5,
-      "views": 998
+      "views": 1042
     }
   ]
 }
